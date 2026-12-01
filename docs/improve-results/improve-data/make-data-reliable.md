@@ -27,7 +27,7 @@ Reliable maintenance data rests on four structural pillars:
 
 ## Replacing free text with Domains
 
-Free text entry is the primary cause of data degradation in maintenance management systems. When technicians and planners type freehand notes into categorisation fields, slight variations such as *Pump Leak*, *PMP LK*, and *Leaking pump* prevent automated reporting from aggregating failure history.
+Free text entry is the primary cause of data degradation in maintenance management systems. When technicians and planners type freehand notes into categorisation fields, slight variations such as "Pump Leak", "PMP LK", and "Leaking pump" prevent automated reporting from aggregating failure history.
 
 ### ALN domains for standard picklists
 

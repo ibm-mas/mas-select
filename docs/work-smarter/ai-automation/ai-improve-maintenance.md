@@ -59,7 +59,7 @@ AI failure recommendations depend directly on the quality of your historical rec
 
 ## Real-world scenario: Failure code assistance at the Ice Cream Plant
 
-When a technician services Filler FL-02 for a mechanical seal failure, they might enter *Replaced worn seal on filler pump due to product leakage*.
+When a technician services Filler FL-02 for a mechanical seal failure, they might enter "Replaced worn seal on filler pump due to product leakage".
 
 Instead of requiring the technician to search through hundreds of failure code records:
 
