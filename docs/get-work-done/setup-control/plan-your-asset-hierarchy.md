@@ -6,7 +6,32 @@ When onboarding data into Maximo Application Suite Select, planning your asset h
 
 *Looking to verify your asset hierarchy structure right away? [Skip to asset hierarchy planning checklist ↓](#asset-hierarchy-planning-checklist)*
 
-An asset hierarchy organizes equipment into parent machines and their components. It allows maintenance teams to track the lifecycle of serialized equipment, schedule overhauls at the machine or component level, and move subassemblies across the plant without losing work history. A small operation can keep it simple. Avoid adding consumable parts, which clutter drilldown trees.
+## Do I need an asset hierarchy?
+
+Start with one question: **Are you maintaining these assets yourselves?** The number of assets or users does not decide whether you need a hierarchy. What matters is whether you maintain the equipment and want to track work at the machine or component level.
+
+An asset hierarchy organizes equipment into parent machines and their components. For example, a car has an engine, and the engine has a water pump and a radiator. A hierarchy lets you:
+
+- Track the lifecycle of serialized equipment.
+- Schedule overhauls at the machine or component level.
+- Move subassemblies across the plant without losing work history.
+- Track warranties and maintenance cost for a whole machine, including its components.
+
+You decide this asset by asset. You only need to break down the assets that you maintain:
+
+- If the equipment manufacturer repairs an asset under warranty, you probably do not need to break it down.
+- If you maintain an asset, break it down to the level where you plan, assign, or report work.
+- If you start maintaining an asset after its warranty ends, the hierarchy will be useful then, and you can add it at that time.
+
+A small operation can keep it simple. Avoid adding consumable parts, which clutter drilldown trees.
+
+The figure shows how to decide for one asset. Start with whether you maintain it yourselves.
+
+<img src="../../images/decision_tree_need_asset_hierarchy.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
+<p class="figure-caption">Figure 1: Decision tree for deciding whether an asset needs a hierarchy</p>
+
+!!! warning "TODO: Confirm with a subject matter expert"
+     [SME confirmation required: confirm whether Maximo Application Suite Select rolls the maintenance cost of child assets up to the parent asset, and whether warranty tracking works through the asset hierarchy.]
 
 <div class="video-embed" markdown="1">
 <img src="../../images/video_placeholder_asset_hierarchy.svg" alt="Video preview: Building an effective asset hierarchy (about 2 minutes)." style="width: 100%; border-radius: 4px; display: block;">
@@ -83,7 +108,7 @@ In this sample ice cream plant equipment model, the asset hierarchy represents t
 - Consumable seals, o-rings, and gaskets for the nozzle assembly live on the **Spare Parts** tab from Item Master, not as child asset records.
 
 <img src="../../images/sample_asset_hierarchy.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 1: Sample asset hierarchy for the Filling line system</p>
+<p class="figure-caption">Figure 2: Sample asset hierarchy for the Filling line system</p>
 
 ### Why this structure works
 
@@ -104,10 +129,10 @@ Review these common planning scenarios to test your understanding before buildin
 
 Your maintenance planner wants to create child asset records under `Filler FL-02` for mechanical seals, o-rings, and flange gaskets so technicians can select them during repairs.
 
-Figure 2 shows the over-assetized hierarchy where consumable wear parts, including o-rings, mechanical seals, and flange gaskets, are incorrectly modeled as individual child asset records underneath `Nozzle assembly`.
+Figure 3 shows the over-assetized hierarchy where consumable wear parts, including o-rings, mechanical seals, and flange gaskets, are incorrectly modeled as individual child asset records underneath `Nozzle assembly`.
 
 <img src="../../images/sample_asset_hierarchy_over_assetized.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 2: Problem 1: Over-assetized hierarchy with consumable parts modeled as child assets</p>
+<p class="figure-caption">Figure 3: Problem 1: Over-assetized hierarchy with consumable parts modeled as child assets</p>
 
 What happens if you model these consumable items as child assets?
 
@@ -118,10 +143,10 @@ Creating asset records for consumables results in severe over-assetization. The 
 
 **What to do instead:** Keep consumable wear parts in the Item Master and link them to the parent asset using the **Spare Parts** tab. Technicians can view the approved bill of materials, check storeroom stock, and charge items directly to work orders.
 
-Figure 3 shows the corrected asset structure where maintainable child assets `Nozzle body` and `Shutoff valve` remain under `Nozzle assembly`, while consumable o-rings and gaskets are cataloged in Item Master and linked through the Spare Parts tab.
+Figure 4 shows the corrected asset structure where maintainable child assets `Nozzle body` and `Shutoff valve` remain under `Nozzle assembly`, while consumable o-rings and gaskets are cataloged in Item Master and linked through the Spare Parts tab.
 
 <img src="../../images/sample_asset_hierarchy_spare_parts_tab.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 3: Solution 1: Correct asset hierarchy with consumable wear parts managed on the Spare Parts tab</p>
+<p class="figure-caption">Figure 4: Solution 1: Correct asset hierarchy with consumable wear parts managed on the Spare Parts tab</p>
 
 </details>
 
@@ -136,10 +161,10 @@ How do child subassemblies, such as `Drive motor` and `Nozzle assembly`, handle 
 
 When a parent asset moves to a new operating location, all child assets in its hierarchy automatically move with it to the new location. The parent-child relationship remains intact, and historical work orders remain linked to both the equipment and the previous location.
 
-Figure 4 illustrates moving parent asset `Filler FL-02` from location `Filling line room` to location `Packaging suite`, showing how child subassemblies `Drive motor` and `Nozzle assembly` as well as child components `Nozzle body` and `Shutoff valve` automatically inherit the new location.
+Figure 5 illustrates moving parent asset `Filler FL-02` from location `Filling line room` to location `Packaging suite`, showing how child subassemblies `Drive motor` and `Nozzle assembly` as well as child components `Nozzle body` and `Shutoff valve` automatically inherit the new location.
 
 <img src="../../images/sample_asset_hierarchy_move_parent.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 4: Problem 2: Child subassemblies automatically inherit parent asset relocation</p>
+<p class="figure-caption">Figure 5: Problem 2: Child subassemblies automatically inherit parent asset relocation</p>
 
 **What to do instead:** Move the top-level parent asset record to the new location. The system updates the location reference across all child subassemblies in a single operation.
 
@@ -156,10 +181,10 @@ What goes wrong when supervisors run building maintenance reports?
 
 Buildings, rooms, and areas are places, not movable equipment. Modeling rooms as assets disables filtering by location in Maximo Mobile and prevents accurate tracking when equipment moves between rooms.
 
-Figure 5 contrasts the incorrect model where `Production building` is created as an asset record holding `Filler FL-02` against the correct model where `Production building` is created as a location record holding asset `Filler FL-02`.
+Figure 6 contrasts the incorrect model where `Production building` is created as an asset record holding `Filler FL-02` against the correct model where `Production building` is created as a location record holding asset `Filler FL-02`.
 
 <img src="../../images/sample_asset_hierarchy_room_as_asset.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 5: Problem 3: Comparison of modeling places as locations versus assets</p>
+<p class="figure-caption">Figure 6: Problem 3: Comparison of modeling places as locations versus assets</p>
 
 **What to do instead:** Model buildings, floors, and rooms in the location hierarchy under the Locations application. Anchor equipment records, such as `Filler FL-02`, into their respective operating location records.
 

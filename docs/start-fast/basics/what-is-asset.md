@@ -48,7 +48,7 @@ In Figure 1, the top-level system is the Filling line system, which contains thr
 
 Assets are installed in locations, which show where the equipment operates.
 
-Using asset hierarchies has many benefits:
+You do not need a hierarchy for every asset. Build one for the equipment that you maintain, and decide asset by asset. Using asset hierarchies has many benefits:
 
 - Understand how equipment is related
 - Track maintenance for a complete system or a specific component
@@ -56,7 +56,7 @@ Using asset hierarchies has many benefits:
 
 Want to see how this connects to locations and work orders? See [How do locations, assets, and work orders work together?](how-concepts-work-together.md)
 
-To plan your own hierarchy, see [How do I plan my asset hierarchy?](../../get-work-done/setup-control/plan-your-asset-hierarchy.md)
+To decide whether you need a hierarchy and to plan your own, see [How do I plan my asset hierarchy?](../../get-work-done/setup-control/plan-your-asset-hierarchy.md)
 
 <div style="clear: both;"></div>
 

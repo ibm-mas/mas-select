@@ -37,9 +37,11 @@ In Figure 1, the top-level location is Ice cream main plant, which branches into
 - **Cold storage**: A dedicated refrigerated facility directly under Ice cream main plant.
 - **Main storeroom**: The primary parts inventory warehouse directly under Ice cream main plant.
 
+A hierarchy is useful when you want to see all the work for a building or floor, or drill down to a single room. If you do not need either, you may not need one.
+
 Want to see how this connects to assets and work orders? See [How do locations, assets, and work orders work together?](how-concepts-work-together.md)
 
-To plan your own hierarchy, see [How do I plan my location hierarchy?](../../get-work-done/setup-control/plan-your-location-hierarchy.md)
+To decide whether you need a hierarchy and to plan your own, see [How do I plan my location hierarchy?](../../get-work-done/setup-control/plan-your-location-hierarchy.md)
 
 <div style="clear: both;"></div>
 

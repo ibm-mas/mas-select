@@ -6,7 +6,26 @@ When loading data into Maximo Application Suite Select, locations must be establ
 
 *Looking to verify your location hierarchy structure right away? [Skip to location hierarchy planning checklist ↓](#location-hierarchy-planning-checklist)*
 
-A location hierarchy lets you find work across an entire building or drill down to a single room. How much structure you need depends on your operation. A plant with a few rooms needs far less than a site with many buildings and floors.
+## Do I need a location hierarchy?
+
+Start with what you want to get from it, not with how big your operation is. The number of locations or users does not decide whether a hierarchy helps you. A location hierarchy lets you:
+
+- See all work for a building or floor, not only for a single room.
+- Drill down from a building to a floor to a room.
+- Help technicians know where to go.
+
+Ask yourself these questions:
+
+- Do you raise work orders against rooms, but want to see all the work orders for floor three? If yes, you need a hierarchy.
+- Do you have more than one plant, or floors or sections that run different processes? If yes, a hierarchy helps people find the right place.
+- Do you work in one large room or one small building, and have no need to group or drill down? If yes, you may not need to break it down.
+
+If you do not need to see grouped work or drill down, you do not need a hierarchy. Start with a flat list of locations and add structure only when it helps people find or group their work.
+
+The figure shows how to decide. Start with whether you want to see work grouped by building or floor.
+
+<img src="../../images/decision_tree_need_location_hierarchy.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
+<p class="figure-caption">Figure 1: Decision tree for deciding whether you need a location hierarchy</p>
 
 <div class="video-embed" markdown="1">
 <img src="../../images/video_placeholder_location_hierarchy.svg" alt="Video preview: Building an effective location hierarchy (about 2 minutes)." style="width: 100%; border-radius: 4px; display: block;">
@@ -47,6 +66,15 @@ Yes. Maximo Application Suite Select lets you organize locations into more than 
 For example, in the ice cream plant, the primary system follows the physical layout. A secondary Refrigeration system can group `Cold storage` and `Freezer Tunnel`, so a supervisor can see everything that keeps product cold in one view. The primary system is not affected, and a search for `Production building` still covers every room in that building's branch.
 
 Keep your primary system based on place. Use secondary systems for functional views, so you do not have to change the physical layout to get them.
+
+A location must belong to a system to be part of a hierarchy. One default primary system is enough for most operations, so you do not need to create more than one to start.
+
+When you search for work orders by location hierarchy in Work Order Tracking, for example by typing `floor 3`, the results include work at or below that location. The search covers only the primary system, so keep the places you search by in your primary system.
+
+Using more than one system can get confusing. Add a secondary system only when you have a clear reason to group the same locations another way.
+
+!!! warning "TODO: Confirm with a subject matter expert"
+     [SME confirmation required: confirm whether a location in Maximo Application Suite Select must belong to a system to be part of a hierarchy, whether one default primary system is created automatically, and whether the location hierarchy search in Work Order Tracking covers only the primary system.]
 
 !!! warning "TODO: Confirm with a subject matter expert"
      [SME confirmation required: confirm whether Maximo Application Suite Select also supports network systems, and how an administrator creates a secondary system. The previous version of this page mentioned network systems.]
@@ -117,7 +145,7 @@ In this sample ice cream plant, the structure follows the layout of the plant fr
 - **Cold storage** and **Main storeroom** are separate operating locations directly under **Ice cream main plant**.
 
 <img src="../../images/sample_location_hierarchy.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 1: Sample location hierarchy for Ice cream main plant</p>
+<p class="figure-caption">Figure 2: Sample location hierarchy for Ice cream main plant</p>
 
 ### Why this structure works
 
@@ -140,10 +168,10 @@ Review these common planning scenarios to test your understanding before buildin
 
 The plant has two restrooms. In the hierarchy below, both are placed under a separate parent location named `Restrooms`.
 
-Figure 2 illustrates the flawed functional grouping where restrooms across different areas, `Production building restroom` and `Packaging zone restroom`, are grouped together under a separate `Restrooms` parent instead of within their respective physical buildings.
+Figure 3 illustrates the flawed functional grouping where restrooms across different areas, `Production building restroom` and `Packaging zone restroom`, are grouped together under a separate `Restrooms` parent instead of within their respective physical buildings.
 
 <img src="../../images/sample_location_hierarchy_grouped_by_use.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 2: Problem 1: Restrooms grouped by functional use instead of physical location</p>
+<p class="figure-caption">Figure 3: Problem 1: Restrooms grouped by functional use instead of physical location</p>
 
 A supervisor searches for the work orders for `Production building` for the past quarter. What goes wrong?
 
@@ -156,10 +184,10 @@ The hierarchy was grouped by functional use rather than physical location.
 
 **What to do instead:** Place each restroom under the physical area where it is located. `Production building restroom` belongs under `Production building`. `Packaging zone restroom` belongs under `Packaging zone`.
 
-Figure 3 shows the corrected physical structure where `Production building restroom` sits directly under `Production building`, and `Packaging zone restroom` sits under `Packaging zone`.
+Figure 4 shows the corrected physical structure where `Production building restroom` sits directly under `Production building`, and `Packaging zone restroom` sits under `Packaging zone`.
 
 <img src="../../images/sample_location_hierarchy_by_place.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 3: Solution 1: Restrooms placed within their physical parent locations</p>
+<p class="figure-caption">Figure 4: Solution 1: Restrooms placed within their physical parent locations</p>
 
 If you need to find all restrooms across the plant, assign a common Classification or type rather than creating a functional branch in your primary location hierarchy.
 
@@ -169,10 +197,10 @@ If you need to find all restrooms across the plant, assign a common Classificati
 
 In the hierarchy below, `Packaging zone` was added without selecting a parent location.
 
-Figure 4 shows an orphaned record condition where `Packaging zone` is created without a parent connection, leaving it disconnected from `Production building`.
+Figure 5 shows an orphaned record condition where `Packaging zone` is created without a parent connection, leaving it disconnected from `Production building`.
 
 <img src="../../images/sample_location_hierarchy_missing_parent.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 4: Problem 2: Packaging zone created as an orphaned record without a parent</p>
+<p class="figure-caption">Figure 5: Problem 2: Packaging zone created as an orphaned record without a parent</p>
 
 What happens when a planner opens `Production building` in the drilldown tree?
 
@@ -185,10 +213,10 @@ Because `Packaging zone` has no parent, it exists as an orphaned record with no 
 
 **What to do instead:** Assign `Production building` as the parent location for `Packaging zone`.
 
-Figure 5 shows the resolved hierarchy where `Packaging zone` is properly connected to parent location `Production building`.
+Figure 6 shows the resolved hierarchy where `Packaging zone` is properly connected to parent location `Production building`.
 
 <img src="../../images/sample_location_hierarchy_with_parent.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;">
-<p class="figure-caption">Figure 5: Solution 2: Packaging zone connected to Production building parent location</p>
+<p class="figure-caption">Figure 6: Solution 2: Packaging zone connected to Production building parent location</p>
 
 </details>
 
