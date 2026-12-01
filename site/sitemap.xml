@@ -309,6 +309,13 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://ibm-mas.github.io/mas-select/fr/get-work-done/setup-control/plan-your-asset-hierarchy.html"/>
     </url>
     <url>
+        <loc>https://ibm-mas.github.io/mas-select/get-work-done/setup-control/plan-your-failure-hierarchy.html</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ibm-mas.github.io/mas-select/get-work-done/setup-control/plan-your-failure-hierarchy.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://ibm-mas.github.io/mas-select/fr/get-work-done/setup-control/plan-your-failure-hierarchy.html"/>
+    </url>
+    <url>
         <loc>https://ibm-mas.github.io/mas-select/get-work-done/setup-control/plan-your-location-hierarchy.html</loc>
         <lastmod>2026-12-01</lastmod>
         <changefreq>daily</changefreq>
@@ -895,6 +902,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://ibm-mas.github.io/mas-select/fr/get-work-done/setup-control/plan-your-asset-hierarchy.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://ibm-mas.github.io/mas-select/get-work-done/setup-control/plan-your-asset-hierarchy.html"/>
+    </url>
+    <url>
+        <loc>https://ibm-mas.github.io/mas-select/fr/get-work-done/setup-control/plan-your-failure-hierarchy.html</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://ibm-mas.github.io/mas-select/fr/get-work-done/setup-control/plan-your-failure-hierarchy.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ibm-mas.github.io/mas-select/get-work-done/setup-control/plan-your-failure-hierarchy.html"/>
     </url>
     <url>
         <loc>https://ibm-mas.github.io/mas-select/fr/get-work-done/setup-control/plan-your-location-hierarchy.html</loc>

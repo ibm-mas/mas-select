@@ -1,0 +1,47 @@
+<svg width="480" height="272" viewBox="0 0 480 272" fill="none" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family:'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <title>Solution: A failure class for each equipment family</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <g class="node">
+    <rect x="16" y="16" width="448" height="48" fill="#ffffff" stroke="#0F62FE" stroke-width="1.5"/>
+    <rect x="16" y="16" width="48" height="48" fill="#0F62FE"/>
+    <g transform="translate(28, 28) scale(0.75)" fill="#ffffff"><path d="M27,22.1414V18a2,2,0,0,0-2-2H17V12h2a2.0023,2.0023,0,0,0,2-2V4a2.0023,2.0023,0,0,0-2-2H13a2.002,2.002,0,0,0-2,2v6a2.002,2.002,0,0,0,2,2h2v4H7a2,2,0,0,0-2,2v4.1421a4,4,0,1,0,2,0V18h8v4.142a4,4,0,1,0,2,0V18h8v4.1414a4,4,0,1,0,2,0ZM13,4h6l.001,6H13ZM8,26a2,2,0,1,1-2-2A2.0023,2.0023,0,0,1,8,26Zm10,0a2,2,0,1,1-2-2A2.0027,2.0027,0,0,1,18,26Zm8,2a2,2,0,1,1,2-2A2.0023,2.0023,0,0,1,26,28Z"/></g>
+    <text x="76" y="35" font-size="11" font-weight="600" fill="#525252" letter-spacing="0.2">FAILURE CLASSES</text>
+    <text x="76" y="52" font-size="13" font-weight="600" fill="#161616">One class for each equipment family</text>
+  </g>
+  <g class="node">
+    <rect x="56" y="80" width="408" height="48" fill="#EDF5FF" stroke="#0F62FE" stroke-width="1.5"/>
+    <rect x="56" y="80" width="48" height="48" fill="#0F62FE"/>
+    <g transform="translate(68, 92) scale(0.75)" fill="#ffffff"><path d="M27,22.1414V18a2,2,0,0,0-2-2H17V12h2a2.0023,2.0023,0,0,0,2-2V4a2.0023,2.0023,0,0,0-2-2H13a2.002,2.002,0,0,0-2,2v6a2.002,2.002,0,0,0,2,2h2v4H7a2,2,0,0,0-2,2v4.1421a4,4,0,1,0,2,0V18h8v4.142a4,4,0,1,0,2,0V18h8v4.1414a4,4,0,1,0,2,0ZM13,4h6l.001,6H13ZM8,26a2,2,0,1,1-2-2A2.0023,2.0023,0,0,1,8,26Zm10,0a2,2,0,1,1-2-2A2.0027,2.0027,0,0,1,18,26Zm8,2a2,2,0,1,1,2-2A2.0023,2.0023,0,0,1,26,28Z"/></g>
+    <text x="116" y="99" font-size="11" font-weight="600" fill="#525252" letter-spacing="0.2">CLASS FOR ALL PUMPS</text>
+    <text x="116" y="116" font-size="13" font-weight="600" fill="#161616">PUMPS</text>
+  </g>
+  <g class="connector">
+    <circle cx="36" cy="64" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+    <path d="M 36 64 V 96 Q 36 104 44 104 H 56" fill="none" stroke="#161616" stroke-width="1.5"/>
+    <circle cx="56" cy="104" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+  </g>
+  <g class="node">
+    <rect x="56" y="144" width="408" height="48" fill="#EDF5FF" stroke="#0F62FE" stroke-width="1.5"/>
+    <rect x="56" y="144" width="48" height="48" fill="#0F62FE"/>
+    <g transform="translate(68, 156) scale(0.75)" fill="#ffffff"><path d="M27,22.1414V18a2,2,0,0,0-2-2H17V12h2a2.0023,2.0023,0,0,0,2-2V4a2.0023,2.0023,0,0,0-2-2H13a2.002,2.002,0,0,0-2,2v6a2.002,2.002,0,0,0,2,2h2v4H7a2,2,0,0,0-2,2v4.1421a4,4,0,1,0,2,0V18h8v4.142a4,4,0,1,0,2,0V18h8v4.1414a4,4,0,1,0,2,0ZM13,4h6l.001,6H13ZM8,26a2,2,0,1,1-2-2A2.0023,2.0023,0,0,1,8,26Zm10,0a2,2,0,1,1-2-2A2.0027,2.0027,0,0,1,18,26Zm8,2a2,2,0,1,1,2-2A2.0023,2.0023,0,0,1,26,28Z"/></g>
+    <text x="116" y="163" font-size="11" font-weight="600" fill="#525252" letter-spacing="0.2">CLASS FOR ALL MOTORS</text>
+    <text x="116" y="180" font-size="13" font-weight="600" fill="#161616">MOTORS</text>
+  </g>
+  <g class="connector">
+    <circle cx="36" cy="64" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+    <path d="M 36 64 V 160 Q 36 168 44 168 H 56" fill="none" stroke="#161616" stroke-width="1.5"/>
+    <circle cx="56" cy="168" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+  </g>
+  <g class="node">
+    <rect x="56" y="208" width="408" height="48" fill="#EDF5FF" stroke="#0F62FE" stroke-width="1.5"/>
+    <rect x="56" y="208" width="48" height="48" fill="#0F62FE"/>
+    <g transform="translate(68, 220) scale(0.75)" fill="#ffffff"><path d="M27,22.1414V18a2,2,0,0,0-2-2H17V12h2a2.0023,2.0023,0,0,0,2-2V4a2.0023,2.0023,0,0,0-2-2H13a2.002,2.002,0,0,0-2,2v6a2.002,2.002,0,0,0,2,2h2v4H7a2,2,0,0,0-2,2v4.1421a4,4,0,1,0,2,0V18h8v4.142a4,4,0,1,0,2,0V18h8v4.1414a4,4,0,1,0,2,0ZM13,4h6l.001,6H13ZM8,26a2,2,0,1,1-2-2A2.0023,2.0023,0,0,1,8,26Zm10,0a2,2,0,1,1-2-2A2.0027,2.0027,0,0,1,18,26Zm8,2a2,2,0,1,1,2-2A2.0023,2.0023,0,0,1,26,28Z"/></g>
+    <text x="116" y="227" font-size="11" font-weight="600" fill="#525252" letter-spacing="0.2">CLASS FOR ALL CONVEYORS</text>
+    <text x="116" y="244" font-size="13" font-weight="600" fill="#161616">CONVEYORS</text>
+  </g>
+  <g class="connector">
+    <circle cx="36" cy="64" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+    <path d="M 36 64 V 224 Q 36 232 44 232 H 56" fill="none" stroke="#161616" stroke-width="1.5"/>
+    <circle cx="56" cy="232" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+  </g>
+</svg>
