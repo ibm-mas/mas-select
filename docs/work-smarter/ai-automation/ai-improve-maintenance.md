@@ -20,7 +20,7 @@ Integrating AI models with maintenance workflows provides several key operationa
 | AI capability | Operational function | Data requirements | Configuration point |
 |---|---|---|---|
 | **Work order summarization** | Generates concise work summaries for closed or long-running work orders | Historical work logs, actual labor hours, and technician remarks | AI Configuration |
-| **Failure code suggestion** | Matches technician descriptions to the three-tier failure hierarchy | Standardized Failure Codes and historic closed work orders | AI Configuration |
+| **Failure code suggestion** | Matches technician descriptions to the four-level failure hierarchy | Standardized Failure Codes and historic closed work orders | AI Configuration |
 | **Attribute classification** | Recommends asset classification attributes for newly registered equipment | Asset specifications, manufacturer data sheets, and Classifications | Classifications, AI Configuration |
 | **Predictive threshold analysis** | Analyzes continuous meter trends to forecast when upper action limits will breach | Condition Monitoring meter history and run-hour readings | Condition Monitoring |
 

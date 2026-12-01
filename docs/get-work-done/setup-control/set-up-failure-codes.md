@@ -14,6 +14,12 @@ Maximo Application Suite Select includes some failure codes. You can use them as
 
 *Looking to verify your failure code configuration right away? [Skip to failure code setup verification checklist ↓](#failure-code-setup-verification-checklist)*
 
+## Why does the failure hierarchy matter?
+
+The failure class decides which problems, causes, and remedies a technician can choose. When an asset has a failure class, the technician navigates only the choices that belong to that class, as shown in Figure 2. A well defined hierarchy gives technicians specific choices to pick from. A poorly defined one fills your history with values that cannot tell you what is failing or why.
+
+Set up the hierarchy now, before technicians record failures. It is easier than correcting records later.
+
 ## The four-tier failure hierarchy architecture
 
 A failure hierarchy structures failure reporting from initial symptom down to corrective action.
@@ -99,6 +105,7 @@ To maintain clean reliability analytics, avoid these common design traps:
 - **Creating too many failure classes:** Keep your initial failure class list focused on 5 to 10 major equipment families, such as Pumps, Motors, Conveyors, Refrigeration, and Electrical. Avoid creating a unique failure class for every individual machine model.
 - **Using vague problem descriptions:** Do not create codes named *Broken*, *Damaged*, or *Failed*. Use specific physical symptoms, such as *High Vibration*, *Overheating*, *Jammed*, or *Leaking*.
 - **Omitting remedy codes:** Recording only what broke without recording which remedy succeeded prevents reliability teams from knowing which repair procedures are most effective.
+- **Putting an Unknown value first in a list:** If the first problem, cause, or remedy in a list is *Unknown*, users can choose it every time, and your data stops showing what is failing. Do not create that choice. Define specific values for the problems, causes, and remedies you expect, and add new values as you find gaps.
 
 ## Failure code setup verification checklist
 
@@ -110,6 +117,7 @@ Use this checklist to confirm your failure hierarchies are ready for operational
 |---|---|---|
 | [ ] | Core failure classes established | Top-level classes exist for all major plant equipment families |
 | [ ] | 4-tier depth completed | Each problem branch has linked cause codes and associated remedies |
+| [ ] | No Unknown placeholder | No problem, cause, or remedy list starts with an Unknown value |
 | [ ] | Descriptive naming applied | Codes use clear alphanumeric identifiers with concise plain-language descriptions |
 | [ ] | Asset records populated | Operating equipment records have a valid Failure Class assigned on their main tab |
 | [ ] | Mobile visibility verified | Technicians can view and navigate the failure hierarchy on mobile work order cards |

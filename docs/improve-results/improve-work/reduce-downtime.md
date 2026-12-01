@@ -40,7 +40,7 @@ World-class maintenance programs keep unplanned downtime below 10% of total oper
 
 When technicians record failure details in free-form notes, analyzing defect trends is difficult. Structured failure codes convert maintenance history into actionable reliability data.
 
-A failure hierarchy follows a three-level parent-child structure headed by a failure class:
+A failure hierarchy follows a four-level parent-child structure headed by a failure class:
 
 1. **Failure Class:** Identifies the broad asset type, such as `PUMP` or `MOTOR`.
 2. **Problem:** Describes the observed symptom, such as `HIGH-TEMP` or `VIBRATION`.

@@ -12,7 +12,7 @@ To establish consistent operational practices across all shifts and plant zones,
 
 1. **Standard Job Plans:** Provide unambiguous, numbered task instructions, safety lockout requirements, estimated labor hours, and required spare parts.
 2. **Uniform Craft and Labor structures:** Define enterprise-wide craft codes, skill levels, and hourly billing rates.
-3. **Structured Failure Hierarchies:** Enforce a common three-tier Problem, Cause, and Remedy taxonomy across all equipment classes.
+3. **Structured Failure Hierarchies:** Enforce a common four-level hierarchy across all equipment classes, headed by a failure class and followed by Problem, Cause, and Remedy.
 4. **Digital Inspection Forms:** Replace informal walk-through checklists with version-controlled inspection templates.
 
 ### Table 1: Cross-team standardization pillars in Maximo Application Suite Select
