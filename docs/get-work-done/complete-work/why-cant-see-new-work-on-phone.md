@@ -8,6 +8,13 @@ search:
 
 You were assigned a work order, but it does not appear in IBM Maximo Mobile. In most cases, the app is offline, your session has expired, or the app has not synced yet.
 
+## Find the cause step by step
+
+Work through the checks in the figure from top to bottom. The first three checks are on your device, and you can fix them yourself. The last two need your supervisor or your administrator.
+
+<img src="../../images/decision_tree_mobile_new_work.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
+<p class="figure-caption">Figure 1: Decision tree for finding why new work is missing in IBM Maximo Mobile</p>
+
 ## Quick reference
 
 ### Table 1: Causes and what to do

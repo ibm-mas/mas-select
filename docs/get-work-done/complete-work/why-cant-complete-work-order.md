@@ -4,6 +4,13 @@ You might see errors like "Status cannot be changed" or not see the Complete opt
 
 *Looking to troubleshoot completion blockers right away? [Skip to completion blocker checklist ↓](#completion-blocker-checklist)*
 
+## Find the cause step by step
+
+Work through the checks in the figure from top to bottom. The first checks are ones you can fix yourself. The last check needs your supervisor or administrator. Your organization's setup decides which status changes and conditions apply, so a check might not apply to you.
+
+<img src="../../images/decision_tree_complete_work_order.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
+<p class="figure-caption">Figure 1: Decision tree for finding why a work order cannot be completed</p>
+
 ## Common causes
 
 ### You don't have permission
@@ -14,9 +21,9 @@ Your security group might not allow you to change work order status or complete 
 
 ### Work order is not in the correct status
 
-You can only complete work orders that are in progress. If the work order is in a different status, such as "Approved" or "On Hold", you need to change it to "In Progress" first.
+Your organization's setup decides which statuses a work order can be completed from. A status such as "In Progress" usually allows it. A status such as "Approved" or "On Hold" might not.
 
-**What to do**: Check the current status and move it to "In Progress" before trying to complete it.
+**What to do**: Check the current status. If it does not allow completion, change it to a status that does, such as "In Progress", before you try to complete the work order. If you are unsure which status to use, ask your supervisor.
 
 ### An approval or business rule is controlling status changes
 
@@ -97,7 +104,7 @@ Use this checklist to identify and resolve blockers preventing work order comple
 
 | Check | Item | What to verify |
 | :--- | :--- | :--- |
-| [ ] | Work order in progress | Current work order status is set to INPRG, not WAPPR, WSCHED, or WMATL |
+| [ ] | Work order status | Current work order status allows completion, such as INPRG. Statuses such as WAPPR, WSCHED, or WMATL might not |
 | [ ] | Labor actuals entered | Actual labor hours with start and finish times are recorded for all assigned technicians |
 | [ ] | Material actuals recorded | Materials and parts used on the job are issued and charged to the work order |
 | [ ] | Child tasks completed | All child task assignments and mandatory inspection forms are marked completed |

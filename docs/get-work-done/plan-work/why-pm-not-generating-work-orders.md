@@ -10,6 +10,13 @@ You set up a preventive maintenance record, called a PM, but the work order you 
 
 *Looking to troubleshoot right away? [Skip to the PM generation checklist ↓](#pm-generation-checklist)*
 
+## Find the cause step by step
+
+Work through the checks in the figure from top to bottom. The first checks always stop a PM from generating. The later checks depend on the schedule. Timing comes last, because it resolves itself.
+
+<img src="../../images/decision_tree_pm_not_generating.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
+<p class="figure-caption">Figure 1: Decision tree for finding why a PM is not generating work orders</p>
+
 ## Common causes
 
 ### The PM is not active

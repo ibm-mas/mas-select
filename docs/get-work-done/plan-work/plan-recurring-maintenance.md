@@ -82,6 +82,11 @@ This setting controls when the next work order is generated.
 
 Use a fixed schedule for most time-based PMs. Use floating only when the next maintenance interval should genuinely depend on when the last job was finished, such as usage-based or condition-driven work.
 
+The figure shows how to choose. A floating schedule is only safe when every work order gets closed or cancelled, because one open work order stops the PM.
+
+<img src="../../images/decision_tree_fixed_or_floating.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
+<p class="figure-caption">Figure 1: Decision tree for choosing a fixed or floating schedule</p>
+
 ### Step 4: Set lead time (optional but recommended)
 
 Lead time tells the system when to create the work order before it's due.

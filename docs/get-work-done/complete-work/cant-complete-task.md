@@ -22,6 +22,13 @@ Sometimes you can't finish work because parts aren't available, you need help, o
 - Check back periodically on blocked work to see if it can be resumed
 - Update notes if the situation changes or you learn more
 
+## Find your blocker step by step
+
+Work through the checks in the figure from top to bottom and stop at the first one that applies. Safety comes first, because unsafe conditions mean you stop work. Each outcome names the status to set. The sections below give the details.
+
+<img src="../../images/decision_tree_blocked_task.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
+<p class="figure-caption">Figure 1: Decision tree for choosing what to do when you cannot complete a task</p>
+
 ## Common reasons you can't complete work
 
 ### Missing parts or materials
