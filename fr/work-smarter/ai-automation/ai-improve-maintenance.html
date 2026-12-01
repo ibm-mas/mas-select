@@ -496,6 +496,17 @@
       
         
   
+    <cds-side-nav-menu-item href="../../get-work-done/setup-control/plan-your-failure-hierarchy.html" class="nav-level-4">
+      Planifier votre hiérarchie des pannes
+    </cds-side-nav-menu-item>
+  
+
+      
+    
+      
+      
+        
+  
     <cds-side-nav-menu-item href="../../get-work-done/setup-control/prepare-data-for-import.html" class="nav-level-4">
       Préparer les données à importer
     </cds-side-nav-menu-item>
@@ -1330,7 +1341,7 @@
 </tr>
 <tr>
 <td><strong><abbr title="A standardized code used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classification, breakdown code, or fault code">Failure code</abbr> suggestion</strong></td>
-<td>Matches technician descriptions to the three-tier failure hierarchy</td>
+<td>Matches technician descriptions to the four-level failure hierarchy</td>
 <td>Standardized Failure Codes and historic closed <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr></td>
 <td>AI Configuration</td>
 </tr>
@@ -1379,7 +1390,7 @@
 <h3 id="tip-standardize-historical-data-before-enabling-ai-classification">💡 Tip: Standardize historical data before enabling AI classification<a class="headerlink" href="#tip-standardize-historical-data-before-enabling-ai-classification" title="Permanent link">¤</a></h3>
 <p>AI failure recommendations depend directly on the quality of your historical records. If past <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> contain unstandardized free text, the AI model will suggest inaccurate failure paths. Enforce clean Failure Codes on new <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> to establish a dependable training baseline.</p>
 <h2 id="real-world-scenario-failure-code-assistance-at-the-ice-cream-plant">Real-world scenario: <abbr title="A standardized code used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classification, breakdown code, or fault code">Failure code</abbr> assistance at the Ice Cream Plant<a class="headerlink" href="#real-world-scenario-failure-code-assistance-at-the-ice-cream-plant" title="Permanent link">¤</a></h2>
-<p>When a technician services Filler FL-02 for a mechanical seal failure, they might enter <em>Replaced worn seal on filler pump due to product leakage</em>.</p>
+<p>When a technician services Filler FL-02 for a mechanical seal failure, they might enter "Replaced worn seal on filler pump due to product leakage".</p>
 <p>Instead of requiring the technician to search through hundreds of <abbr title="A standardized code used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classification, breakdown code, or fault code">failure code</abbr> records:</p>
 <ol>
 <li>The AI model analyzes the work text.</li>

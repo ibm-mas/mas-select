@@ -496,6 +496,17 @@
       
         
   
+    <cds-side-nav-menu-item href="plan-your-failure-hierarchy.html" class="nav-level-4">
+      Planifier votre hiérarchie des pannes
+    </cds-side-nav-menu-item>
+  
+
+      
+    
+      
+      
+        
+  
     <cds-side-nav-menu-item href="prepare-data-for-import.html" class="nav-level-4">
       Préparer les données à importer
     </cds-side-nav-menu-item>
@@ -1279,6 +1290,8 @@
     <cds-select id="breadcrumbs-toc" inline="" placeholder="..." oninput="changeAnchor(this.value)">
     
     
+      <cds-select-item value="#do-i-need-a-location-hierarchy">Do I need a location hierarchy?</cds-select-item>
+    
       <cds-select-item value="#core-principles-for-planning-your-hierarchy">Core principles for planning your hierarchy</cds-select-item>
     
       <cds-select-item value="#what-a-good-location-hierarchy-looks-like">What a good location hierarchy looks like</cds-select-item>
@@ -1308,7 +1321,24 @@
 <p>Your <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy is the map of the places where your <abbr title="Pieces of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machines, or units">assets</abbr> are operated, stored, or repaired. It organizes those places into a clear parent-child structure. A place can be a building, a room, a section of a map grid, or a telephone pole.</p>
 <p>When loading data into Maximo Application Suite Select, <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> must be established before you load equipment, <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr>, or <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr>, as outlined in <a href="correct-load-order.html">What is the correct load order?</a>.</p>
 <p><em>Looking to verify your <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy structure right away? <a href="#location-hierarchy-planning-checklist">Skip to <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy planning checklist ↓</a></em></p>
-<p>A <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy lets you find work across an entire building or drill down to a single room. How much structure you need depends on your operation. A plant with a few rooms needs far less than a <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">site</abbr> with many buildings and floors.</p>
+<h2 id="do-i-need-a-location-hierarchy">Do I need a <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy?<a class="headerlink" href="#do-i-need-a-location-hierarchy" title="Permanent link">¤</a></h2>
+<p>Start with what you want to get from it, not with how big your operation is. The number of <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> or users does not decide whether a hierarchy helps you. A <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy lets you:</p>
+<ul>
+<li>See all work for a building or floor, not only for a single room.</li>
+<li>Drill down from a building to a floor to a room.</li>
+<li>Help technicians know where to go.</li>
+</ul>
+<p>Ask yourself these questions:</p>
+<ul>
+<li>Do you raise <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> against rooms, but want to see all the <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> for floor three? If yes, you need a hierarchy.</li>
+<li>Do you have more than one plant, or floors or sections that run different processes? If yes, a hierarchy helps people find the right place.</li>
+<li>Do you work in one large room or one small building, and have no need to group or drill down? If yes, you may not need to break it down.</li>
+</ul>
+<p>If you do not need to see grouped work or drill down, you do not need a hierarchy. Start with a flat list of <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> and add structure only when it helps people find or group their work.</p>
+<p>The figure shows how to decide. Start with whether you want to see work grouped by building or floor.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../images/decision_tree_need_location_hierarchy.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../../images/decision_tree_need_location_hierarchy.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;"></a></p>
+<p class="figure-caption">Figure 1: Decision tree for deciding whether you need a location hierarchy</p>
+
 <div class="video-embed">
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../images/video_placeholder_location_hierarchy.svg" data-title="Video preview: Building an effective location hierarchy (about 2 minutes)." data-desc-position="bottom"><img src="../../../images/video_placeholder_location_hierarchy.svg" alt="Video preview: Building an effective location hierarchy (about 2 minutes)." style="width: 100%; border-radius: 4px; display: block;"></a></p>
 </div>
@@ -1337,6 +1367,13 @@
 </ul>
 <p>For example, in the ice cream plant, the primary system follows the physical layout. A secondary Refrigeration system can group <code>Cold storage</code> and <code>Freezer Tunnel</code>, so a supervisor can see everything that keeps product cold in one view. The primary system is not affected, and a search for <code>Production building</code> still covers every room in that building's branch.</p>
 <p>Keep your primary system based on place. Use secondary systems for functional views, so you do not have to change the physical layout to get them.</p>
+<p>A <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> must belong to a system to be part of a hierarchy. One default primary system is enough for most operations, so you do not need to create more than one to start.</p>
+<p>When you search for <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> by <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy in Work Order Tracking, for example by typing <code>floor 3</code>, the results include work at or below that <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr>. The search covers only the primary system, so keep the places you search by in your primary system.</p>
+<p>Using more than one system can get confusing. Add a secondary system only when you have a clear reason to group the same <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> another way.</p>
+<div class="admonition warning">
+<p class="admonition-title">TODO: Confirm with a subject matter expert</p>
+<p>[SME confirmation required: confirm whether a <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> in Maximo Application Suite Select must belong to a system to be part of a hierarchy, whether one default primary system is created automatically, and whether the <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy search in Work Order Tracking covers only the primary system.]</p>
+</div>
 <div class="admonition warning">
 <p class="admonition-title">TODO: Confirm with a subject matter expert</p>
 <p>[SME confirmation required: confirm whether Maximo Application Suite Select also supports network systems, and how an administrator creates a secondary system. The previous version of this page mentioned network systems.]</p>
@@ -1391,7 +1428,7 @@
 <li><strong>Cold storage</strong> and <strong>Main storeroom</strong> are separate operating <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> directly under <strong>Ice cream main plant</strong>.</li>
 </ul>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../images/sample_location_hierarchy.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../../images/sample_location_hierarchy.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;"></a></p>
-<p class="figure-caption">Figure 1: Sample location hierarchy for Ice cream main plant</p>
+<p class="figure-caption">Figure 2: Sample location hierarchy for Ice cream main plant</p>
 
 <h3 id="why-this-structure-works">Why this structure works<a class="headerlink" href="#why-this-structure-works" title="Permanent link">¤</a></h3>
 <p>This layout succeeds because it mirrors the physical layout of the plant while meeting everyday operational and reporting needs:</p>
@@ -1408,9 +1445,9 @@
 <p>Review these common planning scenarios to test your understanding before building your own hierarchy.</p>
 <h3 id="problem-1-which-place-is-each-restroom-in">Problem 1: Which place is each restroom in?<a class="headerlink" href="#problem-1-which-place-is-each-restroom-in" title="Permanent link">¤</a></h3>
 <p>The plant has two restrooms. In the hierarchy below, both are placed under a separate parent <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> named <code>Restrooms</code>.</p>
-<p>Figure 2 illustrates the flawed functional grouping where restrooms across different areas, <code>Production building restroom</code> and <code>Packaging zone restroom</code>, are grouped together under a separate <code>Restrooms</code> parent instead of within their respective physical buildings.</p>
+<p>Figure 3 illustrates the flawed functional grouping where restrooms across different areas, <code>Production building restroom</code> and <code>Packaging zone restroom</code>, are grouped together under a separate <code>Restrooms</code> parent instead of within their respective physical buildings.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../images/sample_location_hierarchy_grouped_by_use.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../../images/sample_location_hierarchy_grouped_by_use.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;"></a></p>
-<p class="figure-caption">Figure 2: Problem 1: Restrooms grouped by functional use instead of physical location</p>
+<p class="figure-caption">Figure 3: Problem 1: Restrooms grouped by functional use instead of physical location</p>
 
 <p>A supervisor searches for the <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> for <code>Production building</code> for the past quarter. What goes wrong?</p>
 <details>
@@ -1418,16 +1455,16 @@
 <p>The <code>Production building restroom</code> is omitted from the results because it sits under <code>Restrooms</code>, not under <code>Production building</code>.</p>
 <p>The hierarchy was grouped by functional use rather than physical <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr>.</p>
 <p><strong>What to do instead:</strong> Place each restroom under the physical area where it is located. <code>Production building restroom</code> belongs under <code>Production building</code>. <code>Packaging zone restroom</code> belongs under <code>Packaging zone</code>.</p>
-<p>Figure 3 shows the corrected physical structure where <code>Production building restroom</code> sits directly under <code>Production building</code>, and <code>Packaging zone restroom</code> sits under <code>Packaging zone</code>.</p>
+<p>Figure 4 shows the corrected physical structure where <code>Production building restroom</code> sits directly under <code>Production building</code>, and <code>Packaging zone restroom</code> sits under <code>Packaging zone</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../images/sample_location_hierarchy_by_place.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../../images/sample_location_hierarchy_by_place.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;"></a></p>
-<p class="figure-caption">Figure 3: Solution 1: Restrooms placed within their physical parent locations</p>
+<p class="figure-caption">Figure 4: Solution 1: Restrooms placed within their physical parent locations</p>
 <p>If you need to find all restrooms across the plant, assign a common Classification or type rather than creating a functional branch in your primary <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> hierarchy.</p>
 </details>
 <h3 id="problem-2-where-is-the-packaging-zone">Problem 2: Where is the Packaging zone?<a class="headerlink" href="#problem-2-where-is-the-packaging-zone" title="Permanent link">¤</a></h3>
 <p>In the hierarchy below, <code>Packaging zone</code> was added without selecting a parent <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr>.</p>
-<p>Figure 4 shows an orphaned record condition where <code>Packaging zone</code> is created without a parent connection, leaving it disconnected from <code>Production building</code>.</p>
+<p>Figure 5 shows an orphaned record condition where <code>Packaging zone</code> is created without a parent connection, leaving it disconnected from <code>Production building</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../images/sample_location_hierarchy_missing_parent.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../../images/sample_location_hierarchy_missing_parent.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;"></a></p>
-<p class="figure-caption">Figure 4: Problem 2: Packaging zone created as an orphaned record without a parent</p>
+<p class="figure-caption">Figure 5: Problem 2: Packaging zone created as an orphaned record without a parent</p>
 
 <p>What happens when a planner opens <code>Production building</code> in the drilldown tree?</p>
 <details>
@@ -1435,9 +1472,9 @@
 <p><code>Production building</code> displays only <code>Mixing room</code> and <code>Filling line room</code>. <code>Packaging zone</code> is missing from the tree view and from searches for the building.</p>
 <p>Because <code>Packaging zone</code> has no parent, it exists as an orphaned record with no connection to <code>Production building</code>.</p>
 <p><strong>What to do instead:</strong> Assign <code>Production building</code> as the parent <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> for <code>Packaging zone</code>.</p>
-<p>Figure 5 shows the resolved hierarchy where <code>Packaging zone</code> is properly connected to parent <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> <code>Production building</code>.</p>
+<p>Figure 6 shows the resolved hierarchy where <code>Packaging zone</code> is properly connected to parent <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> <code>Production building</code>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../images/sample_location_hierarchy_with_parent.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../../images/sample_location_hierarchy_with_parent.svg" alt="Explained in body text" style="width: 100%; max-width: 480px; display: block; margin: 16px auto;"></a></p>
-<p class="figure-caption">Figure 5: Solution 2: Packaging zone connected to Production building parent location</p>
+<p class="figure-caption">Figure 6: Solution 2: Packaging zone connected to Production building parent location</p>
 </details>
 <h3 id="problem-3-how-many-levels-should-the-plant-have">Problem 3: How many levels should the plant have?<a class="headerlink" href="#problem-3-how-many-levels-should-the-plant-have" title="Permanent link">¤</a></h3>
 <p>Your maintenance team wants to add sub-<abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> under <code>Cold storage</code> for every rack, shelf, and bin. A colleague argues that more detail is always better.</p>
@@ -1594,6 +1631,11 @@
       <div class="md-toc">
         <div class="md-toc__title">On this page</div>
         <ul class="md-toc__list">
+              <li class="md-toc__item">
+                <a href="#do-i-need-a-location-hierarchy" class="md-toc__link" data-md-level="1">
+                  Do I need a location hierarchy?
+                </a>
+              </li>
               <li class="md-toc__item">
                 <a href="#core-principles-for-planning-your-hierarchy" class="md-toc__link" data-md-level="1">
                   Core principles for planning your hierarchy

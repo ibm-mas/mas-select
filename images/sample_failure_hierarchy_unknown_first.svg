@@ -1,0 +1,47 @@
+<svg width="480" height="272" viewBox="0 0 480 272" fill="none" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family:'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+  <title>Problem: Unknown is the first cause in the list</title>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <g class="node">
+    <rect x="16" y="16" width="448" height="48" fill="#ffffff" stroke="#0F62FE" stroke-width="1.5"/>
+    <rect x="16" y="16" width="48" height="48" fill="#0F62FE"/>
+    <g transform="translate(28, 28) scale(0.75)" fill="#ffffff"><path d="M16,23a1.5,1.5,0,1,0,1.5,1.5A1.5,1.5,0,0,0,16,23Z"/><path d="M15 12H17V21H15z"/><path d="M29,30H3a1,1,0,0,1-.8872-1.4614l13-25a1,1,0,0,1,1.7744,0l13,25A1,1,0,0,1,29,30ZM4.6507,28H27.3493l.002-.0033L16.002,6.1714h-.004L4.6487,27.9967Z"/></g>
+    <text x="76" y="35" font-size="11" font-weight="600" fill="#525252" letter-spacing="0.2">PROBLEM</text>
+    <text x="76" y="52" font-size="13" font-weight="600" fill="#161616">LEAK</text>
+  </g>
+  <g class="node">
+    <rect x="56" y="80" width="408" height="48" fill="#ffffff" stroke="#DA1E28" stroke-width="1.5"/>
+    <rect x="56" y="80" width="48" height="48" fill="#DA1E28"/>
+    <g transform="translate(68, 92) scale(0.75)" fill="#ffffff"><path d="M16.002,6.1714h-.004L4.6487,27.9966,4.6506,28H27.3494l.0019-.0034ZM14.875,12h2.25v9h-2.25ZM16,26a1.5,1.5,0,1,1,1.5-1.5A1.5,1.5,0,0,1,16,26Z"/><path d="M29,30H3a1,1,0,0,1-.8872-1.4614l13-25a1,1,0,0,1,1.7744,0l13,25A1,1,0,0,1,29,30ZM4.6507,28H27.3493l.002-.0033L16.002,6.1714h-.004L4.6487,27.9967Z"/></g>
+    <text x="116" y="99" font-size="11" font-weight="600" fill="#525252" letter-spacing="0.2">CAUSE: FIRST IN THE LIST</text>
+    <text x="116" y="116" font-size="13" font-weight="600" fill="#161616">UNKNOWN</text>
+  </g>
+  <g class="connector">
+    <circle cx="36" cy="64" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+    <path d="M 36 64 V 96 Q 36 104 44 104 H 56" fill="none" stroke="#161616" stroke-width="1.5"/>
+    <circle cx="56" cy="104" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+  </g>
+  <g class="node">
+    <rect x="56" y="144" width="408" height="48" fill="#EDF5FF" stroke="#0F62FE" stroke-width="1.5"/>
+    <rect x="56" y="144" width="48" height="48" fill="#0F62FE"/>
+    <g transform="translate(68, 156) scale(0.75)" fill="#ffffff"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2Zm0,26A12,12,0,1,1,28,16,12,12,0,0,1,16,28Z"/><circle cx="16" cy="23.5" r="1.5"/><path d="M17,8H15.5A4.49,4.49,0,0,0,11,12.5V13h2v-.5A2.5,2.5,0,0,1,15.5,10H17a2.5,2.5,0,0,1,0,5H15v4.5h2V17a4.5,4.5,0,0,0,0-9Z"/></g>
+    <text x="116" y="163" font-size="11" font-weight="600" fill="#525252" letter-spacing="0.2">CAUSE</text>
+    <text x="116" y="180" font-size="13" font-weight="600" fill="#161616">SEAL_WEAR</text>
+  </g>
+  <g class="connector">
+    <circle cx="36" cy="64" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+    <path d="M 36 64 V 160 Q 36 168 44 168 H 56" fill="none" stroke="#161616" stroke-width="1.5"/>
+    <circle cx="56" cy="168" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+  </g>
+  <g class="node">
+    <rect x="56" y="208" width="408" height="48" fill="#EDF5FF" stroke="#0F62FE" stroke-width="1.5"/>
+    <rect x="56" y="208" width="48" height="48" fill="#0F62FE"/>
+    <g transform="translate(68, 220) scale(0.75)" fill="#ffffff"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2Zm0,26A12,12,0,1,1,28,16,12,12,0,0,1,16,28Z"/><circle cx="16" cy="23.5" r="1.5"/><path d="M17,8H15.5A4.49,4.49,0,0,0,11,12.5V13h2v-.5A2.5,2.5,0,0,1,15.5,10H17a2.5,2.5,0,0,1,0,5H15v4.5h2V17a4.5,4.5,0,0,0,0-9Z"/></g>
+    <text x="116" y="227" font-size="11" font-weight="600" fill="#525252" letter-spacing="0.2">CAUSE</text>
+    <text x="116" y="244" font-size="13" font-weight="600" fill="#161616">GASKET_FAILURE</text>
+  </g>
+  <g class="connector">
+    <circle cx="36" cy="64" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+    <path d="M 36 64 V 224 Q 36 232 44 232 H 56" fill="none" stroke="#161616" stroke-width="1.5"/>
+    <circle cx="56" cy="232" r="3" fill="#ffffff" stroke="#161616" stroke-width="1.5"/>
+  </g>
+</svg>

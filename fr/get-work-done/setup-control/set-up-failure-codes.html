@@ -496,6 +496,17 @@
       
         
   
+    <cds-side-nav-menu-item href="plan-your-failure-hierarchy.html" class="nav-level-4">
+      Planifier votre hiérarchie des pannes
+    </cds-side-nav-menu-item>
+  
+
+      
+    
+      
+      
+        
+  
     <cds-side-nav-menu-item href="prepare-data-for-import.html" class="nav-level-4">
       Préparer les données à importer
     </cds-side-nav-menu-item>
@@ -1279,6 +1290,8 @@
     <cds-select id="breadcrumbs-toc" inline="" placeholder="..." oninput="changeAnchor(this.value)">
     
     
+      <cds-select-item value="#why-does-the-failure-hierarchy-matter">Why does the failure hierarchy matter?</cds-select-item>
+    
       <cds-select-item value="#the-four-tier-failure-hierarchy-architecture">The four-tier failure hierarchy architecture</cds-select-item>
     
       <cds-select-item value="#step-1-create-a-failure-hierarchy-in-failure-codes">Step 1: Create a failure hierarchy in Failure Codes</cds-select-item>
@@ -1308,7 +1321,11 @@
 <p>Structured <abbr title="Standardized codes used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classifications, breakdown codes, or fault codes">failure codes</abbr> convert subjective technician remarks into standardized reliability data. When technicians record repairs using consistent <abbr title="Standardized codes used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classifications, breakdown codes, or fault codes">failure codes</abbr>, maintenance engineers can track defect trends, identify recurring root causes, and justify equipment redesigns or warranty claims.</p>
 <p>In Maximo Application Suite Select, <abbr title="Standardized codes used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classifications, breakdown codes, or fault codes">failure codes</abbr> are organized into a four-tier hierarchy headed by a Failure Class, followed by Problem, Cause, and Remedy codes configured in the Failure Codes application.</p>
 <p>Maximo Application Suite Select includes some <abbr title="Standardized codes used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classifications, breakdown codes, or fault codes">failure codes</abbr>. You can use them as they are, or add your own to match your equipment.</p>
+<p>To decide what your hierarchy should contain before you build it, see <a href="plan-your-failure-hierarchy.html">How do I plan my failure hierarchy?</a></p>
 <p><em>Looking to verify your <abbr title="A standardized code used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classification, breakdown code, or fault code">failure code</abbr> configuration right away? <a href="#failure-code-setup-verification-checklist">Skip to <abbr title="A standardized code used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classification, breakdown code, or fault code">failure code</abbr> setup verification checklist ↓</a></em></p>
+<h2 id="why-does-the-failure-hierarchy-matter">Why does the failure hierarchy matter?<a class="headerlink" href="#why-does-the-failure-hierarchy-matter" title="Permanent link">¤</a></h2>
+<p>The failure class decides which problems, causes, and remedies a technician can choose. When an <abbr title="Any piece of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machine, or unit">asset</abbr> has a failure class, the technician navigates only the choices that belong to that class, as shown in Figure 2. A well defined hierarchy gives technicians specific choices to pick from. A poorly defined one fills your history with values that cannot tell you what is failing or why.</p>
+<p>Set up the hierarchy now, before technicians record failures. It is easier than correcting records later.</p>
 <h2 id="the-four-tier-failure-hierarchy-architecture">The four-tier failure hierarchy architecture<a class="headerlink" href="#the-four-tier-failure-hierarchy-architecture" title="Permanent link">¤</a></h2>
 <p>A failure hierarchy structures failure reporting from initial symptom down to corrective action.</p>
 <p>Figure 1 illustrates the four-tier failure hierarchy architecture:</p>
@@ -1413,6 +1430,7 @@
 <li><strong>Creating too many failure classes:</strong> Keep your initial failure class list focused on 5 to 10 major equipment families, such as Pumps, Motors, Conveyors, Refrigeration, and Electrical. Avoid creating a unique failure class for every individual machine model.</li>
 <li><strong>Using vague problem descriptions:</strong> Do not create codes named <em>Broken</em>, <em>Damaged</em>, or <em>Failed</em>. Use specific physical symptoms, such as <em>High Vibration</em>, <em>Overheating</em>, <em>Jammed</em>, or <em>Leaking</em>.</li>
 <li><strong>Omitting remedy codes:</strong> Recording only what broke without recording which remedy succeeded prevents reliability teams from knowing which repair procedures are most effective.</li>
+<li><strong>Putting an Unknown value first in a list:</strong> If the first problem, cause, or remedy in a list is <em>Unknown</em>, users can choose it every time, and your data stops showing what is failing. Do not create that choice. Define specific values for the problems, causes, and remedies you expect, and add new values as you find gaps.</li>
 </ul>
 <h2 id="failure-code-setup-verification-checklist"><abbr title="A standardized code used to categorize and track equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; failure classification, breakdown code, or fault code">Failure code</abbr> setup verification checklist<a class="headerlink" href="#failure-code-setup-verification-checklist" title="Permanent link">¤</a></h2>
 <p>Use this checklist to confirm your failure hierarchies are ready for operational use.</p>
@@ -1438,6 +1456,11 @@
 </tr>
 <tr>
 <td>[ ]</td>
+<td>No Unknown placeholder</td>
+<td>No problem, cause, or remedy list starts with an Unknown value</td>
+</tr>
+<tr>
+<td>[ ]</td>
 <td>Descriptive naming applied</td>
 <td>Codes use clear alphanumeric identifiers with concise plain-language descriptions</td>
 </tr>
@@ -1460,6 +1483,7 @@
 </table>
 <h2 id="related-topics">Related topics<a class="headerlink" href="#related-topics" title="Permanent link">¤</a></h2>
 <ul>
+<li><a href="plan-your-failure-hierarchy.html">How do I plan my failure hierarchy?</a></li>
 <li><a href="../manage-assets/asset-fails.html">What happens when an <abbr title="Any piece of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machine, or unit">asset</abbr> fails?</a></li>
 <li><a href="../../improve-results/improve-work/reduce-downtime.html">How do I reduce <abbr title="The period when equipment is not operational or available for use.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; outage, production loss, or equipment unavailable">downtime</abbr>?</a></li>
 <li><a href="../../improve-results/improve-data/make-data-reliable.html">How do I make data reliable?</a></li>
@@ -1506,6 +1530,11 @@
       <div class="md-toc">
         <div class="md-toc__title">On this page</div>
         <ul class="md-toc__list">
+              <li class="md-toc__item">
+                <a href="#why-does-the-failure-hierarchy-matter" class="md-toc__link" data-md-level="1">
+                  Why does the failure hierarchy matter?
+                </a>
+              </li>
               <li class="md-toc__item">
                 <a href="#the-four-tier-failure-hierarchy-architecture" class="md-toc__link" data-md-level="1">
                   The four-tier failure hierarchy architecture

@@ -496,6 +496,17 @@
       
         
   
+    <cds-side-nav-menu-item href="../setup-control/plan-your-failure-hierarchy.html" class="nav-level-4">
+      Plan your failure hierarchy
+    </cds-side-nav-menu-item>
+  
+
+      
+    
+      
+      
+        
+  
     <cds-side-nav-menu-item href="../setup-control/prepare-data-for-import.html" class="nav-level-4">
       Prepare data for import
     </cds-side-nav-menu-item>
@@ -1389,6 +1400,10 @@
 <li><strong>Floating schedule</strong>: The next <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> is not created until the previous one reaches a completed, closed, or cancelled <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr>. If a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> is never closed, the PM stops generating entirely, with no warning. One missed closure can silently halt maintenance on an <abbr title="Any piece of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machine, or unit">asset</abbr> indefinitely.</li>
 </ul>
 <p>Use a fixed schedule for most time-based PMs. Use floating only when the next maintenance interval should genuinely depend on when the last job was finished, such as usage-based or condition-driven work.</p>
+<p>The figure shows how to choose. A floating schedule is only safe when every <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> gets closed or cancelled, because one open <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> stops the PM.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/decision_tree_fixed_or_floating.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../images/decision_tree_fixed_or_floating.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;"></a></p>
+<p class="figure-caption">Figure 1: Decision tree for choosing a fixed or floating schedule</p>
+
 <h3 id="step-4-set-lead-time-optional-but-recommended">Step 4: Set lead time (optional but recommended)<a class="headerlink" href="#step-4-set-lead-time-optional-but-recommended" title="Permanent link">¤</a></h3>
 <p>Lead time tells the system when to create the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> before it's due.</p>
 <p>Example: Set 7 days lead time. The system creates the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> a week early. This gives you time to get parts and schedule workers.</p>
