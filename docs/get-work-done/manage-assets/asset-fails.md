@@ -261,6 +261,7 @@ Failures tell you what broke. Asset history tells you the full story: all mainte
 - [How do I classify assets?](classify-assets.md)
 - [How do I complete a job?](../complete-work/complete-job.md)
 - [How do I set up failure codes?](../setup-control/set-up-failure-codes.md)
+- [How do I plan my failure hierarchy?](../setup-control/plan-your-failure-hierarchy.md)
 
 ---
 

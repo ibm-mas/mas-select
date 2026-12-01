@@ -258,6 +258,8 @@ Meter readings can drive preventive maintenance schedules and trigger corrective
 
 [How do I set up meters and meter groups?](../get-work-done/setup-control/set-up-meters.md)
 
+[How do I plan my failure hierarchy?](../get-work-done/setup-control/plan-your-failure-hierarchy.md)
+
 [How do I set up failure codes?](../get-work-done/setup-control/set-up-failure-codes.md)
 
 [How do I create inspection forms?](../get-work-done/setup-control/create-inspection-forms.md)

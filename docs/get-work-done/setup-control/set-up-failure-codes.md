@@ -12,6 +12,8 @@ In Maximo Application Suite Select, failure codes are organized into a four-tier
 
 Maximo Application Suite Select includes some failure codes. You can use them as they are, or add your own to match your equipment.
 
+To decide what your hierarchy should contain before you build it, see [How do I plan my failure hierarchy?](plan-your-failure-hierarchy.md)
+
 *Looking to verify your failure code configuration right away? [Skip to failure code setup verification checklist ↓](#failure-code-setup-verification-checklist)*
 
 ## Why does the failure hierarchy matter?
@@ -125,6 +127,7 @@ Use this checklist to confirm your failure hierarchies are ready for operational
 
 ## Related topics
 
+- [How do I plan my failure hierarchy?](plan-your-failure-hierarchy.md)
 - [What happens when an asset fails?](../manage-assets/asset-fails.md)
 - [How do I reduce downtime?](../../improve-results/improve-work/reduce-downtime.md)
 - [How do I make data reliable?](../../improve-results/improve-data/make-data-reliable.md)

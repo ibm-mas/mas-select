@@ -38,6 +38,8 @@ Import supporting records before importing locations or assets that reference th
 
 **Why this matters**: Locations and assets reference these records. If the referenced data does not exist, the import fails.
 
+To plan your failure classes before you load them, see [How do I plan my failure hierarchy?](plan-your-failure-hierarchy.md)
+
 ### 2. Locations in hierarchy order
 
 Import locations from top to bottom of the hierarchy:

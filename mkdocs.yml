@@ -98,6 +98,7 @@ plugins:
             Decide location, asset, or spare part: 'Décider : emplacement, actif ou pièce de rechange'
             Plan your location hierarchy: Planifier votre hiérarchie d'emplacements
             Plan your asset hierarchy: Planifier votre hiérarchie d'actifs
+            Plan your failure hierarchy: Planifier votre hiérarchie des pannes
             Plan your preventive maintenance strategy: Planifier votre stratégie de maintenance préventive
             Plan your storeroom and inventory strategy: Planifier votre stratégie de magasin et de stock
             Prepare data for import: Préparer les données à importer
@@ -236,6 +237,7 @@ nav:
         - Decide location, asset, or spare part: get-work-done/setup-control/decide-location-asset-spare-part.md
         - Plan your location hierarchy: get-work-done/setup-control/plan-your-location-hierarchy.md
         - Plan your asset hierarchy: get-work-done/setup-control/plan-your-asset-hierarchy.md
+        - Plan your failure hierarchy: get-work-done/setup-control/plan-your-failure-hierarchy.md
         - Prepare data for import: get-work-done/setup-control/prepare-data-for-import.md
         - Get data into system: get-work-done/setup-control/get-data-into-system.md
         - Fix import errors: get-work-done/setup-control/why-does-asset-import-fail.md
