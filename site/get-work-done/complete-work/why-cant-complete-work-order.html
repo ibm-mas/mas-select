@@ -1278,6 +1278,8 @@
     <cds-select id="breadcrumbs-toc" inline="" placeholder="..." oninput="changeAnchor(this.value)">
     
     
+      <cds-select-item value="#find-the-cause-step-by-step">Find the cause step by step</cds-select-item>
+    
       <cds-select-item value="#common-causes">Common causes</cds-select-item>
     
       <cds-select-item value="#why-is-the-complete-status-missing">Why is the Complete status missing?</cds-select-item>
@@ -1303,13 +1305,18 @@
             <h1 id="why-cant-i-complete-a-work-order">Why can't I complete a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr>?<a class="headerlink" href="#why-cant-i-complete-a-work-order" title="Permanent link">¤</a></h1>
 <p>You might see errors like "<abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">Status</abbr> cannot be changed" or not see the Complete option at all.</p>
 <p><em>Looking to troubleshoot completion blockers right away? <a href="#completion-blocker-checklist">Skip to completion blocker checklist ↓</a></em></p>
+<h2 id="find-the-cause-step-by-step">Find the cause step by step<a class="headerlink" href="#find-the-cause-step-by-step" title="Permanent link">¤</a></h2>
+<p>Work through the checks in the figure from top to bottom. The first checks are ones you can fix yourself. The last check needs your supervisor or administrator. Your organization's setup decides which <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> changes and conditions apply, so a check might not apply to you.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/decision_tree_complete_work_order.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../images/decision_tree_complete_work_order.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;"></a></p>
+<p class="figure-caption">Figure 1: Decision tree for finding why a work order cannot be completed</p>
+
 <h2 id="common-causes">Common causes<a class="headerlink" href="#common-causes" title="Permanent link">¤</a></h2>
 <h3 id="you-dont-have-permission">You don't have permission<a class="headerlink" href="#you-dont-have-permission" title="Permanent link">¤</a></h3>
 <p>Your <abbr title="A collection of users who share the same application access and permissions.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; permission group, access group, user group, or role">security group</abbr> might not allow you to change <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> or complete work.</p>
 <p><strong>What to do</strong>: Contact your supervisor or system administrator to verify your permissions.</p>
 <h3 id="work-order-is-not-in-the-correct-status"><abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">Work order</abbr> is not in the correct <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr><a class="headerlink" href="#work-order-is-not-in-the-correct-status" title="Permanent link">¤</a></h3>
-<p>You can only complete <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> that are in progress. If the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> is in a different <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr>, such as "Approved" or "On Hold", you need to change it to "In Progress" first.</p>
-<p><strong>What to do</strong>: Check the current <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> and move it to "In Progress" before trying to complete it.</p>
+<p>Your organization's setup decides which statuses a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> can be completed from. A <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> such as "In Progress" usually allows it. A <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> such as "Approved" or "On Hold" might not.</p>
+<p><strong>What to do</strong>: Check the current <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr>. If it does not allow completion, change it to a <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> that does, such as "In Progress", before you try to complete the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr>. If you are unsure which <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> to use, ask your supervisor.</p>
 <h3 id="an-approval-or-business-rule-is-controlling-status-changes">An approval or business rule is controlling <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> changes<a class="headerlink" href="#an-approval-or-business-rule-is-controlling-status-changes" title="Permanent link">¤</a></h3>
 <p>Some organizations configure approval rules and requirements that control which <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> changes are allowed and when.</p>
 <p><strong>What to do</strong>: Complete any required prerequisite steps, or contact your supervisor if you're unsure what's required.</p>
@@ -1371,8 +1378,8 @@
 <tbody>
 <tr>
 <td style="text-align: left;">[ ]</td>
-<td style="text-align: left;"><abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">Work order</abbr> in progress</td>
-<td style="text-align: left;">Current <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> is set to INPRG, not WAPPR, WSCHED, or WMATL</td>
+<td style="text-align: left;"><abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">Work order</abbr> <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr></td>
+<td style="text-align: left;">Current <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> allows completion, such as INPRG. Statuses such as WAPPR, WSCHED, or WMATL might not</td>
 </tr>
 <tr>
 <td style="text-align: left;">[ ]</td>
@@ -1457,6 +1464,11 @@
       <div class="md-toc">
         <div class="md-toc__title">On this page</div>
         <ul class="md-toc__list">
+              <li class="md-toc__item">
+                <a href="#find-the-cause-step-by-step" class="md-toc__link" data-md-level="1">
+                  Find the cause step by step
+                </a>
+              </li>
               <li class="md-toc__item">
                 <a href="#common-causes" class="md-toc__link" data-md-level="1">
                   Common causes

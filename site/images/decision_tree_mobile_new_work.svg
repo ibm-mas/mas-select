@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 784" width="1080" height="784" role="img" aria-labelledby="t d" style="background:#ffffff; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <title id="t">Why can't I see new work in IBM Maximo Mobile?</title>
+  <desc id="d">Decision tree. Start when new work is missing in the app. Check 1: is the device online. If not, restore your connection. Check 2: is your session active. If not, sign in again. Check 3: has the app synced. If not, sync the app. Check 4: is the work order assigned to you. If not, ask your supervisor. If all checks pass, ask your administrator to check the data download settings.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#161616"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect class="node" id="s0" x="32" y="32" width="448" height="64" rx="8" ry="8" fill="#f4f4f4" stroke="#6f6f6f" stroke-width="1"/>
+  <path d="M 40 32 Q 32 32 32 40 V 88 Q 32 96 40 96 Z" fill="#6f6f6f"/>
+  <g transform="translate(56 52) scale(0.75)" fill="#161616"><path d="M6,30H4V2H28l-5.8,9L28,20H6ZM6,18H24.33L19.8,11l4.53-7H6Z"/></g>
+  <text x="96" y="60" font-size="14" font-weight="600" fill="#161616">Start here</text>
+  <text x="96" y="80" font-size="14" fill="#161616">New work is missing in the app</text>
+  <rect class="node" id="s1" x="32" y="144" width="448" height="64" rx="8" ry="8" fill="#edf5ff" stroke="#0f62fe" stroke-width="1"/>
+  <path d="M 40 144 Q 32 144 32 152 V 200 Q 32 208 40 208 Z" fill="#0f62fe"/>
+  <g transform="translate(56 164) scale(0.75)" fill="#161616"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2Zm0,26A12,12,0,1,1,28,16,12,12,0,0,1,16,28Z"/><circle cx="16" cy="23.5" r="1.5"/><path d="M17,8H15.5A4.49,4.49,0,0,0,11,12.5V13h2v-.5A2.5,2.5,0,0,1,15.5,10H17a2.5,2.5,0,0,1,0,5H15v4.5h2V17a4.5,4.5,0,0,0,0-9Z"/></g>
+  <text x="96" y="172" font-size="14" font-weight="600" fill="#161616">Is the device online?</text>
+  <text x="96" y="192" font-size="14" fill="#161616">No airplane mode, and a working connection</text>
+  <path class="connector" id="k1" data-from="s0" data-to="s1" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 256 96 V 144"/>
+  <rect class="node" id="f1" x="544" y="144" width="504" height="64" rx="8" ry="8" fill="#d9fbfb" stroke="#007d79" stroke-width="1"/>
+  <path d="M 552 144 Q 544 144 544 152 V 200 Q 544 208 552 208 Z" fill="#007d79"/>
+  <g transform="translate(568 164) scale(0.75)" fill="#161616"><path d="M14 20.18 10.41 16.59 9 18 14 23 23 14 21.59 12.58 14 20.18z"/><path d="M25,5H22V4a2,2,0,0,0-2-2H12a2,2,0,0,0-2,2V5H7A2,2,0,0,0,5,7V28a2,2,0,0,0,2,2H25a2,2,0,0,0,2-2V7A2,2,0,0,0,25,5ZM12,4h8V8H12ZM25,28H7V7h3v3H22V7h3Z"/></g>
+  <text x="608" y="172" font-size="14" font-weight="600" fill="#161616">Restore your connection</text>
+  <text x="608" y="192" font-size="14" fill="#161616">The app syncs by itself when you are back online</text>
+  <path class="connector" id="n1" data-from="s1" data-to="f1" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 480 176 H 544"/>
+  <rect x="496" y="168" width="32" height="16" rx="2" ry="2" fill="#fff"/>
+  <text class="conn-label" x="512" y="180" text-anchor="middle" font-size="12" fill="#161616">No</text>
+  <rect class="node" id="s2" x="32" y="256" width="448" height="64" rx="8" ry="8" fill="#edf5ff" stroke="#0f62fe" stroke-width="1"/>
+  <path d="M 40 256 Q 32 256 32 264 V 312 Q 32 320 40 320 Z" fill="#0f62fe"/>
+  <g transform="translate(56 276) scale(0.75)" fill="#161616"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2Zm0,26A12,12,0,1,1,28,16,12,12,0,0,1,16,28Z"/><circle cx="16" cy="23.5" r="1.5"/><path d="M17,8H15.5A4.49,4.49,0,0,0,11,12.5V13h2v-.5A2.5,2.5,0,0,1,15.5,10H17a2.5,2.5,0,0,1,0,5H15v4.5h2V17a4.5,4.5,0,0,0,0-9Z"/></g>
+  <text x="96" y="284" font-size="14" font-weight="600" fill="#161616">Is your session active?</text>
+  <text x="96" y="304" font-size="14" fill="#161616">An expired session counts as offline</text>
+  <path class="connector" id="k2" data-from="s1" data-to="s2" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 256 208 V 256"/>
+  <rect x="240" y="224" width="32" height="16" rx="2" ry="2" fill="#fff"/>
+  <text class="conn-label" x="256" y="236" text-anchor="middle" font-size="12" fill="#161616">Yes</text>
+  <rect class="node" id="f2" x="544" y="256" width="504" height="64" rx="8" ry="8" fill="#d9fbfb" stroke="#007d79" stroke-width="1"/>
+  <path d="M 552 256 Q 544 256 544 264 V 312 Q 544 320 552 320 Z" fill="#007d79"/>
+  <g transform="translate(568 276) scale(0.75)" fill="#161616"><path d="M14 20.18 10.41 16.59 9 18 14 23 23 14 21.59 12.58 14 20.18z"/><path d="M25,5H22V4a2,2,0,0,0-2-2H12a2,2,0,0,0-2,2V5H7A2,2,0,0,0,5,7V28a2,2,0,0,0,2,2H25a2,2,0,0,0,2-2V7A2,2,0,0,0,25,5ZM12,4h8V8H12ZM25,28H7V7h3v3H22V7h3Z"/></g>
+  <text x="608" y="284" font-size="14" font-weight="600" fill="#161616">Sign in again</text>
+  <text x="608" y="304" font-size="14" fill="#161616">The app asks you to sign in when your session ends</text>
+  <path class="connector" id="n2" data-from="s2" data-to="f2" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 480 288 H 544"/>
+  <rect x="496" y="280" width="32" height="16" rx="2" ry="2" fill="#fff"/>
+  <text class="conn-label" x="512" y="292" text-anchor="middle" font-size="12" fill="#161616">No</text>
+  <rect class="node" id="s3" x="32" y="368" width="448" height="64" rx="8" ry="8" fill="#edf5ff" stroke="#0f62fe" stroke-width="1"/>
+  <path d="M 40 368 Q 32 368 32 376 V 424 Q 32 432 40 432 Z" fill="#0f62fe"/>
+  <g transform="translate(56 388) scale(0.75)" fill="#161616"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2Zm0,26A12,12,0,1,1,28,16,12,12,0,0,1,16,28Z"/><circle cx="16" cy="23.5" r="1.5"/><path d="M17,8H15.5A4.49,4.49,0,0,0,11,12.5V13h2v-.5A2.5,2.5,0,0,1,15.5,10H17a2.5,2.5,0,0,1,0,5H15v4.5h2V17a4.5,4.5,0,0,0,0-9Z"/></g>
+  <text x="96" y="396" font-size="14" font-weight="600" fill="#161616">Has the app synced?</text>
+  <text x="96" y="416" font-size="14" fill="#161616">New work arrives at the next sync</text>
+  <path class="connector" id="k3" data-from="s2" data-to="s3" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 256 320 V 368"/>
+  <rect x="240" y="336" width="32" height="16" rx="2" ry="2" fill="#fff"/>
+  <text class="conn-label" x="256" y="348" text-anchor="middle" font-size="12" fill="#161616">Yes</text>
+  <rect class="node" id="f3" x="544" y="368" width="504" height="64" rx="8" ry="8" fill="#d9fbfb" stroke="#007d79" stroke-width="1"/>
+  <path d="M 552 368 Q 544 368 544 376 V 424 Q 544 432 552 432 Z" fill="#007d79"/>
+  <g transform="translate(568 388) scale(0.75)" fill="#161616"><path d="M14 20.18 10.41 16.59 9 18 14 23 23 14 21.59 12.58 14 20.18z"/><path d="M25,5H22V4a2,2,0,0,0-2-2H12a2,2,0,0,0-2,2V5H7A2,2,0,0,0,5,7V28a2,2,0,0,0,2,2H25a2,2,0,0,0,2-2V7A2,2,0,0,0,25,5ZM12,4h8V8H12ZM25,28H7V7h3v3H22V7h3Z"/></g>
+  <text x="608" y="396" font-size="14" font-weight="600" fill="#161616">Sync the app</text>
+  <text x="608" y="416" font-size="14" fill="#161616">Then check your assigned work again</text>
+  <path class="connector" id="n3" data-from="s3" data-to="f3" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 480 400 H 544"/>
+  <rect x="496" y="392" width="32" height="16" rx="2" ry="2" fill="#fff"/>
+  <text class="conn-label" x="512" y="404" text-anchor="middle" font-size="12" fill="#161616">No</text>
+  <rect class="node" id="s4" x="32" y="480" width="448" height="64" rx="8" ry="8" fill="#edf5ff" stroke="#0f62fe" stroke-width="1"/>
+  <path d="M 40 480 Q 32 480 32 488 V 536 Q 32 544 40 544 Z" fill="#0f62fe"/>
+  <g transform="translate(56 500) scale(0.75)" fill="#161616"><path d="M16,2A14,14,0,1,0,30,16,14,14,0,0,0,16,2Zm0,26A12,12,0,1,1,28,16,12,12,0,0,1,16,28Z"/><circle cx="16" cy="23.5" r="1.5"/><path d="M17,8H15.5A4.49,4.49,0,0,0,11,12.5V13h2v-.5A2.5,2.5,0,0,1,15.5,10H17a2.5,2.5,0,0,1,0,5H15v4.5h2V17a4.5,4.5,0,0,0,0-9Z"/></g>
+  <text x="96" y="508" font-size="14" font-weight="600" fill="#161616">Is the work order assigned to you?</text>
+  <text x="96" y="528" font-size="14" fill="#161616">Its status must also show in your work</text>
+  <path class="connector" id="k4" data-from="s3" data-to="s4" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 256 432 V 480"/>
+  <rect x="240" y="448" width="32" height="16" rx="2" ry="2" fill="#fff"/>
+  <text class="conn-label" x="256" y="460" text-anchor="middle" font-size="12" fill="#161616">Yes</text>
+  <rect class="node" id="f4" x="544" y="480" width="504" height="64" rx="8" ry="8" fill="#f6f2ff" stroke="#8a3ffc" stroke-width="1"/>
+  <path d="M 552 480 Q 544 480 544 488 V 536 Q 544 544 552 544 Z" fill="#8a3ffc"/>
+  <g transform="translate(568 500) scale(0.75)" fill="#161616"><path d="M16,4a5,5,0,1,1-5,5,5,5,0,0,1,5-5m0-2a7,7,0,1,0,7,7A7,7,0,0,0,16,2Z"/><path d="M26,30H24V25a5,5,0,0,0-5-5H13a5,5,0,0,0-5,5v5H6V25a7,7,0,0,1,7-7h6a7,7,0,0,1,7,7Z"/></g>
+  <text x="608" y="508" font-size="14" font-weight="600" fill="#161616">Ask your supervisor</text>
+  <text x="608" y="528" font-size="14" fill="#161616">Check the assignment and the status</text>
+  <path class="connector" id="n4" data-from="s4" data-to="f4" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 480 512 H 544"/>
+  <rect x="496" y="504" width="32" height="16" rx="2" ry="2" fill="#fff"/>
+  <text class="conn-label" x="512" y="516" text-anchor="middle" font-size="12" fill="#161616">No</text>
+  <rect class="node" id="s5" x="32" y="592" width="448" height="64" rx="8" ry="8" fill="#f6f2ff" stroke="#8a3ffc" stroke-width="1"/>
+  <path d="M 40 592 Q 32 592 32 600 V 648 Q 32 656 40 656 Z" fill="#8a3ffc"/>
+  <g transform="translate(56 612) scale(0.75)" fill="#161616"><path d="M16,4a5,5,0,1,1-5,5,5,5,0,0,1,5-5m0-2a7,7,0,1,0,7,7A7,7,0,0,0,16,2Z"/><path d="M26,30H24V25a5,5,0,0,0-5-5H13a5,5,0,0,0-5,5v5H6V25a7,7,0,0,1,7-7h6a7,7,0,0,1,7,7Z"/></g>
+  <text x="96" y="620" font-size="14" font-weight="600" fill="#161616">Ask your administrator</text>
+  <text x="96" y="640" font-size="14" fill="#161616">Worklist data might be set to Do not download</text>
+  <path class="connector" id="k5" data-from="s4" data-to="s5" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 256 544 V 592"/>
+  <rect x="240" y="560" width="32" height="16" rx="2" ry="2" fill="#fff"/>
+  <text class="conn-label" x="256" y="572" text-anchor="middle" font-size="12" fill="#161616">Yes</text>
+  <text x="32" y="708" font-size="12" font-weight="600" fill="#161616">Legend:</text>
+  <rect x="104" y="692" width="64" height="24" rx="8" ry="8" fill="#f4f4f4" stroke="#6f6f6f" stroke-width="1"/>
+  <path d="M 112 692 Q 104 692 104 700 V 708 Q 104 716 112 716 Z" fill="#6f6f6f"/>
+  <text x="176" y="708" font-size="12" fill="#161616">Where you start</text>
+  <rect x="336" y="692" width="64" height="24" rx="8" ry="8" fill="#edf5ff" stroke="#0f62fe" stroke-width="1"/>
+  <path d="M 344 692 Q 336 692 336 700 V 708 Q 336 716 344 716 Z" fill="#0f62fe"/>
+  <text x="408" y="708" font-size="12" fill="#161616">Check</text>
+  <rect x="568" y="692" width="64" height="24" rx="8" ry="8" fill="#d9fbfb" stroke="#007d79" stroke-width="1"/>
+  <path d="M 576 692 Q 568 692 568 700 V 708 Q 568 716 576 716 Z" fill="#007d79"/>
+  <text x="640" y="708" font-size="12" fill="#161616">What you can do</text>
+  <rect x="800" y="692" width="64" height="24" rx="8" ry="8" fill="#f6f2ff" stroke="#8a3ffc" stroke-width="1"/>
+  <path d="M 808 692 Q 800 692 800 700 V 708 Q 800 716 808 716 Z" fill="#8a3ffc"/>
+  <text x="872" y="708" font-size="12" fill="#161616">Ask someone else</text>
+  <path d="M 104 744 H 152" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="168" y="748" font-size="12" fill="#161616">Yes moves to the next check. No shows what to do.</text>
+</svg>

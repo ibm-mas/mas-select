@@ -1278,6 +1278,8 @@
     <cds-select id="breadcrumbs-toc" inline="" placeholder="..." oninput="changeAnchor(this.value)">
     
     
+      <cds-select-item value="#find-the-cause-step-by-step">Find the cause step by step</cds-select-item>
+    
       <cds-select-item value="#common-causes">Common causes</cds-select-item>
     
       <cds-select-item value="#why-did-only-some-work-orders-generate">Why did only some work orders generate?</cds-select-item>
@@ -1301,6 +1303,11 @@
             <h1 id="why-isnt-my-pm-generating-work-orders">Why isn't my PM generating <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr>?<a class="headerlink" href="#why-isnt-my-pm-generating-work-orders" title="Permanent link">¤</a></h1>
 <p>You set up a <abbr title="Scheduled routine maintenance performed to prevent equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance plan, planned maintenance, or PM">preventive maintenance</abbr> record, called a PM, but the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> you expected is not there. Or you try to generate a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> and see a message such as "is not due yet".</p>
 <p><em>Looking to troubleshoot right away? <a href="#pm-generation-checklist">Skip to the PM generation checklist ↓</a></em></p>
+<h2 id="find-the-cause-step-by-step">Find the cause step by step<a class="headerlink" href="#find-the-cause-step-by-step" title="Permanent link">¤</a></h2>
+<p>Work through the checks in the figure from top to bottom. The first checks always stop a PM from generating. The later checks depend on the schedule. Timing comes last, because it resolves itself.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/decision_tree_pm_not_generating.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../images/decision_tree_pm_not_generating.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;"></a></p>
+<p class="figure-caption">Figure 1: Decision tree for finding why a PM is not generating work orders</p>
+
 <h2 id="common-causes">Common causes<a class="headerlink" href="#common-causes" title="Permanent link">¤</a></h2>
 <h3 id="the-pm-is-not-active">The PM is not active<a class="headerlink" href="#the-pm-is-not-active" title="Permanent link">¤</a></h3>
 <p>A PM generates <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> only when its <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> is Active. A PM that is still a draft, or one that was set to inactive, is skipped.</p>
@@ -1432,6 +1439,11 @@
       <div class="md-toc">
         <div class="md-toc__title">On this page</div>
         <ul class="md-toc__list">
+              <li class="md-toc__item">
+                <a href="#find-the-cause-step-by-step" class="md-toc__link" data-md-level="1">
+                  Find the cause step by step
+                </a>
+              </li>
               <li class="md-toc__item">
                 <a href="#common-causes" class="md-toc__link" data-md-level="1">
                   Common causes
