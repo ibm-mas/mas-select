@@ -54,9 +54,9 @@ If two groups differ only by model or manufacturer, use one class for both.
 
 ### 2. Describe problems by what a technician can observe
 
-A problem is the symptom someone sees or measures. Use specific physical symptoms, such as *High vibration*, *Overheating*, *Jammed*, or *Leaking*.
+A problem is the symptom someone sees or measures. Use specific physical symptoms, such as "High vibration", "Overheating", "Jammed", or "Leaking".
 
-Do not create problems named *Broken*, *Damaged*, or *Failed*. They do not tell you what to investigate, and they group unlike failures together.
+Do not create problems named "Broken", "Damaged", or "Failed". They do not tell you what to investigate, and they group unlike failures together.
 
 ### 3. Link every problem to real causes and remedies
 
@@ -66,7 +66,7 @@ Do not leave out remedies. If you record only what broke, you cannot see which r
 
 ### 4. Do not create a catch-all value that goes first
 
-Avoid a value named *Unknown* at the top of a problem, cause, or remedy list. If it is the first choice, users can pick it every time, and your history stops showing what is failing.
+Avoid a value named "Unknown" at the top of a problem, cause, or remedy list. If it is the first choice, users can pick it every time, and your history stops showing what is failing.
 
 Instead, define specific values for the failures you expect. When you find a gap, add a new value to the hierarchy. A short, specific list is better than a long list with a default.
 
