@@ -10,7 +10,7 @@ Get started quickly with a task designed for administrators like you. Learn the 
 
 Add a new user to the system and assign them appropriate access, for example, add users for Ice cream plant A.
 
-## 💡 Tips for success
+### 💡 Tip: Give users only the access they need
 
 - Use consistent naming conventions for user IDs
 - Follow principle of least privilege, that is, minimum access needed

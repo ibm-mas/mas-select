@@ -70,19 +70,13 @@ The lifecycle state of a work order or record.
 
 ---
 
-## Locations and sites
+## Locations
 
 ### Location
 A functional location or operating area where assets are installed or work is performed.
 *You might know this as:* functional location, area, or site area
 
 **Want to know more?** [What is a location?](what-is-location.md)
-
-### Site
-A data partitioning concept that represents a plant, facility, or business unit.
-*You might know this as:* plant, facility, or business unit
-
-**Want to know more?** [What are the basic concepts?](what-are-basic-concepts.md)
 
 ---
 

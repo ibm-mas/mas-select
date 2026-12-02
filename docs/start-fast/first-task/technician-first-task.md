@@ -13,7 +13,7 @@ Find and complete an assigned work order, for example, complete work on Filler F
 ![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
 Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for completing a work order.
 
-## 💡 Tips for success
+### 💡 Tip: Record information as you go
 
 - Start with a simple preventive maintenance task
 - Ask your supervisor if you're unsure about anything

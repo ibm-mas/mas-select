@@ -57,7 +57,7 @@ Whether you're fixing equipment, tracking parts, or planning preventive maintena
 - Customize notifications
 - [Configure IBM Maximo Mobile for field teams](../../get-work-done/setup-control/configure-maximo-mobile.md)
 
-**First task**: [Load user data](../first-task/administrator-first-task.md)
+**First task**: [Add users](../first-task/administrator-first-task.md)
 
 ---
 

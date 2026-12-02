@@ -13,7 +13,7 @@ Technicians, supervisors, and inventory clerks all use IBM Maximo Mobile.
 !!! note
     IBM Maximo Mobile is also used with IBM Maximo Manage. If you see references to Maximo Manage, you can ignore them.
 
-## 💡 Tips for success
+### 💡 Tip: Download the app before your first shift
 
 - Download the app before your first shift, not during it.
 - Sign in with the same credentials you use on the desktop.

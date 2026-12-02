@@ -15,7 +15,7 @@ When work needs your approval, you can also approve it from IBM Maximo Mobile.
 ![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
 Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for assigning a work order.
 
-## 💡 Tips for success
+### 💡 Tip: Balance workload and set clear expectations
 
 - Balance workload across your team
 - Assign work based on skills and location
@@ -109,7 +109,7 @@ If you get stuck on your first task:
 
 ### Common issues when assigning work
 
-- [Why don't technicians see their assigned work?](../../get-work-done/organize-people/why-cant-see-assigned-work.md): Permission issues, cached sessions, or missing site access
+- [Why don't technicians see their assigned work?](../../get-work-done/organize-people/why-cant-see-assigned-work.md): Permission issues, cached sessions, or missing access
 - [Why can't I update assignment status?](../../get-work-done/organize-people/why-cant-see-assigned-work.md#why-cant-i-update-assignment-status): Status sequence, date validation, or update errors
 
 ---

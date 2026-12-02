@@ -90,11 +90,11 @@ Use these shortcuts to return from lookup windows.
 
 ---
 
-## Non-standard behaviour
+## Non-standard behavior
 
 Two keyboard shortcuts behave differently in Maximo Application Suite Select from the standard browser expectation. Knowing this prevents confusion.
 
-### Table 6: Non-standard keyboard shortcut behaviour
+### Table 6: Non-standard keyboard shortcut behavior
 
 | UI element | What you would normally expect | What happens instead |
 |------------|-------------------------------|----------------------|

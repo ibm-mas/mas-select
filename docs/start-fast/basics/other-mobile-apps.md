@@ -13,7 +13,7 @@ The apps you see on your home screen depend on your role and the security groups
 !!! note
     IBM Maximo Mobile is also used with IBM Maximo Manage. If you see references to Maximo Manage, you can ignore them.
 
-## 💡 Tips for success
+### 💡 Tip: Use the search bar to find an app
 
 - Use the search bar or app tiles on your home screen to find the app you need.
 - Work offline when you lose connectivity. Your updates save locally and sync automatically when your device reconnects.
@@ -81,9 +81,9 @@ Use Locations to view, create, and update location records in the field. You can
 
 To learn more about location structures, see [How do I plan my location hierarchy?](../../get-work-done/setup-control/plan-your-location-hierarchy.md).
 
-### Assets
+### Asset Manager
 
-Use Assets, also known as Asset Manager, to look up equipment details, specifications, and meter readings, view asset locations on maps, and register new assets found in the field.
+Use Asset Manager to look up equipment details, specifications, and meter readings, view asset locations on maps, and register new assets found in the field.
 
 To learn more about asset structures, see [How do I plan my asset hierarchy?](../../get-work-done/setup-control/plan-your-asset-hierarchy.md).
 
@@ -103,7 +103,7 @@ To learn more about asset structures, see [How do I plan my asset hierarchy?](..
 | **Timesheet** | Review reported labor entries and hours. |
 | **Crew Manager** | Track work and log collective labor hours for crew-assigned work orders. |
 | **Locations** | Review location hierarchies, update location records, and log location meters. |
-| **Assets** | Search equipment, view specifications and meters, and register new assets. |
+| **Asset Manager** | Search equipment, view specifications and meters, and register new assets. |
 
 To find an app on the desktop, use the **Find navigation item** field at the top of the menu and search for the app name. To return to the desktop applications after you open one of these apps on your computer, see [How do I get back to the desktop applications?](why-apps-overlap.md#how-do-i-get-back-to-the-desktop-applications)
 

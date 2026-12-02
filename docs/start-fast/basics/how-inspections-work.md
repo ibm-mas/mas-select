@@ -15,7 +15,7 @@ To open either app, use the **Find navigation item** field and search for its na
 
 Inspections is also in IBM Maximo Mobile, so you can inspect an asset or location where it is. The app has the same name on the desktop and in IBM Maximo Mobile.
 
-`[SME confirmation required: Confirm that the inspection behavior in this topic applies to MAS Select. The source is the Maximo Manage documentation. Confirm that Inspection Forms and Inspections are the app names and locations in Select.]`
+`[SME confirmation required: Confirm that the inspection behavior in this topic applies to Maximo Application Suite Select. The source is the Maximo Manage documentation. Confirm that Inspection Forms and Inspections are the app names and locations in Select.]`
 
 ## How inspections fit together
 

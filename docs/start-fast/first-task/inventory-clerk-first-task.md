@@ -13,7 +13,7 @@ Issue a part from the storeroom to a work order, for example, issue parts from M
 ![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
 Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for issuing a part.
 
-## 💡 Tips for success
+### 💡 Tip: Verify item numbers before you issue
 
 - Always verify item numbers before issuing
 - Keep storeroom organized and labeled

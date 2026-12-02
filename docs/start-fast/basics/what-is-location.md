@@ -11,7 +11,7 @@ A location is a physical place where work is performed or assets are installed. 
 ## Types of locations
 - **Operating locations**: Where assets are installed and running
 - **Storerooms**: Where parts and materials are kept
-- **Service locations**: Customer sites or service areas
+- **Service locations**: Customer premises or service areas
 - **Staging areas**: Temporary locations for work preparation
 
 ## Why locations matter
