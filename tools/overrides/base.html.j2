@@ -37,6 +37,33 @@
     <script>var base_url = {{ base_url | tojson }};</script>
     {#- Each language has its own search page (docs/search.md, docs/search.<lang>.md) -#}
     <script>var search_url = {{ ((base_url ~ '/' ~ (i18n_page_locale ~ '/' if i18n_page_locale and i18n_page_locale != (i18n_config.languages | selectattr('default') | map(attribute='locale') | first) else '') ~ 'search.html') if i18n_config else (base_url ~ '/search.html')) | tojson }};</script>
+    {#- Tooltip synonyms ("You might know this as") are not in the page text, so search
+        and the nav filter cannot match them. The map is built from docs/.snippets by
+        tools/hooks/search_synonyms.py. synonymTerms(query) returns the MAS Select
+        terms for any synonym found in the query, so "standard jobs" gives ["job plans"]. -#}
+    <script>
+    var synonymTerms = (function () {
+      var maps = {{ (config.extra.search_synonyms or {}) | tojson }};
+      var lang = document.documentElement.lang || 'en';
+      var defaultLang = {{ ((i18n_config.languages | selectattr('default') | map(attribute='locale') | first) | tojson) if i18n_config else '"en"' }};
+      var map = maps[lang] || (lang === defaultLang ? maps['default'] : null) || {};
+      var patterns = Object.keys(map).sort(function (a, b) { return b.length - a.length; }).map(function (p) {
+        return { phrase: p, re: new RegExp('(^|[^a-z0-9])' + p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9])', 'i') };
+      });
+      return function (query) {
+        var lower = query.toLowerCase();
+        var extra = [];
+        patterns.forEach(function (p) {
+          if (p.re.test(lower)) {
+            map[p.phrase].forEach(function (term) {
+              if (lower.indexOf(term) === -1 && extra.indexOf(term) === -1) { extra.push(term); }
+            });
+          }
+        });
+        return extra;
+      };
+    })();
+    </script>
 
     <!-- User defined extras -->
     {% block extrahead %}
@@ -120,13 +147,53 @@
                   }
               }
           });
-          input.addEventListener('input', function() {
+          // Page title and headings by page URL, loaded from the search index the
+          // first time a synonym is typed. Lets the filter find pages about the
+          // MAS Select term even when the menu title does not use it. Body text is
+          // not used, because it would match every page that mentions the term.
+          var pageText = null, pageTextLoading = false;
+          function pagePath(location) {
+              return new URL(base_url + '/' + location.split('#')[0], window.location.href).pathname;
+          }
+          function loadPageText(done) {
+              if (pageText || pageTextLoading) return;
+              pageTextLoading = true;
+              fetch(base_url + '/search/search_index.json')
+                  .then(function(r) { return r.json(); })
+                  .then(function(data) {
+                      var texts = {};
+                      data.docs.forEach(function(d) {
+                          var key = pagePath(d.location);
+                          texts[key] = (texts[key] || '') + ' ' + d.title.toLowerCase();
+                      });
+                      pageText = texts;
+                      done();
+                  })
+                  .catch(function() { pageTextLoading = false; });
+          }
+          function filterNav() {
               var query = input.value.toLowerCase().trim();
-              var navItems = document.querySelectorAll('cds-side-nav-menu-item, cds-side-nav-menu');
-              navItems.forEach(function(item) {
-                  if (query === '' || item.textContent.toLowerCase().includes(query)) {
+              var synonyms = query ? synonymTerms(query) : [];
+              var terms = query ? [query].concat(synonyms) : [];
+              // Singular and plural both match: "job plans" also finds "job plan".
+              var contentTerms = synonyms.map(function(t) { return t.replace(/s$/, ''); });
+              if (contentTerms.length && !pageText) loadPageText(filterNav);
+
+              function matches(item) {
+                  var text = item.textContent.toLowerCase();
+                  if (terms.some(function(t) { return text.includes(t); })) return true;
+                  var href = item.getAttribute('href');
+                  if (pageText && href && contentTerms.length) {
+                      var content = pageText[new URL(href, window.location.href).pathname] || '';
+                      return contentTerms.some(function(t) { return content.includes(t); });
+                  }
+                  return false;
+              }
+
+              document.querySelectorAll('cds-side-nav-menu-item').forEach(function(item) {
+                  if (query === '' || matches(item)) {
                       item.style.display = '';
-                      if (query && item.tagName === 'CDS-SIDE-NAV-MENU-ITEM') {
+                      if (query) {
                           var parent = item.closest('cds-side-nav-menu');
                           if (parent) parent.setAttribute('expanded', '');
                       }
@@ -134,7 +201,19 @@
                       item.style.display = 'none';
                   }
               });
-          });
+              // Show a menu when its own text matches or any item inside it is shown.
+              var menus = Array.prototype.slice.call(document.querySelectorAll('cds-side-nav-menu')).reverse();
+              menus.forEach(function(menu) {
+                  var text = (menu.getAttribute('title') || '').toLowerCase();
+                  var hasShownItem = Array.prototype.some.call(
+                      menu.querySelectorAll('cds-side-nav-menu-item'),
+                      function(i) { return i.style.display !== 'none'; });
+                  var show = query === '' || terms.some(function(t) { return text.includes(t); }) || hasShownItem;
+                  menu.style.display = show ? '' : 'none';
+                  if (query && show && hasShownItem) menu.setAttribute('expanded', '');
+              });
+          }
+          input.addEventListener('input', filterNav);
           document.querySelectorAll('cds-side-nav-menu-item').forEach(function(item) {
               item.addEventListener('click', function() {
                   var query = input.value.trim();
@@ -142,7 +221,8 @@
                       var href = item.getAttribute('href');
                       if (href && !href.includes('highlight=')) {
                           var sep = href.includes('?') ? '&' : '?';
-                          item.setAttribute('href', href + sep + 'highlight=' + encodeURIComponent(query));
+                          var highlight = [query].concat(synonymTerms(query)).join(' ');
+                          item.setAttribute('href', href + sep + 'highlight=' + encodeURIComponent(highlight));
                       }
                   }
               });

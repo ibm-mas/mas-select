@@ -197,6 +197,7 @@ hooks:
   - tools/hooks/author_notes.py
   - tools/hooks/abbreviations.py
   - tools/hooks/fallback_assets.py
+  - tools/hooks/search_synonyms.py
 
 # Page tree - Journey-based navigation
 nav:

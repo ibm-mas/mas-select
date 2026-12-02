@@ -39,5 +39,18 @@
       }));
     };
   })();
+
+  // Add the MAS Select term for any tooltip synonym in the query, so
+  // "standard jobs" also finds "job plans". synonymTerms() is defined in base.html.j2.
+  (function () {
+    if (typeof searchWorker === 'undefined') { return; }
+    var post = searchWorker.postMessage.bind(searchWorker);
+    searchWorker.postMessage = function (msg) {
+      if (msg && typeof msg.query === 'string') {
+        msg = { query: [msg.query].concat(synonymTerms(msg.query)).join(' ') };
+      }
+      post(msg);
+    };
+  })();
   </script>
 {% endblock %}
