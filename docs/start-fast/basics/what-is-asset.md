@@ -12,10 +12,10 @@ An asset is any piece of equipment, machinery, or infrastructure that your organ
 <video controls preload="metadata" poster="../../assets/videos/what-is-asset-poster.png" title="Video showing why asset records matter, using a conveyor in an ice cream factory">
 <source src="../../assets/videos/what-is-asset.mp4" type="video/mp4">
 <track kind="captions" src="../../assets/videos/what-is-asset-captions.vtt" srclang="en" label="English" default>
-Your browser does not support embedded video. <a href="https://mediacenter.ibm.com/media/1_7zuhu7mp">Watch on IBM Mediacenter</a>.
+Your browser does not support embedded video. <a href="#video-transcript">Read the transcript</a>.
 </video>
 </div>
-<p class="video-caption">Video 1: Why asset records matter, about 1 minute. <a href="https://mediacenter.ibm.com/media/1_7zuhu7mp">Watch on IBM Mediacenter</a>. <a href="#video-transcript">Read the transcript</a>.</p>
+<p class="video-caption">Video 1: Why asset records matter, about 1 minute. <a href="#video-transcript">Read the transcript</a>.</p>
 
 ## Examples of assets
 - **Production equipment**: Filler FL-02, Conveyor CV-02, Labeler LB-01
