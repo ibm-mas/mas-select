@@ -1364,7 +1364,7 @@
     <cds-select id="breadcrumbs-toc" inline="" placeholder="..." oninput="changeAnchor(this.value)">
     
     
-      <cds-select-item value="#tip-verify-item-numbers-before-you-issue">💡 Tip: Verify item numbers before you issue</cds-select-item>
+      <cds-select-item value="#before-you-begin">Before you begin</cds-select-item>
     
       <cds-select-item value="#what-to-do">What to do</cds-select-item>
     
@@ -1393,52 +1393,51 @@
 <p>Issue a part from the storeroom to a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr>, for example, issue parts from Main storeroom.</p>
 <p><img alt="Guided steps icon" class="no-lightbox" src="../../images/guided_steps_final.png" width="16"> <strong>Guided steps available:</strong>
 Prefer to learn in the application? Log in and open your <abbr title="A landing page to monitor KPIs, manage upcoming assignments, complete tasks, or access related applications.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; command center, control panel, or operations console">Operational dashboard</abbr> to follow guided steps for issuing a part.</p>
+<h2 id="before-you-begin">Before you begin<a class="headerlink" href="#before-you-begin" title="Permanent link">¤</a></h2>
+<p>Before you can issue parts, storeroom <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> and <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; materials, spare parts, or stock keeping units (SKUs)">items</abbr> must exist in your system:</p>
+<ul>
+<li><strong>Storeroom and <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; materials, spare parts, or stock keeping units (SKUs)">items</abbr> prerequisite</strong>: Storerooms and <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> catalog records are set up first—primarily imported or created through the <a href="../../get-work-done/setup-control/get-data-into-system.html">Data Management</a> application on the desktop.</li>
+<li><strong>Understanding <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; materials, spare parts, or stock keeping units (SKUs)">items</abbr> vs. parts</strong>: An <strong><abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr></strong> is the master catalog definition (what the product is, its specifications, and standard unit of measure). An <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> becomes an <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> <strong>part</strong> when it is stocked in a specific storeroom with an available quantity balance and bin <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr>.</li>
+</ul>
 <h3 id="tip-verify-item-numbers-before-you-issue">💡 Tip: Verify <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> numbers before you issue<a class="headerlink" href="#tip-verify-item-numbers-before-you-issue" title="Permanent link">¤</a></h3>
 <ul>
-<li>Always verify <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> numbers before issuing</li>
-<li>Keep storeroom organized and labeled</li>
-<li>Issue parts promptly to avoid work delays</li>
-<li>Record transactions immediately</li>
-<li>Check for low stock after issuing</li>
+<li>Check your <a href="#check-what-needs-attention"><abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">Inventory</abbr> overview dashboard</a> to see parts requested for today</li>
+<li>Always verify <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> numbers and bin <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> before issuing</li>
+<li>Keep storerooms organized and clearly labeled</li>
+<li>Record issue transactions immediately so stock balances stay accurate</li>
+<li><a href="../../get-work-done/manage-inventory/track-stock-levels.html">Check for low stock after issuing</a></li>
 </ul>
 <h2 id="what-to-do">What to do<a class="headerlink" href="#what-to-do" title="Permanent link">¤</a></h2>
 <ol>
-<li>Check for <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> needing parts.</li>
-<li>Review the parts list.</li>
-<li>Note the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> number.</li>
-<li>Go to <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">Inventory</abbr> application.</li>
-<li>Search by <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> number or description.</li>
-<li>Check the storeroom <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr>.</li>
-<li>Verify quantity available.</li>
-<li>Go to the storeroom.</li>
-<li>Find the correct bin <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr>.</li>
-<li>Verify the <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> number matches.</li>
-<li>Check the part condition.</li>
-<li>In Maximo, open the <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> record.</li>
-<li>Click <strong>Issue Current <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">Item</abbr></strong>.</li>
-<li>Enter the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> number.</li>
-<li>Specify quantity to issue.</li>
-<li>Confirm the transaction.</li>
-<li>Check that <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> balance decreased.</li>
-<li>Verify <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> shows the material.</li>
-<li>Confirm cost was recorded.</li>
-<li>Hand over the physical part to technician.</li>
+<li>Log into Maximo Application Suite Select.</li>
+<li>On your <strong><abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">Inventory</abbr> overview</strong> dashboard, check the <strong>Today's parts needed</strong> or <strong>Open material requests</strong> card to find the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> number and required <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> details.</li>
+<li>In the <strong>Find navigation <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr></strong> field, search for <strong>Issues and Transfers</strong> (or <strong><abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">Inventory</abbr></strong>) and open it.</li>
+<li>Search for the <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> number or description, and verify the storeroom <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr>, bin number, and available quantity.</li>
+<li>Retrieve the physical <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> from the storeroom bin, and confirm that the <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">item</abbr> number and condition match the request.</li>
+<li>In the application, select <strong>Issue Current <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; material, spare part, or stock keeping unit (SKU)">Item</abbr></strong>, enter the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> number and quantity to issue, and confirm the transaction.</li>
+<li>Verify that the storeroom balance decreased and the material cost is recorded on the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr>, then hand the physical part to the technician.</li>
 </ol>
 <h2 id="what-success-looks-like">What success looks like<a class="headerlink" href="#what-success-looks-like" title="Permanent link">¤</a></h2>
 <p>You've successfully issued your first part when:</p>
 <ul>
-<li><abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">Inventory</abbr> balance decreased by the correct quantity</li>
-<li><abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">Work order</abbr> shows the material issued with cost</li>
+<li><abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">Inventory</abbr> balance decreased by the correct quantity. If balance does not update, see <a href="../../get-work-done/manage-inventory/why-cant-issue-materials.html#why-didnt-inventory-update-after-issuing">Why didn't <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> update after issuing?</a></li>
+<li><abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">Work order</abbr> shows the material issued with cost. If you encounter errors, see <a href="../../get-work-done/manage-inventory/why-cant-issue-materials.html">Why can't I issue materials to a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr>?</a></li>
 <li>Transaction recorded with <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> number</li>
 <li>Physical part delivered to technician</li>
 <li>Storeroom bin <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> updated if needed</li>
-<li>System and physical <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> match</li>
+<li>System and physical <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> match. If counts differ, see <a href="../../get-work-done/manage-inventory/stock-incorrect.html">What happens if stock is incorrect?</a></li>
 <li>No errors or warnings in the transaction</li>
 </ul>
 <p><strong>You'll know you're ready to move on when</strong> you can issue parts quickly and accurately, verify <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> balances, and handle multiple requests efficiently.</p>
 <h2 id="check-what-needs-attention">Check what needs attention<a class="headerlink" href="#check-what-needs-attention" title="Permanent link">¤</a></h2>
-<p>Your Operational Dashboard shows <abbr title="Lists of records that match a query, such as overdue work orders, shown in one view so you can review and act on them.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; saved lists, filtered lists, or worklists">work queues</abbr> for <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr>. For example, you can see parts needed today, low stock, stagnant <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr>, open material requests, and cycle counts that are due. Use them to decide what to work on first.</p>
-<p><code>[SME confirmation required: Confirm the work queues that the inventory clerk Operational Dashboard shows in Select.]</code></p>
+<p>Your <strong><abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">Inventory</abbr> overview</strong> dashboard consolidates <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> <abbr title="Lists of records that match a query, such as overdue work orders, shown in one view so you can review and act on them.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; saved lists, filtered lists, or worklists">work queues</abbr> into a single view. Use these cards to prioritize daily tasks:</p>
+<ul>
+<li><strong>Today's parts needed</strong>: View materials requested for <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> scheduled for today.</li>
+<li><strong>Open material requests</strong>: Track unfulfilled part requests from technicians.</li>
+<li><strong>Low stock <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr></strong>: Identify <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; materials, spare parts, or stock keeping units (SKUs)">items</abbr> that have fallen below their reorder point.</li>
+<li><strong>Stagnant <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr></strong>: Spot slow-moving stock that may need review.</li>
+<li><strong>Cycle counts due</strong>: See which storeroom bins or <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; materials, spare parts, or stock keeping units (SKUs)">items</abbr> are scheduled for physical counting.</li>
+</ul>
 <h2 id="get-ibm-maximo-mobile">Get IBM Maximo Mobile<a class="headerlink" href="#get-ibm-maximo-mobile" title="Permanent link">¤</a></h2>
 <p>Take your work with you. IBM Maximo Mobile lets you issue parts and transfer <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; materials, spare parts, or stock keeping units (SKUs)">items</abbr> between storerooms from your phone or tablet.</p>
 <p><a href="get-maximo-mobile.html">How do I get IBM Maximo Mobile?</a></p>
@@ -1462,7 +1461,6 @@ Prefer to learn in the application? Log in and open your <abbr title="A landing 
 <li>Check <a href="../../get-answers/getting-work-done.html">Getting work done</a> for answers to common questions</li>
 <li>Ask your supervisor or administrator</li>
 <li>Review the basics in <a href="../basics/what-are-basic-concepts.html">What are the basic concepts?</a></li>
-<li>Contact support if you encounter technical issues</li>
 </ul>
 <h3 id="common-issues-when-issuing-parts">Common issues when issuing parts<a class="headerlink" href="#common-issues-when-issuing-parts" title="Permanent link">¤</a></h3>
 <ul>
@@ -1520,9 +1518,16 @@ Prefer to learn in the application? Log in and open your <abbr title="A landing 
         <div class="md-toc__title">On this page</div>
         <ul class="md-toc__list">
               <li class="md-toc__item">
-                <a href="#tip-verify-item-numbers-before-you-issue" class="md-toc__link" data-md-level="1">
-                  💡 Tip: Verify item numbers before you issue
+                <a href="#before-you-begin" class="md-toc__link" data-md-level="1">
+                  Before you begin
                 </a>
+                  <ul class="md-toc__list">
+                      <li class="md-toc__item">
+                        <a href="#tip-verify-item-numbers-before-you-issue" class="md-toc__link" data-md-level="2">
+                          💡 Tip: Verify item numbers before you issue
+                        </a>
+                      </li>
+                  </ul>
               </li>
               <li class="md-toc__item">
                 <a href="#what-to-do" class="md-toc__link" data-md-level="1">
