@@ -4,67 +4,57 @@ search:
   keywords: supervisor manager foreman lead planner assign schedule track
 ---
 
-# Supervisor: Assign and track work
+# Supervisor: Create and assign a work order
 
 Get started quickly with a task designed for supervisors like you. Learn the basics while accomplishing something useful.
 
-Assign a work order to a technician and track its progress, for example, assign preventive maintenance for Spiral freezer SF-01.
+Create a work order, assign it to a technician, and track its progress, for example, preventive maintenance for Spiral freezer SF-01.
 
 When work needs your approval, you can also approve it from IBM Maximo Mobile.
 
 ![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
-Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for assigning a work order.
+Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for creating and assigning a work order.
 
 ### 💡 Tip: Balance workload and set clear expectations
 
-- Balance workload across your team
-- Assign work based on skills and location
-- Set clear expectations and deadlines
-- Check in regularly on work progress
-- Use dashboards to monitor team performance
+- [Balance workload across your team](../../get-work-done/organize-people/assign-right-people.md)
+- [Assign work based on skills and location](../../get-work-done/organize-people/assign-right-people.md)
+- [Set clear expectations and deadlines](../../get-work-done/plan-work/schedule-work.md)
+- [Check in regularly on work progress](../../get-work-done/complete-work/find-work.md)
+- [Use dashboards to monitor team performance](../../get-work-done/monitor-respond/what-metrics-matter.md)
 
 ## What to do
 
 1. Log into Maximo Application Suite Select.
-2. In the **Find navigation item** field, search for Work Orders and open it.
-3. Filter for unassigned work orders.
-4. Review priority and due dates.
-5. Choose a work order that needs assignment.
-6. Review the work details.
-7. Check required skills or crafts.
-8. Consider technician skills and current workload.
-9. Verify technician availability.
-10. Open the work order.
-11. Add the technician to labor section.
-12. Set expected start date.
-13. Add any special instructions.
-14. Save the assignment.
-15. Monitor work order status for updates.
-16. Review when work is completed.
-17. Check labor hours and parts usage.
-18. Approve if required.
+2. In the **Find navigation item** field, search for **Work Orders** and open it.
+3. Select **New Work Order**, enter the description and asset or location (for example, Spiral freezer SF-01), and review the priority and target completion date.
+4. Review required crafts or skills and check technician availability and current workload.
+5. In the labor section, assign the technician and set the scheduled start date.
+6. Add any special instructions or safety notes, then save and approve the work order so it appears in the technician's queue.
+7. Monitor progress on your Operational dashboard as the technician advances the status to In Progress and Completed.
+8. Review reported labor hours, parts usage, and technician notes, then approve the completed work and set the status to **Closed** to finalize the work order.
 
 ## What success looks like
 
-You've successfully assigned and tracked your first work order when:
+You've successfully created, assigned, and tracked your first work order when:
 
-- Work order shows assigned technician in labor section
-- Technician can see the work order in their queue
+- Work order is created with clear details and assigned technician in the labor section
+- Technician can see the work order in their queue. If missing, see [Why don't technicians see their assigned work?](../../get-work-done/organize-people/why-cant-see-assigned-work.md)
 - Start date and expectations are clear
-- Work order progresses through statuses: Assigned, In Progress, and Completed
-- You can monitor progress in real-time
+- Work order progresses through statuses: Assigned, In Progress, Completed, and Closed. If stuck, see [Why can't I update assignment status?](../../get-work-done/organize-people/why-cant-see-assigned-work.md#why-cant-i-update-assignment-status)
+- You can monitor progress in real-time on your [Operational dashboard](../../get-work-done/monitor-respond/what-metrics-matter.md)
 - Work is completed on time with good documentation
-- You can review and approve the completed work
+- You can review and approve the completed work, and change the status to **Closed**
 
-**You'll know you're ready to move on when** you can assign work efficiently, balance workload across your team, and track multiple work orders simultaneously.
+**You'll know you're ready to move on when** you can create and assign work efficiently, balance workload across your team, and track multiple work orders simultaneously.
 
 ## Get IBM Maximo Mobile
 
-Take your work with you. IBM Maximo Mobile lets you assign and approve work from your phone or tablet, without being tied to a desk.
+Take your work with you. With IBM Maximo Mobile, you can assign and approve work from your phone or tablet, without being tied to a desk.
 
 [How do I get IBM Maximo Mobile?](get-maximo-mobile.md)
 
-Once you've assigned and tracked your first piece of work, you have the foundation for managing your whole team's workload the same way.
+Once you've created, assigned, and tracked your first piece of work, you have the foundation for managing your whole team's workload the same way.
 
 ## Continue building your skills
 
@@ -94,7 +84,7 @@ Track whether work is being completed on time, how much backlog your team carrie
 
 ### When technicians can't see their work
 
-If assigned work doesn't appear in a technician's queue, this topic explains what to check.
+If assigned work doesn't appear in a technician's queue, this article explains what to check.
 
 [Why don't technicians see their assigned work?](../../get-work-done/organize-people/why-cant-see-assigned-work.md)
 
@@ -105,7 +95,6 @@ If you get stuck on your first task:
 - Check [Getting work done](../../get-answers/getting-work-done.md) for answers to common questions
 - Ask your administrator or experienced supervisor
 - Review the basics in [What are the basic concepts?](../basics/what-are-basic-concepts.md)
-- Contact support if you encounter technical issues
 
 ### Common issues when assigning work
 

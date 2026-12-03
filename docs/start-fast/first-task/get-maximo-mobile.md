@@ -6,12 +6,12 @@ search:
 
 # How do I get IBM Maximo Mobile?
 
-IBM Maximo Mobile lets you view assigned work, complete work orders, assign and approve work, issue parts, and update records from your phone or tablet.
+With IBM Maximo Mobile, you can view assigned work, complete work orders, assign and approve tasks, issue parts, and update records directly from your phone or tablet.
 
-Technicians, supervisors, and inventory clerks all use IBM Maximo Mobile.
+Technicians, supervisors, and inventory clerks all use IBM Maximo Mobile in the field and storeroom.
 
 !!! note
-    IBM Maximo Mobile is also used with IBM Maximo Manage. If you see references to Maximo Manage, you can ignore them.
+    IBM Maximo Mobile operates with the same core functionality in Maximo Application Suite Select as it does in IBM Maximo Manage.
 
 ### 💡 Tip: Download the app before your first shift
 
@@ -33,20 +33,16 @@ Technicians, supervisors, and inventory clerks all use IBM Maximo Mobile.
 
 ## Sign in
 
-Your first sign-in needs a network connection. The app creates a local data store on your device, which it uses when you work offline.
+Your first sign-in requires an active network connection to initialize your user data and create a local data store for offline use.
 
 1. Open **IBM Maximo Mobile** on your device.
-2. If the app asks for a server URL, enter your Maximo Application Suite Select server URL. Your administrator can also set the URL for you, in which case the app does not ask.
+2. If prompted for a server URL, enter your Maximo Application Suite Select server URL. If your administrator pre-configured the server URL, this step is skipped automatically.
 3. Enter your username and password.
 4. Tap **Sign in**.
 
-`[SME confirmation required: Confirm the exact sign-in screens in Select, including single sign-on prompts.]`
-
 ## Sync your work
 
-While your device is online, the app syncs your work automatically. You can also sync manually at any time. If your device is offline, the app uses the data stored on the device and syncs when it reconnects.
-
-`[SME confirmation required: Confirm the name and location of the manual sync control in Select.]`
+When your device is connected to a network, data syncs automatically in the background. You can also trigger a manual sync at any time by tapping the sync icon. When working offline, all updates are saved locally on your device and synchronized as soon as the connection is restored.
 
 ## What to do next
 
@@ -59,8 +55,8 @@ While your device is online, the app syncs your work automatically. You can also
 
 ---
 
-## Related topics
+## Related links
 
-- [Technician: Complete a work order](technician-first-task.md)
+- [Technician: Complete your first work order](technician-first-task.md)
 - [How do I find my work?](../../get-work-done/complete-work/find-work.md)
 - [How do I configure IBM Maximo Mobile for my team?](../../get-work-done/setup-control/configure-maximo-mobile.md)

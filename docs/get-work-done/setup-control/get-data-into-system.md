@@ -1,104 +1,97 @@
 ---
 search:
   boost: 2
-  keywords: import data CSV bulk upload locations assets items inventory administrator data management
+  keywords: import data CSV Excel upload locations storerooms assets items inventory job plans meters PMs administrator data management
 ---
 
 # How do I get data into the system?
 
-Use Data Management to import your existing records into IBM Maximo Application Suite Select from a CSV file. This is how you bring in locations, assets, items, and other data in bulk during setup, or any time you need to add or update a large number of records.
+Use the **Data Management** application to import existing records into IBM Maximo Application Suite Select from a CSV or Excel file. This is how you load locations, storerooms, items, assets, job plans, meters, and preventive maintenance (PM) schedules in bulk during setup or whenever you need to add or update large batches of data.
+
+![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
+Prefer to learn in the application? When you start an onboarding tour from a **Getting started** card, Data Management opens with the appropriate template pre-selected. If you open Data Management directly from the navigation menu, follow the steps below and select the template specified in Table 1.
 
 ## 💡 Tips for success
 
-- Always download the export template first. The template shows you the exact column names and format the system expects.
-- Keep your CSV file under 500 KB. Larger files need to be split into smaller batches.
-- Import one data type at a time, in the correct sequence. See [What is the correct load order?](correct-load-order.md) for the import sequence.
-- Format ID columns as text in your spreadsheet application before entering data. Spreadsheet applications such as Microsoft Excel can silently reformat IDs as numbers, which breaks the import.
-- Run a small test batch of 5 to 10 records before importing hundreds. This lets you catch format problems quickly.
-
-## Quick reference
-
-### Table 1: What you can import
-
-| Data type | When to import |
-|-----------|---------------|
-| **Locations** | Sites, buildings, areas, and functional locations where assets are installed |
-| **Assets** | Equipment and infrastructure your organization maintains |
-| **Items** | Inventory parts and materials stocked in your storeroom |
-| **GL accounts** | Cost codes and account structures |
+- [Download the official template](#step-2-download-a-blank-template) for each data type first to ensure exact column names and formatting.
+- Format ID columns as text in your spreadsheet application before entering data to prevent automatic number reformatting.
+- Import records in the correct sequence. See [What is the correct load order?](correct-load-order.md).
+- Run [optional validation](#step-5-optional-validate-your-file) before importing to catch missing fields or invalid references early.
+- Keep your upload file under 500 KB (split larger files into smaller batches).
 
 ---
 
-## How to get the correct template
+## Quick reference: Available upload templates
 
-Before filling in your data, use the Data Management application to download a template or export sample records with the correct column names and structure.
+Each data type in Maximo Application Suite Select maps to an object structure template in Data Management:
 
-**What to do:**
+### Table 1: Data types and upload templates
 
-1. In the **Find navigation item** field, search for Data Management and open it.
-2. Select the data type or data object you want to import, such as locations or assets.
-3. Click **Export data** or download the template for that data type.
-4. Open the downloaded CSV file in a spreadsheet application to review the required columns and format.
-
-!!! note
-    If you need a breakdown of the specific column fields for each data type, see [Which data object do I use for each data type?](object-structure-data-types.md) and [How do I prepare data for import?](prepare-data-for-import.md).
-
----
-
-## How to import your data
-
-Once your CSV file is prepared and validated:
-
-**What to do:**
-
-1. In the **Find navigation item** field, search for Data Management and open it.
-2. Select the data type or data object that matches your file.
-3. Click **Import data**.
-4. Click **Browse** and select your prepared CSV file.
-5. Select **Import preview** to check for errors before committing the import.
-6. Review any errors flagged in the preview. Fix any issues in your CSV file and upload again if needed.
-7. Once the preview is clean, clear **Import preview** and click **Import** to run the full import.
-8. Review the import summary and row counts to confirm that all records were created successfully.
-
-`[SME confirmation required: confirm exact UI labels for Import data button, template downloads, and Import preview checkbox in the MAS Select Data Management application — these may differ from Maximo Manage]`
+| Data type | Upload template / Object structure | What it represents |
+|-----------|-----------------------------------|--------------------|
+| **Locations** | Locations template | Physical places, facilities, buildings, areas, and functional locations |
+| **Storerooms** | Locations template | Storeroom locations where inventory parts and supplies are stocked |
+| **Items** | Items template | Master catalog definitions, part numbers, descriptions, and units of measure |
+| **Assets** | Assets template | Equipment, machinery, and tools maintained by your team |
+| **Job plans** | Job plans template | Standard operating procedures, labor hours, and required materials |
+| **Meters** | Meters template | Continuous and characteristic meter definitions (runtime, pressure, temperature) |
+| **Preventive Maintenance (PMs)** | PMs template | Recurring maintenance schedules, frequency intervals, and automated work triggers |
 
 ---
 
-## What happens during import
+## What to do
 
-When you import a file, the system:
+Follow these steps in the desktop **Data Management** application to download templates, prepare records, and import your data.
 
-- Reads each row in your CSV
-- Validates each field against system rules
-- Creates or updates the records
-- Reports any rows that failed, with the reason
+### Step 1: Open Data Management and select object structure
 
-Failed rows do not stop the rest of the import. The system processes every row and reports failures at the end.
+1. In the **Find navigation item** field, search for **Data Management** and open it.
+2. Click **Import data**.
+3. In the **Object structure** field, select the template that matches the type of records you are loading (refer to [Table 1](#table-1-data-types-and-upload-templates) above). For example, choose the locations template when uploading locations or storerooms, or the items template when uploading inventory items.
+
+### Step 2: Download a blank template
+
+1. In the **Import data** dialog, click **Download template**.
+2. Save the template to your local device.
+
+### Step 3: Populate your template
+
+1. Open the downloaded template in a spreadsheet application such as Microsoft Excel.
+2. Enter your records according to the column headings. Ensure required fields (such as ID, description, and site) are populated.
+3. Save the file in CSV or Excel (.xlsx) format.
+
+### Step 4: Upload your file
+
+1. Return to the **Import data** dialog in Data Management.
+2. Drag and drop your prepared file into the upload zone, or click to browse and select it.
+
+### Step 5: (Optional) Validate your file
+
+1. Click **Validate** to check your file for formatting errors, missing required fields, or invalid parent relationships.
+2. If validation flags any issues, correct the rows in your spreadsheet and upload the updated file.
+
+### Step 6: Import your data
+
+1. Click **Import** to start the data upload.
+2. The system processes the rows and creates or updates your records.
 
 ---
 
-## How to fix import errors
+## What success looks like
 
-After importing, review the error report:
+You've successfully imported your records when:
 
-- **Missing required field**: A column that the system requires was blank. Fill in the value and re-import that row.
-- **Invalid value**: A field contained a value that doesn't match the system's valid values. For example, a status code that doesn't exist, or a site ID that isn't set up yet.
-- **Record already exists**: You are trying to create a record with an ID that already exists. Either update the existing record instead, or use a different ID.
-- **Parent record not found**: A referenced record doesn't exist yet. Import the parent record first. See [What is the correct load order?](correct-load-order.md).
+- The row status in Data Management displays **Completed**.
+- Records appear immediately in their respective application (such as **Locations**, **Inventory**, or **Assets**).
+- Hierarchies and parent-child relationships link correctly. If an import fails, see [How do I fix import errors?](why-does-asset-import-fail.md).
 
-For a full list of import error causes and fixes, see [How do I fix import errors?](why-does-asset-import-fail.md).
+### If your file completes with errors
 
----
+If the status shows **Completed with errors** or **Failed**:
 
-## File size limits
-
-The maximum file size for a single import is 500 KB.
-
-If your data exceeds 500 KB:
-
-1. Split the file into smaller batches.
-2. Import each batch separately, in the same order.
-3. Wait for each batch to complete before importing the next.
+1. Click the row in Data Management and download the error log.
+2. Review the specific row numbers and error descriptions (such as missing parent records or invalid values).
+3. Correct the failed rows in your spreadsheet file and re-upload them. For common error causes and solutions, see [How do I fix import errors?](why-does-asset-import-fail.md).
 
 ---
 
@@ -112,17 +105,17 @@ Not every import goes smoothly. Learn how to diagnose preview errors, correct so
 
 ### Related skills
 
-- [What metrics matter?](../../get-work-done/monitor-respond/what-metrics-matter.md): Once your data is loaded, check whether the system is performing as expected.
-- [How do I plan my location hierarchy?](plan-your-location-hierarchy.md): Review location structure rules and parent-child best practices.
-- [How do I plan my asset hierarchy?](plan-your-asset-hierarchy.md): Structure equipment packages, subassemblies, and maintainable components.
-- [What is the correct load order?](correct-load-order.md): Review the full five-step data onboarding roadmap.
+- [What is the correct load order?](correct-load-order.md): Review the recommended five-step onboarding sequence.
+- [How do I plan my location hierarchy?](plan-your-location-hierarchy.md): Plan your location structure and parent-child relationships before importing.
+- [How do I plan my asset hierarchy?](plan-your-asset-hierarchy.md): Structure equipment systems, subassemblies, and maintainable components.
+- [What metrics matter?](../../get-work-done/monitor-respond/what-metrics-matter.md): Once your data is loaded, monitor asset and work performance on operational dashboards.
 
 ---
 
-## Related topics
+## Related links
 
 - [Which data object do I use for each data type?](object-structure-data-types.md)
 - [How do I prepare data for import?](prepare-data-for-import.md)
+- [How do I fix import errors?](why-does-asset-import-fail.md)
 - [Administrator: Add users](../../start-fast/first-task/administrator-first-task.md)
-- [How do I standardize data?](../organize-people/standardize-data.md)
-
+- [Inventory clerk: Issue a part](../../start-fast/first-task/inventory-clerk-first-task.md)

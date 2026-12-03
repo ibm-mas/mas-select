@@ -24,35 +24,29 @@ Prefer to learn in the application? Log in and open your Operational dashboard t
 
 1. Log into Maximo Application Suite Select.
 2. Open the Work Orders application, or open the Technician app and select **Assigned work**.
-   <span class="see-also"><img src="../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text">The Technician app is also available in IBM Maximo Mobile. Learn <a href="../basics/why-apps-overlap.html">Why can I manage work orders in more than one place?</a></span></span>
+   <span class="see-also"><img src="../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text">The Technician app is also available in IBM Maximo Mobile. Learn <a href="../basics/why-apps-overlap.html">Why can I manage work orders in more than one place?</a> or see <a href="get-maximo-mobile.html">How do I get IBM Maximo Mobile?</a></span></span>
 
-3. Choose a simple work order to start. Look for status "Assigned" or "In Progress".
+3. Choose a simple work order to start (look for status "Assigned" or "In Progress") and open its details.
    <span class="see-also"><img src="../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text">New to work orders? Learn <a href="../basics/what-is-work-order.html">What is a work order?</a> to understand the basics.</span></span>
 
-4. Click to open the work order details.
-5. Change status to "In Progress".
-6. Review what needs to be done.
-7. Check if you need any parts or tools.
-8. Perform the maintenance task.
-9. Add notes about what you did.
-10. Record time spent as labor hours. You need a labor record to track time. If you cannot start work, ask your administrator to check that you have one.
-11. Add any parts you used.
-    <span class="see-also"><img src="../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text">Need to request parts? See <a href="../../get-work-done/manage-inventory/issue-parts.html">How do I issue parts to a job?</a></span></span>
+4. Change the status to **In Progress**, then review the work description, tasks, and safety requirements.
+5. Check if you need any parts or tools, and perform the maintenance task.
+   <span class="see-also"><img src="../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text">Need to request parts? See <a href="../../get-work-done/manage-inventory/issue-parts.html">How do I issue parts to a job?</a></span></span>
 
-12. Update meter readings if applicable.
-13. Change status to "Completed".
-14. Verify all information is recorded.
-15. Submit for approval if required.
+6. Record the time spent as labor hours (ensure your administrator has set up your labor record), and log any parts or materials used.
+7. Add notes or photos about what you found and fixed, and update meter readings if applicable.
+8. Change the status to **Completed** and submit for review.
+   <span class="see-also"><img src="../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text"><strong>Note:</strong> Technicians change status to <strong>Completed</strong> when the physical work is finished. Technicians cannot set a work order to <strong>Closed</strong>—only a supervisor can review and close it.</span></span>
 
 ## What success looks like
 
 You've successfully completed your first work order when:
 
-- Work order status changed from "Assigned" to "Completed"
-- All required fields are completed such as notes, labor hours, or parts used
+- Work order status changed from "Assigned" to "Completed". If stuck, see [Why can't I complete a work order?](../../get-work-done/complete-work/why-cant-complete-work-order.md)
+- All required fields are completed such as notes, labor hours, or parts used. If blocked, see [What if I can't complete a task?](../../get-work-done/complete-work/cant-complete-task.md)
 - Your supervisor can see what you did and why
-- Equipment history now shows your work
-- Parts inventory updated automatically
+- Equipment history now shows your work. See [How do I track asset history?](../../get-work-done/manage-assets/track-asset-history.md)
+- Parts inventory updated automatically. See [How do I issue parts to a job?](../../get-work-done/manage-inventory/issue-parts.md)
 - Time and costs are recorded for planning
 
 **You'll know you're ready to move on when** you can complete a simple work order from start to finish without help, and your notes clearly explain what you found and fixed.
@@ -119,7 +113,6 @@ If you get stuck on your first task:
 - Check [Getting work done](../../get-answers/getting-work-done.md) for answers to common questions
 - Ask your supervisor or administrator
 - Review the basics in [What are the basic concepts?](../basics/what-are-basic-concepts.md)
-- Contact support if you encounter technical issues
 
 ### Common issues when completing work orders
 

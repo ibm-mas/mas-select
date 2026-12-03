@@ -22,16 +22,16 @@ Add a new user to the system and assign them appropriate access, for example, ad
 
 ## User preferences
 
-Users update their preferences in their profile. They open the profile menu from the top right of the header and can select preferences, such as a <abbr title="The application that opens when you log in. Choosing the correct default means you land on the most relevant screen for your role without extra navigation.">default application</abbr>, storeroom, locale, and language.
+Users update their preferences in their profile. They open the profile menu from the top right of the header and select **Manage profile** to set preferences, such as a <abbr title="The application that opens when you log in. Choosing the correct default means you land on the most relevant screen for your role without extra navigation.">default application</abbr>, default storeroom, locale, and language. Users should also verify that their time zone matches the time zone of their device and update it if needed.
 
 ## What success looks like
 
 You've successfully added your first user when:
 
 - User can log in successfully
-- User sees appropriate applications and menus
+- User sees appropriate applications and menus. See [What can I do in my role?](../what-can-i-do/overview.md)
 - Security group permissions work as expected
-- User can perform tasks for their role
+- User can perform tasks for their role. Next step, [Set up labor, crafts, and crews](../../get-work-done/setup-control/set-up-labor-crafts-crews.md)
 - No error messages or access issues
 
 **You'll know you're ready to move on when** you can create users efficiently, assign appropriate permissions, and troubleshoot access issues independently.

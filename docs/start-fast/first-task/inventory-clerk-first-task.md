@@ -13,56 +13,54 @@ Issue a part from the storeroom to a work order, for example, issue parts from M
 ![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
 Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for issuing a part.
 
+## Before you begin
+
+Before you can issue parts, storeroom locations and inventory items must exist in your system:
+
+- **Storeroom and items prerequisite**: Storerooms and item catalog records are set up first—primarily imported or created through the [Data Management](../../get-work-done/setup-control/get-data-into-system.md) application on the desktop.
+- **Understanding items vs. parts**: An **item** is the master catalog definition (what the product is, its specifications, and standard unit of measure). An item becomes an inventory **part** when it is stocked in a specific storeroom with an available quantity balance and bin location.
+
 ### 💡 Tip: Verify item numbers before you issue
 
-- Always verify item numbers before issuing
-- Keep storeroom organized and labeled
-- Issue parts promptly to avoid work delays
-- Record transactions immediately
-- Check for low stock after issuing
+- Check your [Inventory overview dashboard](#check-what-needs-attention) to see parts requested for today
+- Always verify item numbers and bin locations before issuing
+- Keep storerooms organized and clearly labeled
+- Record issue transactions immediately so stock balances stay accurate
+- [Check for low stock after issuing](../../get-work-done/manage-inventory/track-stock-levels.md)
 
 ## What to do
 
-1. Check for work orders needing parts.
-2. Review the parts list.
-3. Note the work order number.
-4. Go to Inventory application.
-5. Search by item number or description.
-6. Check the storeroom location.
-7. Verify quantity available.
-8. Go to the storeroom.
-9. Find the correct bin location.
-10. Verify the item number matches.
-11. Check the part condition.
-12. In Maximo, open the inventory record.
-13. Click **Issue Current Item**.
-14. Enter the work order number.
-15. Specify quantity to issue.
-16. Confirm the transaction.
-17. Check that inventory balance decreased.
-18. Verify work order shows the material.
-19. Confirm cost was recorded.
-20. Hand over the physical part to technician.
+1. Log into Maximo Application Suite Select.
+2. On your **Inventory overview** dashboard, check the **Today's parts needed** or **Open material requests** card to find the work order number and required item details.
+3. In the **Find navigation item** field, search for **Issues and Transfers** (or **Inventory**) and open it.
+4. Search for the item number or description, and verify the storeroom location, bin number, and available quantity.
+5. Retrieve the physical item from the storeroom bin, and confirm that the item number and condition match the request.
+6. In the application, select **Issue Current Item**, enter the work order number and quantity to issue, and confirm the transaction.
+7. Verify that the storeroom balance decreased and the material cost is recorded on the work order, then hand the physical part to the technician.
 
 ## What success looks like
 
 You've successfully issued your first part when:
 
-- Inventory balance decreased by the correct quantity
-- Work order shows the material issued with cost
+- Inventory balance decreased by the correct quantity. If balance does not update, see [Why didn't inventory update after issuing?](../../get-work-done/manage-inventory/why-cant-issue-materials.md#why-didnt-inventory-update-after-issuing)
+- Work order shows the material issued with cost. If you encounter errors, see [Why can't I issue materials to a work order?](../../get-work-done/manage-inventory/why-cant-issue-materials.md)
 - Transaction recorded with work order number
 - Physical part delivered to technician
 - Storeroom bin location updated if needed
-- System and physical inventory match
+- System and physical inventory match. If counts differ, see [What happens if stock is incorrect?](../../get-work-done/manage-inventory/stock-incorrect.md)
 - No errors or warnings in the transaction
 
 **You'll know you're ready to move on when** you can issue parts quickly and accurately, verify inventory balances, and handle multiple requests efficiently.
 
 ## Check what needs attention
 
-Your Operational Dashboard shows work queues for inventory. For example, you can see parts needed today, low stock, stagnant inventory, open material requests, and cycle counts that are due. Use them to decide what to work on first.
+Your **Inventory overview** dashboard consolidates inventory work queues into a single view. Use these cards to prioritize daily tasks:
 
-`[SME confirmation required: Confirm the work queues that the inventory clerk Operational Dashboard shows in Select.]`
+- **Today's parts needed**: View materials requested for work orders scheduled for today.
+- **Open material requests**: Track unfulfilled part requests from technicians.
+- **Low stock inventory**: Identify items that have fallen below their reorder point.
+- **Stagnant inventory**: Spot slow-moving stock that may need review.
+- **Cycle counts due**: See which storeroom bins or items are scheduled for physical counting.
 
 ## Get IBM Maximo Mobile
 
@@ -105,7 +103,6 @@ If you get stuck on your first task:
 - Check [Getting work done](../../get-answers/getting-work-done.md) for answers to common questions
 - Ask your supervisor or administrator
 - Review the basics in [What are the basic concepts?](../basics/what-are-basic-concepts.md)
-- Contact support if you encounter technical issues
 
 ### Common issues when issuing parts
 

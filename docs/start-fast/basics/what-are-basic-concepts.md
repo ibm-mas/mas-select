@@ -27,13 +27,13 @@ Understanding a few key concepts helps you work more effectively in Maximo Appli
 
 ## Terminology
 
-Maximo Application Suite Select uses a consistent set of terms to describe assets, locations, work, and inventory. These might differ from the terms you use today or in other systems.
+Maximo Application Suite Select uses a consistent set of terms to describe assets, locations, work, and inventory. These might differ from the terms you use today or in other systems. If you're not sure what a term means, click any underlined term in this help center to see its definition and related terms.
 
 [I want to know more about terminology](why-do-terms-differ.md)
 
 ---
 
-## Related topics
+## Related links
 - [What can I do in my role?](../what-can-i-do/overview.md)
 - [How do I complete a job?](../../get-work-done/complete-work/complete-job.md)
 - [How do I track asset history?](../../get-work-done/manage-assets/track-asset-history.md)

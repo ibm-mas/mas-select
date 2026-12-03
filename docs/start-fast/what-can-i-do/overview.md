@@ -17,7 +17,7 @@ Whether you're fixing equipment, tracking parts, or planning preventive maintena
 - Review maintenance costs and performance
 - [Assign and approve work on the go with IBM Maximo Mobile](../first-task/get-maximo-mobile.md)
 
-**First task**: [Assign and track work](../first-task/supervisor-first-task.md)
+**First task**: [Create and assign a work order](../first-task/supervisor-first-task.md)
 
 ---
 
@@ -52,7 +52,6 @@ Whether you're fixing equipment, tracking parts, or planning preventive maintena
 
 - Load user and asset data
 - Set up communication templates
-- Configure Artificial Intelligence (AI) features
 - Manage user access
 - Customize notifications
 - [Configure IBM Maximo Mobile for field teams](../../get-work-done/setup-control/configure-maximo-mobile.md)
@@ -84,7 +83,6 @@ Find quick answers to common questions about getting started with Maximo Applica
 
 ### Questions
 
-- [What can I do in my role?](#what-can-i-do-in-my-role)
 - [What is an asset?](../basics/what-is-asset.md)
 - [What is a work order?](../basics/what-is-work-order.md)
 - [What is a location?](../basics/what-is-location.md)
@@ -92,7 +90,7 @@ Find quick answers to common questions about getting started with Maximo Applica
 
 ---
 
-## Related topics
+## Related links
 
 - [What are the basic concepts?](../basics/what-are-basic-concepts.md)
 - [Get answers to common questions](../../get-answers/index.md)
