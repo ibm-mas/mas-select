@@ -1401,6 +1401,53 @@
 <li>Gardez les affectations de groupes de sécurité organisées</li>
 </ul>
 <h2 id="what-to-do">Marche à suivre<a class="headerlink" href="#what-to-do" title="Permanent link">¤</a></h2>
+<h3 id="add-a-user">Ajouter un utilisateur<a class="headerlink" href="#add-a-user" title="Permanent link">¤</a></h3>
+<ol>
+<li>Ouvrez l'application Users.</li>
+<li>Cliquez sur <strong>Create user</strong>.</li>
+<li>Indiquez une <strong>adresse e-mail de connexion</strong>.</li>
+<li>Indiquez un <strong>ID utilisateur</strong>.</li>
+<li>Si vous le souhaitez, ajoutez une note dans le champ <strong>mémo</strong>. Exemple&nbsp;: accès temporaire pour un sous-traitant de l'usine de crèmes glacées A</li>
+<li>Indiquez un <strong>nom d'affichage</strong>. Il s'agit du nom complet de l'utilisateur ou d'un nom d'usage facilement reconnaissable.</li>
+<li>Cliquez sur <strong>Select groups</strong> et ajoutez l'utilisateur à au moins un groupe de sécurité. Un e-mail est envoyé à l'adresse e-mail de connexion.</li>
+</ol>
+<h3 id="table-1-security-groups">Tableau 1. Groupes de sécurité<a class="headerlink" href="#table-1-security-groups" title="Permanent link">¤</a></h3>
+<p>Un groupe de sécurité est un ensemble d'utilisateurs qui disposent des mêmes accès. Les droits d'un groupe de sécurité déterminent les applications, les actions et les données auxquelles ses membres peuvent accéder.</p>
+<p>Un rôle détermine ce qu'une personne peut voir et faire dans Maximo Application Suite Select. Affectez chaque utilisateur au groupe de sécurité qui correspond à son rôle&nbsp;:</p>
+<table>
+<thead>
+<tr>
+<th>Groupe de sécurité</th>
+<th>Ce qu'ils peuvent faire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>System admin</strong></td>
+<td>Gère la configuration du système et les accès des utilisateurs. Les administrateurs système peuvent configurer les domaines, les modèles de communication et les paramètres d'IA, créer des utilisateurs et définir des groupes de sécurité, mais ils n'effectuent généralement pas de travail opérationnel au quotidien.<br><br><strong>Exemples de tâches :</strong> configurer des modèles de notification, gérer les rôles des utilisateurs, définir des groupes de sécurité, configurer les paramètres système et gérer les structures de données.</td>
+</tr>
+<tr>
+<td><strong>Supervisor</strong></td>
+<td>Supervise les opérations et les activités de l'équipe. Les superviseurs peuvent planifier et approuver le travail, examiner le travail des techniciens, surveiller les actifs et les performances, et accéder aux analyses pour suivre l'avancement.<br><br><strong>Exemples de tâches :</strong> affecter et approuver des ordres de travail, examiner les indicateurs clés de performance, examiner les résultats d'inspection, gérer les plans de travail, et surveiller l'état des actifs et les calendriers de maintenance.</td>
+</tr>
+<tr>
+<td><strong>Technician</strong></td>
+<td>Effectue le travail de maintenance et le travail opérationnel. Les techniciens peuvent consulter et mettre à jour le travail qui leur est affecté, effectuer des inspections, enregistrer les heures de main-d'œuvre, déclarer les matériaux utilisés et enregistrer des données sur les actifs, comme les relevés de compteur et les détails sur l'état.<br><br><strong>Exemples de tâches :</strong> terminer des ordres de travail, saisir les résultats d'inspection, mettre à jour l'état des actifs, enregistrer les heures de main-d'œuvre, déclarer les matériaux utilisés et saisir les relevés de compteur.</td>
+</tr>
+<tr>
+<td><strong>Requester</strong></td>
+<td>Soumet et suit des demandes de service. Les demandeurs disposent d'un accès limité et ne peuvent pas effectuer de tâches opérationnelles ou administratives. Ce rôle consiste à lancer et à suivre des demandes de travail.<br><br><strong>Exemples de tâches :</strong> créer une demande de service pour un actif en panne et suivre son statut jusqu'à sa résolution.</td>
+</tr>
+<tr>
+<td><strong><abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">Inventory</abbr> clerk</strong></td>
+<td>Gère l'inventaire et les opérations du magasin. Les magasiniers peuvent tenir à jour les stocks, traiter les mouvements d'articles, ajuster les soldes d'inventaire et garantir l'exactitude des enregistrements d'inventaire.<br><br><strong>Exemples de tâches :</strong> réceptionner des articles en stock, sortir des matériaux pour des ordres de travail, effectuer des comptages d'inventaire, ajuster les soldes d'inventaire et gérer les magasins.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Vous devez affecter au moins un groupe de sécurité. L'utilisateur ne peut pas accéder aux applications tant qu'aucun groupe de sécurité n'est affecté.</p>
+</div>
 <h2 id="user-preferences">Préférences utilisateur<a class="headerlink" href="#user-preferences" title="Permanent link">¤</a></h2>
 <p>Les utilisateurs mettent à jour leurs préférences dans leur profil. Ils ouvrent le menu du profil en haut à droite de l'en-tête et peuvent sélectionner des préférences, comme une <abbr title="L'application qui s'ouvre lorsque vous vous connectez. Choisir la bonne application par défaut vous amène directement à l'écran le plus pertinent pour votre rôle, sans navigation supplémentaire.">application par défaut</abbr>, un magasin, des paramètres régionaux et une langue.</p>
 <h2 id="what-success-looks-like">À quoi ressemble la réussite<a class="headerlink" href="#what-success-looks-like" title="Permanent link">¤</a></h2>
@@ -1500,6 +1547,18 @@
                 <a href="#what-to-do" class="md-toc__link" data-md-level="1">
                   Marche à suivre
                 </a>
+                  <ul class="md-toc__list">
+                      <li class="md-toc__item">
+                        <a href="#add-a-user" class="md-toc__link" data-md-level="2">
+                          Ajouter un utilisateur
+                        </a>
+                      </li>
+                      <li class="md-toc__item">
+                        <a href="#table-1-security-groups" class="md-toc__link" data-md-level="2">
+                          Tableau 1. Groupes de sécurité
+                        </a>
+                      </li>
+                  </ul>
               </li>
               <li class="md-toc__item">
                 <a href="#user-preferences" class="md-toc__link" data-md-level="1">
