@@ -1376,6 +1376,10 @@
     
       <cds-select-item value="#work-order-vs-work-request">Work order vs. work request</cds-select-item>
     
+      <cds-select-item value="#test-yourself-work-order-type-service-request-or-lifecycle-stage">Test yourself: Work order type, service request, or lifecycle stage?</cds-select-item>
+    
+      <cds-select-item value="#related-links">Related links</cds-select-item>
+    
     </cds-select>
   </cds-breadcrumb-item>
 </cds-breadcrumb>
@@ -1419,8 +1423,9 @@
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../../images/sample_work_order_lifecycle.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../../images/sample_work_order_lifecycle.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;"></a></p>
 <p class="figure-caption">Figure 1: The lifecycle of a work order in Maximo Application Suite Select</p>
 
-<p>A <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> records maintenance work. It tells you what needs to be done, where the work happens, and which <abbr title="Any piece of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machine, or unit">asset</abbr> the work applies to.</p>
-<p>In this example, the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> Inspect filler nozzles is linked to Filler FL-02 at Filling Line 2. It also shows the work type and the parts used. This helps you track maintenance clearly and keep a useful history of the work performed.</p>
+<p>A <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> records maintenance work. It specifies what needs to be done, where the work happens, and which <abbr title="Any piece of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machine, or unit">asset</abbr> or <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> the work applies to.</p>
+<p>For example, when you create a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> to <strong>Inspect filler nozzles</strong>, you link it to <abbr title="Any piece of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machine, or unit">asset</abbr> <strong>Filler FL-02</strong> and <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr> <strong>Filling Line 2</strong>. The <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> captures the work type, technician <abbr title="Work time and effort assigned to a work order.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; technician time, work hours, or crew time">labor</abbr> hours, and any replacement parts used, building an accurate maintenance history for that equipment.</p>
+<p>To practice deciding between <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> types, requests, and lifecycle stages, jump to <a href="#test-yourself-work-order-type-service-request-or-lifecycle-stage">test your understanding</a>.</p>
 <p>Want to see how this connects to <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr> and <abbr title="Pieces of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machines, or units">assets</abbr>? See <a href="how-concepts-work-together.html">How do <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr>, <abbr title="Pieces of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machines, or units">assets</abbr>, and <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> work together?</a></p>
 <h2 id="creating-a-work-order">Creating a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr><a class="headerlink" href="#creating-a-work-order" title="Permanent link">¤</a></h2>
 <p>You create a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> when work needs to be done. Start with a clear description of the work. Then add details such as the work type, the priority, and the <abbr title="Any piece of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machine, or unit">asset</abbr> and <abbr title="A functional location or operating area where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional location, area, or site area">location</abbr>. For example, you might create a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> for Inspect filler nozzles and link it to Filler FL-02.</p>
@@ -1429,15 +1434,14 @@
 <h2 id="naming-work-orders">Naming <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr><a class="headerlink" href="#naming-work-orders" title="Permanent link">¤</a></h2>
 <p><strong>✓ Do</strong></p>
 <ul>
-<li>Let Maximo Application Suite Select create the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> number automatically</li>
-<li>Write the description as a clear, action-oriented summary</li>
+<li>Let Maximo Application Suite Select create the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> number automatically. For example, let the system generate <code>WO-1042</code> instead of creating custom numbering schemes.</li>
+<li>Write the description as a clear, action-oriented summary. For example, write <code>Inspect filler nozzles</code> or <code>Replace seal on Batch Mixer MX-01</code>.</li>
 </ul>
 <p><strong>✗ Don't</strong></p>
 <ul>
-<li>Don't use vague descriptions such as Broken or Need fix</li>
-<li>Don't treat the description and work type as the same thing</li>
+<li>Don't use vague or one-word descriptions. For example, avoid <code>Broken</code>, <code>Need fix</code>, or <code>Leaking</code>.</li>
+<li>Don't treat the description and work type as the same thing. For example, do not write <code>Corrective maintenance</code> as the description; select <code>Corrective maintenance</code> as the work type and write <code>Replace worn drive belt</code> as the description.</li>
 </ul>
-<p><strong>Example names</strong>: Inspect filler nozzles; Replace seal on Batch Mixer MX-01; Quarterly inspection, Spiral Freezer SF-01.</p>
 <h2 id="work-order-vs-work-request"><abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">Work order</abbr> vs. work request<a class="headerlink" href="#work-order-vs-work-request" title="Permanent link">¤</a></h2>
 <ul>
 <li><strong>Work request</strong>: Someone reports a problem or need</li>
@@ -1445,6 +1449,43 @@
 </ul>
 <p>Not all requests become <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr>. Some may be rejected, combined, or deferred.</p>
 <p><span class="see-also"><img src="../../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text">Ready to work with <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr>? See <a href="../../get-work-done/complete-work/complete-job.html">How do I complete a job?</a> for step-by-step guidance.</span></span></p>
+<hr>
+<h2 id="test-yourself-work-order-type-service-request-or-lifecycle-stage">Test yourself: <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">Work order</abbr> type, service request, or lifecycle stage?<a class="headerlink" href="#test-yourself-work-order-type-service-request-or-lifecycle-stage" title="Permanent link">¤</a></h2>
+<p>Decide whether each scenario describes a <strong><abbr title="Maintenance performed to fix equipment that has broken down.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; breakdown maintenance, repair work, or reactive maintenance">corrective maintenance</abbr> <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr></strong>, a <strong><abbr title="Scheduled routine maintenance performed to prevent equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance plan, planned maintenance, or PM">preventive maintenance</abbr> record</strong>, a <strong>work request</strong>, or a <strong>completed <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr></strong>. Expand the answer to check your understanding.</p>
+<h3 id="scenario-1-defect-discovered-during-routine-inspection">Scenario 1: Defect discovered during routine inspection<a class="headerlink" href="#scenario-1-defect-discovered-during-routine-inspection" title="Permanent link">¤</a></h3>
+<p>During a scheduled monthly walk-through, a technician notices an oil leak on Gearbox GB-02 and needs to schedule a seal replacement next Tuesday.</p>
+<details>
+<summary>Show the answer</summary>
+<p><strong><abbr title="Maintenance performed to fix equipment that has broken down.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; breakdown maintenance, repair work, or reactive maintenance">Corrective maintenance</abbr> (follow-up <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr>)</strong>. The technician finishes the inspection, then generates a new <abbr title="Maintenance performed to fix equipment that has broken down.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; breakdown maintenance, repair work, or reactive maintenance">corrective maintenance</abbr> <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> to track the unplanned repair, parts, and <abbr title="The period when equipment is not operational or available for use.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; outage, production loss, or equipment unavailable">downtime</abbr> history separately from the routine inspection.</p>
+</details>
+<h3 id="scenario-2-machine-operator-reporting-an-issue">Scenario 2: Machine operator reporting an issue<a class="headerlink" href="#scenario-2-machine-operator-reporting-an-issue" title="Permanent link">¤</a></h3>
+<p>An operator on the packaging line notices excessive vibration and wants maintenance to investigate, but does not know what parts or <abbr title="Trades or skill types required for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; trades, skill types, or disciplines">crafts</abbr> are needed.</p>
+<details>
+<summary>Show the answer</summary>
+<p><strong>Work request (service request)</strong>. The operator submits a request describing the symptom. A supervisor reviews, prioritizes, and approves the request before converting the request into a formal <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> with <abbr title="Work time and effort assigned to a work order.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; technician time, work hours, or crew time">labor</abbr> and materials.</p>
+</details>
+<h3 id="scenario-3-setting-the-status-after-finishing-physical-work">Scenario 3: Setting the <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> after finishing physical work<a class="headerlink" href="#scenario-3-setting-the-status-after-finishing-physical-work" title="Permanent link">¤</a></h3>
+<p>A technician finishes replacing a conveyor belt, logs 2 hours of <abbr title="Work time and effort assigned to a work order.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; technician time, work hours, or crew time">labor</abbr> and the replacement belt part number, and is ready to submit the work. Which <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> does the technician set?</p>
+<details>
+<summary>Show the answer</summary>
+<p><strong>Completed <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr></strong> (not closed). The technician marks the <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> <strong>Completed</strong>. Only a supervisor or planner reviews the logged hours and parts and sets the <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> to <strong>Closed</strong> to finalize costs.</p>
+</details>
+<h3 id="scenario-4-setting-up-routine-recurring-maintenance">Scenario 4: Setting up routine recurring maintenance<a class="headerlink" href="#scenario-4-setting-up-routine-recurring-maintenance" title="Permanent link">¤</a></h3>
+<p>Bearings on Spiral Freezer SF-01 must be greased every 90 days to prevent premature wear. Rather than manually creating a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> every three months, what should you set up?</p>
+<details>
+<summary>Show the answer</summary>
+<p><strong><abbr title="Scheduled routine maintenance performed to prevent equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance plan, planned maintenance, or PM">Preventive maintenance</abbr> (PM) record</strong>. You set up a PM schedule linked to a standard <abbr title="A template that defines standard tasks, materials, and labor for recurring maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; standard job, task template, or maintenance procedure">job plan</abbr>. The system then automatically generates the <abbr title="Scheduled routine maintenance performed to prevent equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance plan, planned maintenance, or PM">preventive maintenance</abbr> <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> at the 90-day interval with required tasks and materials pre-populated.</p>
+</details>
+<hr>
+<h2 id="related-links">Related links<a class="headerlink" href="#related-links" title="Permanent link">¤</a></h2>
+<ul>
+<li><a href="how-concepts-work-together.html">How do <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr>, <abbr title="Pieces of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machines, or units">assets</abbr>, and <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> work together?</a></li>
+<li><a href="why-apps-overlap.html">Why can I manage <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> in more than one place?</a></li>
+<li><a href="../../get-work-done/complete-work/find-work.html">How do I find my work?</a></li>
+<li><a href="../../get-work-done/complete-work/complete-job.html">How do I complete a job?</a></li>
+<li><a href="../../get-work-done/plan-work/plan-recurring-maintenance.html">How do I plan recurring maintenance?</a></li>
+<li><a href="../../get-work-done/plan-work/schedule-work.html">How do I schedule work?</a></li>
+</ul>
             
           </div>
 
@@ -1514,6 +1555,38 @@
               <li class="md-toc__item">
                 <a href="#work-order-vs-work-request" class="md-toc__link" data-md-level="1">
                   Work order vs. work request
+                </a>
+              </li>
+              <li class="md-toc__item">
+                <a href="#test-yourself-work-order-type-service-request-or-lifecycle-stage" class="md-toc__link" data-md-level="1">
+                  Test yourself: Work order type, service request, or lifecycle stage?
+                </a>
+                  <ul class="md-toc__list">
+                      <li class="md-toc__item">
+                        <a href="#scenario-1-defect-discovered-during-routine-inspection" class="md-toc__link" data-md-level="2">
+                          Scenario 1: Defect discovered during routine inspection
+                        </a>
+                      </li>
+                      <li class="md-toc__item">
+                        <a href="#scenario-2-machine-operator-reporting-an-issue" class="md-toc__link" data-md-level="2">
+                          Scenario 2: Machine operator reporting an issue
+                        </a>
+                      </li>
+                      <li class="md-toc__item">
+                        <a href="#scenario-3-setting-the-status-after-finishing-physical-work" class="md-toc__link" data-md-level="2">
+                          Scenario 3: Setting the status after finishing physical work
+                        </a>
+                      </li>
+                      <li class="md-toc__item">
+                        <a href="#scenario-4-setting-up-routine-recurring-maintenance" class="md-toc__link" data-md-level="2">
+                          Scenario 4: Setting up routine recurring maintenance
+                        </a>
+                      </li>
+                  </ul>
+              </li>
+              <li class="md-toc__item">
+                <a href="#related-links" class="md-toc__link" data-md-level="1">
+                  Related links
                 </a>
               </li>
         </ul>
