@@ -50,12 +50,12 @@ The app saves your answers automatically as you go.
 
 ## Who can use inspections?
 
-The apps you see depend on your security group. In general:
+The apps you see depend on your security group, which is assigned by your system administrator. In general:
 
 - Technicians complete inspections.
-- Supervisors review inspection results.
+- Supervisors review inspection results and manage inspection forms.
 
-For the security groups, see [How do I add users?](../../get-work-done/setup-control/add-users.md)
+Administrators manage user accounts and security group permissions. For details, see [How do I add users?](../../get-work-done/setup-control/add-users.md).
 
 ## What to do next
 
@@ -65,7 +65,7 @@ For the security groups, see [How do I add users?](../../get-work-done/setup-con
 
 ---
 
-## Related topics
+## Related links
 
 - [What is a work order?](what-is-work-order.md)
 - [What is an asset?](what-is-asset.md)

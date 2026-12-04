@@ -11,7 +11,7 @@ With IBM Maximo Mobile, you can view assigned work, complete work orders, assign
 Technicians, supervisors, and inventory clerks all use IBM Maximo Mobile in the field and storeroom.
 
 !!! note
-    IBM Maximo Mobile operates with the same core functionality in Maximo Application Suite Select as it does in IBM Maximo Manage.
+    IBM Maximo Mobile is also used with IBM Maximo Manage. If you see references to Maximo Manage, you can ignore them.
 
 ### 💡 Tip: Download the app before your first shift
 
@@ -33,16 +33,16 @@ Technicians, supervisors, and inventory clerks all use IBM Maximo Mobile in the 
 
 ## Sign in
 
-Your first sign-in requires an active network connection to initialize your user data and create a local data store for offline use.
+You must be online the first time you sign in so the app can download your data for working offline.
 
 1. Open **IBM Maximo Mobile** on your device.
-2. If prompted for a server URL, enter your Maximo Application Suite Select server URL. If your administrator pre-configured the server URL, this step is skipped automatically.
+2. If asked for a server URL, enter the web address provided by your administrator. If they already set this up for you, you won't see this prompt.
 3. Enter your username and password.
 4. Tap **Sign in**.
 
 ## Sync your work
 
-When your device is connected to a network, data syncs automatically in the background. You can also trigger a manual sync at any time by tapping the sync icon. When working offline, all updates are saved locally on your device and synchronized as soon as the connection is restored.
+When you are online, the app updates your work automatically. You can also tap the sync icon at any time. When you work offline, your changes are saved on your device and sent automatically the next time you connect.
 
 ## What to do next
 

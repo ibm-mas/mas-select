@@ -90,11 +90,11 @@
                 wrapper.appendChild(elementToMove);
             }
         });
-        // Find all h2 and h3 elements with IDs containing "share"
+        // Find all h2 and h3 elements with IDs starting with "share"
         var shareRoot = (typeof base_url !== 'undefined') ? base_url + '/' : './';
         var shareImgTag = '<img src="' + shareRoot + 'images/Share_white.png" class="share-icon" alt="Share with your team">\u00a0';
 
-        const shareHeadings = document.querySelectorAll('h2[id*="share"], h3[id*="share"]');
+        const shareHeadings = document.querySelectorAll('h2[id^="share-"], h3[id^="share-"], h2[id="share"], h3[id="share"]');
 
         shareHeadings.forEach(function(heading) {
             const wrapper = document.createElement('div');

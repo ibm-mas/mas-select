@@ -37,11 +37,11 @@ In Figure 1, the top-level location is Ice cream main plant, which branches into
 - **Cold storage**: A dedicated refrigerated facility directly under Ice cream main plant.
 - **Main storeroom**: The primary parts inventory warehouse directly under Ice cream main plant.
 
-A hierarchy is useful when you want to see all the work for a building or floor, or drill down to a single room. If you do not need either, you may not need one.
-
-Want to see how this connects to assets and work orders? See [How do locations, assets, and work orders work together?](how-concepts-work-together.md)
+A hierarchy is useful when you want to see all the work for a building or floor, or drill down to a single room. If you do not need either, you might not need one.
 
 To decide whether you need a hierarchy and to plan your own, see [How do I plan my location hierarchy?](../../get-work-done/setup-control/plan-your-location-hierarchy.md)
+
+Want to see how this connects to assets and work orders? See [How do locations, assets, and work orders work together?](how-concepts-work-together.md)
 
 <div style="clear: both;"></div>
 
@@ -66,6 +66,8 @@ To decide whether you need a hierarchy and to plan your own, see [How do I plan 
 - **Relationship**: Asset is installed at location
 
 Some work orders are for locations, such as Clean production floor, rather than specific assets.
+
+To practice distinguishing between them, jump to [test your understanding](#test-yourself-location-service-address-both-or-neither).
 
 ## Locations vs service addresses
 
@@ -113,7 +115,57 @@ A location can have an associated service address.
 
 ---
 
-## Related topics
+## Test yourself: Location, service address, both, or neither?
+
+Decide whether each scenario describes a **location**, a **service address**, **both**, or **neither** (such as an asset). Expand the answer to check your understanding.
+
+### Scenario 1: Indoor packaging area
+
+Packaging Line 2, where bottle filler BF-01 is installed and where quarterly maintenance costs are rolled up.
+
+<details markdown="1">
+<summary>Show the answer</summary>
+
+**Location** (operating location). It represents an operational place in your facility hierarchy where equipment is installed and maintenance costs are tracked.
+
+</details>
+
+### Scenario 2: Remote pumping station
+
+Pumping Station 4 sits on an unnumbered utility road 5 miles outside of town. Technicians need GPS coordinates, a gate access code, and turn-by-turn driving directions to find it.
+
+<details markdown="1">
+<summary>Show the answer</summary>
+
+**Both**. You create a location record so it exists in your operational hierarchy for work orders and equipment tracking, and attach a service address to provide the GPS coordinates, directions, and access details for field crews.
+
+</details>
+
+### Scenario 3: Delivery dock physical address
+
+100 Industrial Parkway, Dock Door 4, with landmark note "Enter through West Gate".
+
+<details markdown="1">
+<summary>Show the answer</summary>
+
+**Service address**. It provides navigation, street, and landmark details rather than an operational branch in your maintenance hierarchy.
+
+</details>
+
+### Scenario 4: Backup emergency generator
+
+A portable 50kW diesel generator with a serial number and hour meter that is stored in the warehouse and dispatched to whichever facility loses power.
+
+<details markdown="1">
+<summary>Show the answer</summary>
+
+**Neither (this is an asset)**. Even though it moves around physical places, it is an individually tracked, serialized piece of equipment with its own maintenance history and runtime meter.
+
+</details>
+
+---
+
+## Related links
 - [What are the basic concepts?](what-are-basic-concepts.md)
 - [What is an asset?](what-is-asset.md)
 - [What is a work order?](what-is-work-order.md)

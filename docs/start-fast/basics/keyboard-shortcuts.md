@@ -32,8 +32,13 @@ Use these shortcuts to move through fields, select controls, and get contextual 
 |--------|------------------|
 | Move to the next field or control | Tab |
 | Select a button, link, or menu option | Enter |
+| Display all records (from any field on the List tab) | Enter |
 | Select or clear a check box | Spacebar |
 | Show a description of the selected field | Alt+F1 |
+
+### 💡 Tip: Displaying records on the List tab
+
+When you open an application, records are not displayed automatically. To quickly load all records, click into any field on the **List** tab and press **Enter**.
 
 ### 💡 Tip: Mac users
 
@@ -56,6 +61,10 @@ Use these shortcuts when you are entering data in a table, such as adding job pl
 | Open or close the table filter | Ctrl+Z |
 | Move to the next page | Ctrl+Right arrow |
 | Move to the previous page | Ctrl+Left arrow |
+
+### 💡 Tip: Hidden filters still filter data
+
+Pressing **Ctrl+Z** closes the filter row to save screen space, but it does **not** clear your search. Any filter criteria you entered will continue to filter your records even when the search fields are hidden. To see all records again, reopen the filter row (**Ctrl+Z**) and clear your search, or click the **Clear Filter** icon on the table toolbar.
 
 ---
 

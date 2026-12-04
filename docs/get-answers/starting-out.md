@@ -80,6 +80,18 @@ Keyboard shortcuts let you save, move between records, change status, and naviga
 
 [I want to know more about keyboard shortcuts](../start-fast/basics/keyboard-shortcuts.md)
 
+### Why don't I see any records when I open an application?
+
+Applications open with an empty list by default. To display all available records, go to the **List** tab, click into any field, and press **Enter**.
+
+### Why is my list empty or missing expected records?
+
+If an application is showing "No records found" or fewer records than expected, an active filter or query might be restricting your view:
+
+1. **Check if the filter row is hidden:** If you do not see search fields above the table columns, click the **Filter** button in the table header (or press **Ctrl+Z**) to show them.
+2. **Clear all active filters:** Click the **Clear Filter** icon (the filter with an **X**) on the table toolbar. This clears search values from all columns, including columns that are scrolled out of view.
+3. **Check the active query:** In the top-left query menu, check if a saved query or filter is applied. Select **All Records** to view the full dataset.
+
 ## Common troubleshooting
 
 - [Why can't I complete a work order?](../get-work-done/complete-work/why-cant-complete-work-order.md)

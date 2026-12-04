@@ -13,10 +13,10 @@ The apps you see on your home screen depend on your role and the security groups
 !!! note
     IBM Maximo Mobile is also used with IBM Maximo Manage. If you see references to Maximo Manage, you can ignore them.
 
-### 💡 Tip: Use the search bar to find an app
+### 💡 Tip: Open role-based apps from the Navigator
 
-- Use the search bar or app tiles on your home screen to find the app you need.
-- Work offline when you lose connectivity. Your updates save locally and sync automatically when your device reconnects.
+- Tap any app tile on your Navigator home screen to open it.
+- Work offline when you lose connectivity. Your updates save on your device and sync automatically when you reconnect.
 - If an app is missing from your home screen, ask your administrator to verify your security group permissions.
 
 ## Work execution and supervisor apps
@@ -105,8 +105,6 @@ To learn more about asset structures, see [How do I plan my asset hierarchy?](..
 | **Locations** | Review location hierarchies, update location records, and log location meters. |
 | **Asset Manager** | Search equipment, view specifications and meters, and register new assets. |
 
-To find an app on the desktop, use the **Find navigation item** field at the top of the menu and search for the app name. To return to the desktop applications after you open one of these apps on your computer, see [How do I get back to the desktop applications?](why-apps-overlap.md#how-do-i-get-back-to-the-desktop-applications)
-
 ## What to do next
 
 - [How do I get IBM Maximo Mobile?](../first-task/get-maximo-mobile.md): Install the app and sign in.
@@ -116,7 +114,7 @@ To find an app on the desktop, use the **Find navigation item** field at the top
 
 ---
 
-## Related topics
+## Related links
 
 - [What is an asset?](what-is-asset.md)
 - [What is a location?](what-is-location.md)

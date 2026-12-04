@@ -21,7 +21,9 @@ This happens because Maximo Application Suite Select includes two kinds of apps:
 
 The two kinds of apps do not match one for one. For example, Technician combines parts of several desktop applications into one app for completing work.
 
-Most of the menu is desktop applications. To tell the two kinds apart, look at the name in the menu:
+Most of the menu is desktop applications. To find any application on the desktop, use the **Find navigation item** field at the top of the navigation menu.
+
+To tell the two kinds apart in the desktop menu:
 
 - The web version of a mobile app has a label in parentheses after its name, such as **Timesheet (Mobile)** or **My Schedule (Mobile)**. In a narrow menu, the label is cut off, as in **Inventory Counting (M...**.
 - A desktop application has no label, such as **Work Orders** or **Count Books**.
@@ -37,7 +39,7 @@ There is no fixed rule. Use the one that suits how you work:
 
 ## How do I get back to the desktop applications?
 
-The web version of a mobile app, such as Technician or Inspections, opens without the desktop menu. To go back to the desktop applications, select the application menu icon ![Application menu icon](../../images/application_menu_icon.png){ width="24" .no-lightbox } at the bottom right of the screen, then select **Start Center** or **Operational Dashboard** in the navigator.
+The web version of a mobile app, such as Technician or Inspections, opens without the desktop menu. To go back to the desktop applications, select the application menu icon ![Application menu icon](../../images/application_menu_icon.png){ width="24" .no-lightbox } at the lower right of the screen, then select **Start Center** or **Operational Dashboard** in the navigator.
 
 ## Quick reference
 
@@ -53,9 +55,7 @@ The web version of a mobile app, such as Technician or Inspections, opens withou
 | **Inventory Counting** | Count inventory. |
 | **Service Requests** | Create and track service requests. |
 
-To find any app, use the **Find navigation item** field at the top of the menu and search for the app name.
-
-`[SME confirmation required: Confirm the purpose of each app in the "Use it to" column.]`
+In IBM Maximo Mobile on your phone or tablet, your home screen is called the Navigator, where you can see and open all apps available for your role.
 
 ## Which apps can I see?
 
@@ -73,7 +73,7 @@ The apps you see depend on the security group that your administrator assigned t
 
 ---
 
-## Related topics
+## Related links
 
 - [What are the basic concepts?](what-are-basic-concepts.md)
 - [What is a work order?](what-is-work-order.md)

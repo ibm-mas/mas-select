@@ -12,10 +12,10 @@ An asset is any piece of equipment, machinery, or infrastructure that your organ
 <video controls preload="metadata" poster="../../assets/videos/what-is-asset-poster.png" title="Video showing why asset records matter, using a conveyor in an ice cream factory">
 <source src="../../assets/videos/what-is-asset.mp4" type="video/mp4">
 <track kind="captions" src="../../assets/videos/what-is-asset-captions.vtt" srclang="en" label="English" default>
-Your browser does not support embedded video. <a href="#video-transcript">Read the transcript</a>.
+Your browser does not support embedded video.
 </video>
 </div>
-<p class="video-caption">Video 1: Why asset records matter, about 1 minute. <a href="#video-transcript">Read the transcript</a>.</p>
+<p class="video-caption">Video 1: Why asset records matter, about 1 minute.</p>
 
 ## Examples of assets
 - **Production equipment**: Filler FL-02, Conveyor CV-02, Labeler LB-01
@@ -42,9 +42,9 @@ An asset is a physical piece of equipment that you maintain. You can organize as
 
 In Figure 1, the top-level system is the Filling line system, which contains three parent assets:
 
-- **Filler FL-02**: Contains child components Drive motor and Nozzle assembly. The Nozzle assembly breaks down further into Part 1: Nozzle body and Part 2: Shutoff valve.
-- **Conveyor CV-02**: Contains child components Belt and Sensor.
-- **Labeler LB-01**: Contains child components Printhead and Label sensor.
+- **Filler FL-02**: Contains child components drive motor and nozzle assembly. The nozzle assembly breaks down further into Part 1: Nozzle body and Part 2: Shutoff valve.
+- **Conveyor CV-02**: Contains child components belt and sensor.
+- **Labeler LB-01**: Contains child components printhead and label sensor.
 
 Assets are installed in locations, which show where the equipment operates.
 
@@ -54,9 +54,9 @@ You do not need a hierarchy for every asset. Build one for the equipment that yo
 - Track maintenance for a complete system or a specific component
 - See both what the equipment is and where it is installed
 
-Want to see how this connects to locations and work orders? See [How do locations, assets, and work orders work together?](how-concepts-work-together.md)
-
 To decide whether you need a hierarchy and to plan your own, see [How do I plan my asset hierarchy?](../../get-work-done/setup-control/plan-your-asset-hierarchy.md)
+
+Want to see how this connects to locations and work orders? See [How do locations, assets, and work orders work together?](how-concepts-work-together.md)
 
 <div style="clear: both;"></div>
 
@@ -78,13 +78,15 @@ A rotating asset is an interchangeable asset that you can move in and out of ser
 
 ### Example: A drive motor that returns to stock
 
-The Drive motor on Filler FL-02 fails. A technician installs a spare 50 HP motor from Main storeroom, and the failed motor goes to the repair shop. After the repair, the motor is moved back to Main storeroom, ready to be issued again. Because each motor has its own asset record, you can see where each one has been and what work was done on it.
+The drive motor on Filler FL-02 fails. A technician installs a spare 50 HP motor from Main storeroom, and the failed motor goes to the repair shop. After the repair, the motor is moved back to Main storeroom, ready to be issued again. Because each motor has its own asset record, you can see where each one has been and what work was done on it.
 
 A part such as a flange gasket or an o-ring is different. It is a non-rotating item. You track it by quantity in the storeroom, and it has no asset record. When a technician uses it on a work order, it is consumed.
 
 ### 💡 Tip: Ask whether you would repair it and use it again
 
 If you would repair the unit and put it back in stock, make it a rotating item before you create inventory balances. If you would use it up and replace it with new stock, track it as a non-rotating item. For the full decision, see [How do I decide: location, asset, or spare part?](../../get-work-done/setup-control/decide-location-asset-spare-part.md)
+
+To practice deciding between them, jump to [test your understanding](#test-yourself-non-rotating-asset-rotating-asset-or-consumable-part).
 
 ## Naming assets
 
@@ -104,31 +106,59 @@ If you would repair the unit and put it back in stock, make it a rotating item b
 
 **Example descriptions**: Filler FL-02, cone filling station; Labeler LB-01, carton labeling station.
 
-## Video transcript
+---
 
-The transcript for Video 1: Why asset records matter.
+## Test yourself: Non-rotating asset, rotating asset, or consumable part?
 
-In a busy ice cream factory, one stopped conveyor can slow the entire production line.
+Decide whether each scenario describes a **non-rotating asset**, a **rotating asset**, or a **consumable part** (non-rotating item). Expand the answer to check your understanding.
 
-The conveyor is an Asset: Equipment your team maintains.
+### Scenario 1: Refurbished pump
 
-Its asset record shows its location, maintenance history, costs, risk, and criticality.
+A 50 HP sanitary pump that is removed when it fails, sent to the repair shop for overhaul, and returned to storeroom inventory with its serial number and maintenance history preserved.
 
-Risk and criticality help your team prioritize work.
+<details markdown="1">
+<summary>Show the answer</summary>
 
-Accurate asset records provide the foundation for improving availability and uptime.
+**Rotating asset**. The pump starts from a rotating item in your catalog, moves between locations and storeroom stock, and is repaired rather than discarded.
 
-They bring maintenance, operating, and lifecycle costs together, helping you identify high-cost equipment and make informed repair-or-replace decisions.
+</details>
 
-You can organize assets into hierarchies. For example, a production line might include conveyors, motors, and sensors.
+### Scenario 2: Main packaging machine
 
-Asset hierarchies show how equipment is related and help you understand where maintenance work occurs within a larger system.
+A fixed $40,000 bottle filler that stays permanently installed on Filling Line 2 with its own PM schedule and runtime meter.
 
-By maintaining accurate asset records, your team gains the information it needs to keep operations running reliably.
+<details markdown="1">
+<summary>Show the answer</summary>
+
+**Non-rotating asset**. The bottle filler is an individually tracked machine installed at a specific location and maintained in place.
+
+</details>
+
+### Scenario 3: Single-use gasket
+
+A $12 replacement rubber gasket that is issued from a storeroom bin to a work order and discarded during routine maintenance.
+
+<details markdown="1">
+<summary>Show the answer</summary>
+
+**Consumable part** (non-rotating item). You track only the gasket's storeroom quantity and cost; the gasket has no individual asset history record.
+
+</details>
+
+### Scenario 4: Portable calibration meter
+
+A specialized handheld vibration sensor with a unique asset tag and calibration history that technicians borrow from the tool crib and use across multiple production lines.
+
+<details markdown="1">
+<summary>Show the answer</summary>
+
+**Non-rotating asset**. Although the sensor moves between jobs and people, the sensor is tracked as an individual piece of equipment with its own maintenance history, rather than being managed as interchangeable inventory stock.
+
+</details>
 
 ---
 
-## Related topics
+## Related links
 - [What are the basic concepts?](what-are-basic-concepts.md)
 - [What is a work order?](what-is-work-order.md)
 - [What is a location?](what-is-location.md)
