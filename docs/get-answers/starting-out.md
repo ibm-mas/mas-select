@@ -94,6 +94,7 @@ If an application shows "No records found", an empty list, or you can't see expe
 
 ## Common troubleshooting
 
+- [Why can't I see any records?](../get-work-done/complete-work/why-cant-see-records.md)
 - [Why can't I complete a work order?](../get-work-done/complete-work/why-cant-complete-work-order.md)
 - [Why is inventory showing negative stock?](../get-work-done/manage-inventory/stock-incorrect.md)
 - [Why does my data look wrong?](../improve-results/improve-data/data-looks-wrong.md)

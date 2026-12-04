@@ -286,6 +286,7 @@ As an administrator, you configure the defaults that control how mobile devices 
 
 ## Common troubleshooting
 
+- [Why can't I see any records?](../get-work-done/complete-work/why-cant-see-records.md)
 - [Why can't I complete a work order?](../get-work-done/complete-work/why-cant-complete-work-order.md)
 - [Why is inventory showing negative stock?](../get-work-done/manage-inventory/stock-incorrect.md)
 - [Why can't I issue materials to a work order?](../get-work-done/manage-inventory/why-cant-issue-materials.md)

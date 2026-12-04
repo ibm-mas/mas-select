@@ -62,11 +62,33 @@ def _parse(path):
     return {syn: sorted(found) for syn, found in sorted(synonyms.items())}
 
 
+CUSTOM_SYNONYMS = {
+    "default": {
+        "no records": ["why can't i see records", "list tab", "press enter", "clear filter"],
+        "no record": ["why can't i see records", "list tab", "press enter", "clear filter"],
+        "empty list": ["why can't i see records", "list tab", "press enter", "clear filter"],
+        "blank list": ["why can't i see records", "list tab", "press enter", "clear filter"],
+        "where are my records": ["why can't i see records", "list tab", "press enter", "clear filter"],
+        "records disappeared": ["why can't i see records", "list tab", "clear filter"],
+        "records missing": ["why can't i see records", "list tab", "clear filter"],
+    },
+    "fr": {
+        "aucun enregistrement": ["pourquoi les enregistrements ne s'affichent pas", "onglet liste", "appuyer sur entrée", "effacer le filtre"],
+        "liste vide": ["pourquoi les enregistrements ne s'affichent pas", "onglet liste", "appuyer sur entrée", "effacer le filtre"],
+    }
+}
+
+
 def on_config(config):
     docs = Path(config["docs_dir"])
     maps = {}
     for path in sorted(docs.glob(".snippets*")):
         locale = path.name[len(".snippets"):].lstrip(".") or "default"
-        maps[locale] = _parse(path)
+        parsed = _parse(path)
+        if locale in CUSTOM_SYNONYMS:
+            parsed.update(CUSTOM_SYNONYMS[locale])
+        maps[locale] = parsed
+    if "default" not in maps and "default" in CUSTOM_SYNONYMS:
+        maps["default"] = CUSTOM_SYNONYMS["default"].copy()
     config["extra"]["search_synonyms"] = maps
     return config

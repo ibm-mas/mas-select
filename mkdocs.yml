@@ -117,6 +117,7 @@ plugins:
             Task blocked: Tâche bloquée
             Work order won't complete: L'ordre de travail ne se termine pas
             Can't see new work on phone: Impossible de voir le nouveau travail sur le téléphone
+            Can't see records: Impossible de voir les enregistrements
             Manage assets: Gérer les actifs
             Asset history: Historique des actifs
             Classify assets: Classer les actifs
@@ -260,6 +261,7 @@ nav:
       - Task blocked: get-work-done/complete-work/cant-complete-task.md
       - Work order won't complete: get-work-done/complete-work/why-cant-complete-work-order.md
       - Can't see new work on phone: get-work-done/complete-work/why-cant-see-new-work-on-phone.md
+      - Can't see records: get-work-done/complete-work/why-cant-see-records.md
     - Manage assets:
       - Asset history: get-work-done/manage-assets/track-asset-history.md
       - Classify assets: get-work-done/manage-assets/classify-assets.md

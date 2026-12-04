@@ -113,6 +113,13 @@
         <xhtml:link rel="alternate" hreflang="fr" href="https://ibm-mas.github.io/mas-select/fr/get-work-done/complete-work/why-cant-see-new-work-on-phone.html"/>
     </url>
     <url>
+        <loc>https://ibm-mas.github.io/mas-select/get-work-done/complete-work/why-cant-see-records.html</loc>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ibm-mas.github.io/mas-select/get-work-done/complete-work/why-cant-see-records.html"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://ibm-mas.github.io/mas-select/fr/get-work-done/complete-work/why-cant-see-records.html"/>
+    </url>
+    <url>
         <loc>https://ibm-mas.github.io/mas-select/get-work-done/manage-assets/asset-fails.html</loc>
         <lastmod>2026-12-04</lastmod>
         <changefreq>daily</changefreq>
@@ -706,6 +713,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fr" href="https://ibm-mas.github.io/mas-select/fr/get-work-done/complete-work/why-cant-see-new-work-on-phone.html"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://ibm-mas.github.io/mas-select/get-work-done/complete-work/why-cant-see-new-work-on-phone.html"/>
+    </url>
+    <url>
+        <loc>https://ibm-mas.github.io/mas-select/fr/get-work-done/complete-work/why-cant-see-records.html</loc>
+        <lastmod>2026-12-04</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://ibm-mas.github.io/mas-select/fr/get-work-done/complete-work/why-cant-see-records.html"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://ibm-mas.github.io/mas-select/get-work-done/complete-work/why-cant-see-records.html"/>
     </url>
     <url>
         <loc>https://ibm-mas.github.io/mas-select/fr/get-work-done/manage-assets/asset-fails.html</loc>
