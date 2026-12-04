@@ -80,13 +80,13 @@ Keyboard shortcuts let you save, move between records, change status, and naviga
 
 [I want to know more about keyboard shortcuts](../start-fast/basics/keyboard-shortcuts.md)
 
-### Why don't I see any records when I open an application?
+### Why can't I see any records when I open an application?
 
-Applications open with an empty list by default. To display all available records, go to the **List** tab, click into any field, and press **Enter**.
+Applications open with an empty list by default to optimize performance. If you can't see any records when you open an app, go to the **List** tab, click into any search field, and press **Enter** to display all available records.
 
-### Why is my list empty or missing expected records?
+### Why is my list empty or why can't I see expected records?
 
-If an application is showing "No records found" or fewer records than expected, an active filter or query might be restricting your view:
+If an application shows "No records found", an empty list, or you can't see expected records, an active filter or query might be restricting your view:
 
 1. **Check if the filter row is hidden:** If you do not see search fields above the table columns, click the **Filter** button in the table header (or press **Ctrl+Z**) to show them.
 2. **Clear all active filters:** Click the **Clear Filter** icon (the filter with an **X**) on the table toolbar. This clears search values from all columns, including columns that are scrolled out of view.

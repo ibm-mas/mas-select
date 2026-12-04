@@ -36,9 +36,9 @@ Use these shortcuts to move through fields, select controls, and get contextual 
 | Select or clear a check box | Spacebar |
 | Show a description of the selected field | Alt+F1 |
 
-### 💡 Tip: Displaying records on the List tab
+### 💡 Tip: Can't see records? Press Enter on the List tab
 
-When you open an application, records are not displayed automatically. To quickly load all records, click into any field on the **List** tab and press **Enter**.
+When you open an application, records are not displayed automatically and the list appears empty. If you can't see your records, click into any field on the **List** tab and press **Enter** to load all records.
 
 ### 💡 Tip: Mac users
 
@@ -62,9 +62,9 @@ Use these shortcuts when you are entering data in a table, such as adding job pl
 | Move to the next page | Ctrl+Right arrow |
 | Move to the previous page | Ctrl+Left arrow |
 
-### 💡 Tip: Hidden filters still filter data
+### 💡 Tip: Can't see records because of a hidden filter?
 
-Pressing **Ctrl+Z** closes the filter row to save screen space, but it does **not** clear your search. Any filter criteria you entered will continue to filter your records even when the search fields are hidden. To see all records again, reopen the filter row (**Ctrl+Z**) and clear your search, or click the **Clear Filter** icon on the table toolbar.
+Pressing **Ctrl+Z** closes the filter row to save screen space, but it does **not** clear your search. If you can't see records or your list is unexpectedly empty, an active filter might be hidden. Press **Ctrl+Z** to reopen the filter row and clear your search, or click the **Clear Filter** icon on the table toolbar.
 
 ---
 
