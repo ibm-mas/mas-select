@@ -10,6 +10,9 @@ Get started quickly with a task designed for administrators like you. Learn the 
 
 Add a new user to the system and assign them appropriate access, for example, add users for Ice cream plant A.
 
+![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
+Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for adding users.
+
 ### 💡 Tip: Give users only the access they need
 
 - Use consistent naming conventions for user IDs

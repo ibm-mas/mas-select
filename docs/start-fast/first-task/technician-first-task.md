@@ -13,6 +13,12 @@ Find and complete an assigned work order, for example, complete work on Filler F
 ![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
 Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for completing a work order.
 
+## Before you begin
+
+Your supervisor usually creates work orders and assigns them to you, so this task starts with a work order that is already assigned to you. If you do not see any assigned work, ask your supervisor, or see [Why don't technicians see their assigned work?](../../get-work-done/organize-people/why-cant-see-assigned-work.md)
+
+In a new environment, no work order might exist yet. For this reason, the guided steps on your Operational dashboard include creating one. You can also create a work order with the add button in the Technician app, as described in [What can I do in the Technician app?](#what-can-i-do-in-the-technician-app)
+
 ### 💡 Tip: Record information as you go
 
 - Start with a simple preventive maintenance task

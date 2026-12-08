@@ -15,6 +15,13 @@ When work needs your approval, you can also approve it from IBM Maximo Mobile.
 ![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
 Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for creating and assigning a work order.
 
+## Before you begin
+
+Before you can create and assign a work order, the locations and assets that the work is for must exist in your system. Work orders are created for an asset or a location, so without them you have nothing to select.
+
+- **Locations and assets prerequisite**: Locations and assets are imported or created first, usually by your administrator, through the [Data Management](../../get-work-done/setup-control/get-data-into-system.md) application on the desktop.
+- **Load order**: Locations come before assets. See [What is the correct load order?](../../get-work-done/setup-control/correct-load-order.md)
+
 ### 💡 Tip: Balance workload and set clear expectations
 
 - [Balance workload across your team](../../get-work-done/organize-people/assign-right-people.md)
