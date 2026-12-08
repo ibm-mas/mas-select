@@ -38,6 +38,8 @@ SOURCES = ROOT / "project-docs" / "sources" / "maximo-manage"
 SNAPSHOTS = SOURCES / "watch"
 REPORTS = SOURCES / "reports"
 APPLIED = SOURCES / "applied-changes.md"
+SCOPE = SOURCES / "scope.json"
+APP_LIST = ROOT / "_context" / "select-applications.md"
 CHECK_REPORT = ROOT / "manage-watch-report.md"
 
 BASE = "https://www.ibm.com/docs/en/maximo-manage/cd?topic="
@@ -314,6 +316,54 @@ def classify(old_body, new_body):
     return "Small wording change" if ratio >= 0.97 else "Review"
 
 
+def not_in_select_terms():
+    """Names from the NOT in Select table of the private application list."""
+    if not APP_LIST.exists():
+        return []
+    terms, active = [], False
+    for line in APP_LIST.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            active = line.startswith("## NOT in Select")
+            continue
+        if active and line.startswith("|"):
+            name = line.split("|")[1].strip()
+            if name and name != "Name" and not set(name) <= set("-: "):
+                terms.append(name)
+    return terms
+
+
+def load_scope():
+    """Load the private scope file: which topics and terms are outside Select."""
+    data = {"topics": {}, "roots": {}, "extra_terms": [], "skip_list_terms": []}
+    if SCOPE.exists():
+        data.update(json.loads(SCOPE.read_text(encoding="utf-8")))
+    list_terms = [t for t in not_in_select_terms() if t not in data["skip_list_terms"]]
+    rx = [(t, re.compile(r"\b" + re.escape(t) + r"\b")) for t in list_terms]
+    rx += [(t, re.compile(r"\b" + re.escape(t) + r"\b", re.I)) for t in data["extra_terms"]]
+    data["rx"] = rx
+    return data
+
+
+def topic_scope(scope, slug, root):
+    """Return (status, reason). Status is in, out or unknown."""
+    entry = scope["topics"].get(slug) or scope["roots"].get(root)
+    if entry:
+        return entry["scope"], entry.get("reason", "")
+    return "unknown", ""
+
+
+def split_by_terms(diff_lines, scope):
+    """Split changed lines into (kept, [(line, term)]) using the out of scope terms."""
+    kept, dropped = [], []
+    for line in diff_lines:
+        term = next((t for t, rx in scope["rx"] if rx.search(line[1:])), None)
+        if term:
+            dropped.append((line, term))
+        else:
+            kept.append(line)
+    return kept, dropped
+
+
 def run_diff(accept):
     roots = load_watchlist()
     topics, errors = resolve_topics(roots)
@@ -354,6 +404,35 @@ def run_diff(accept):
             encoding="utf-8",
         )
 
+    scope = load_scope()
+    needs, disregarded, cosmetic = [], [], []
+    for slug, title, old_body, new_body, kind in changed:
+        if kind == "Cosmetic":
+            cosmetic.append(title)
+            continue
+        status, reason = topic_scope(scope, slug, topics[slug]["root"])
+        if status == "out":
+            disregarded.append((title, "Whole topic", reason))
+            continue
+        diff = [d for d in difflib.unified_diff(sentences(old_body), sentences(new_body), lineterm="", n=0)
+                if not d.startswith(("---", "+++", "@@"))]
+        if not diff:
+            cosmetic.append(title)
+            continue
+        kept, dropped = split_by_terms(diff, scope)
+        if not kept:
+            terms = ", ".join(sorted({t for _l, t in dropped}))
+            disregarded.append((title, "Changed sentences", f"Every changed sentence names: {terms}"))
+            continue
+        needs.append({"slug": slug, "title": title, "kind": kind, "status": status, "kept": kept, "dropped": dropped})
+    for slug, title, body in new_topics:
+        status, reason = topic_scope(scope, slug, topics[slug]["root"])
+        if status == "out":
+            disregarded.append((title, "Whole topic (new)", reason))
+        else:
+            needs.append({"slug": slug, "title": title, "kind": "New topic", "status": status,
+                          "kept": None, "dropped": [], "words": len(body.split())})
+
     today = datetime.date.today().isoformat()
     out = [f"# Maximo Manage change report, {today}", "",
            "Private. Never copy this text into `docs/`.", ""]
@@ -369,44 +448,59 @@ def run_diff(accept):
     out.append("")
 
     out += ["## 2. Changes that need your decision", ""]
-    needs = [c for c in changed if c[4] != "Cosmetic"]
-    if not needs and not new_topics and not gone:
+    if not needs and not gone:
         out += ["No changes need a decision.", ""]
     else:
         out += ["### Table 2: Manage topics to review", "",
-                "| Manage topic | What changed | Select page | Suggested action | Decision |",
-                "|---|---|---|---|---|"]
-        for slug, title, _old, _new, kind in needs:
-            pages = topics[slug]["select_pages"]
+                "| Manage topic | What changed | Scope | Select page | Suggested action | Decision |",
+                "|---|---|---|---|---|---|"]
+        for n in needs:
+            pages = topics[n["slug"]]["select_pages"]
             mapped = "<br>".join(pages) or "none mapped"
-            action = "Compare with the page" if pages else "Decide whether Select needs a page"
-            out.append(f"| [{title}]({topic_url(slug)}) | {kind} | {mapped} | {action} | Include / Skip / Ask SME |")
-        for slug, title, _body in new_topics:
-            pages = topics[slug]["select_pages"]
-            mapped = "<br>".join(pages) or "none mapped"
-            out.append(f"| [{title}]({topic_url(slug)}) | New topic | {mapped} | Decide whether Select needs it | Include / Skip / Ask SME |")
+            if n["status"] == "unknown":
+                action = "Decide whether this is in Select"
+            elif pages:
+                action = "Compare with the page"
+            else:
+                action = "Decide whether Select needs a page"
+            label = "In Select" if n["status"] == "in" else "Not decided"
+            out.append(f"| [{n['title']}]({topic_url(n['slug'])}) | {n['kind']} | {label} | {mapped} | {action} | Include / Skip / Ask SME |")
         for slug in gone:
             entry = state["topics"][slug]
-            out.append(f"| {entry['title']} | Left the contents | none | Check the Select page that used it | Include / Skip / Ask SME |")
+            out.append(f"| {entry['title']} | Left the contents | Not decided | none | Check the Select page that used it | Include / Skip / Ask SME |")
         out.append("")
 
-    ignored = [c for c in changed if c[4] == "Cosmetic"]
-    if ignored:
-        out += ["## 3. Ignored cosmetic changes", ""]
-        out += [f"- {title}" for _s, title, _o, _n, _k in ignored]
+    out += ["## 3. Disregarded because Select does not include them", ""]
+    if disregarded:
+        out += ["### Table 3: Changes left out of Table 2", "",
+                "| Manage topic | Level | Reason |", "|---|---|---|"]
+        out += [f"| {t} | {lvl} | {why} |" for t, lvl, why in disregarded]
+    else:
+        out.append("Nothing was disregarded.")
+    out.append("")
+    if cosmetic:
+        out += ["Cosmetic changes ignored: " + ", ".join(cosmetic) + ".", ""]
+
+    undecided = [(slug, t["title"]) for slug, t in topics.items()
+                 if topic_scope(scope, slug, t["root"])[0] == "unknown"]
+    if undecided:
+        out += ["## 4. Watched topics with no scope decision", "",
+                "Changes to these topics always appear in Table 2. Add each one to `scope.json` as in or out when you know.", "",
+                "### Table 4: Topics without a scope decision", "", "| Manage topic |", "|---|"]
+        out += [f"| [{t}]({topic_url(s)}) |" for s, t in undecided]
         out.append("")
 
-    out += ["## 4. Text changes", ""]
-    for slug, title, old_body, new_body, kind in changed:
-        if kind == "Cosmetic":
+    out += ["## 5. Text changes", ""]
+    for n in needs:
+        out += [f"### {n['title']}", "", f"Source: {topic_url(n['slug'])}", ""]
+        if n["kept"] is None:
+            out += [f"New topic, {n['words']} words. Open the source to read it.", ""]
             continue
-        out += [f"### {title}", "", f"Source: {topic_url(slug)}", "", "```diff"]
-        diff = difflib.unified_diff(sentences(old_body), sentences(new_body), lineterm="", n=0)
-        out += [d for d in diff if not d.startswith(("---", "+++", "@@"))]
-        out += ["```", ""]
-    for slug, title, body in new_topics:
-        out += [f"### {title} (new)", "", f"Source: {topic_url(slug)}", "",
-                f"{len(body.split())} words. Open the source to read it.", ""]
+        out += ["```diff"] + n["kept"] + ["```", ""]
+        if n["dropped"]:
+            terms = ", ".join(sorted({t for _l, t in n["dropped"]}))
+            count = len(n["dropped"])
+            out += [f"{count} changed {'sentence was' if count == 1 else 'sentences were'} left out because {'it names' if count == 1 else 'they name'}: {terms}.", ""]
     if errors:
         out += ["## Could not fetch", ""]
         out += [f"- `{slug}`: {err}" for slug, err in errors]
@@ -415,8 +509,9 @@ def run_diff(accept):
     report = REPORTS / f"{today}.md"
     report.write_text("\n".join(out), encoding="utf-8")
     print(f"Topics checked: {len(results)}. Unchanged: {same}. Changed: {len(changed)} "
-          f"(cosmetic {len(ignored)}). New: {len(new_topics)}. Baseline only: {baseline}. Removed: {len(gone)}. "
+          f"(cosmetic {len(cosmetic)}). New: {len(new_topics)}. Baseline only: {baseline}. Removed: {len(gone)}. "
           f"Fetch errors: {len(errors)}.")
+    print(f"Needs a decision: {len(needs)}. Disregarded: {len(disregarded)}. Scope undecided: {len(undecided)}.")
     print(f"Report: {report}")
     print("Snapshots updated." if accept else "Snapshots not updated. Re-run with --accept after review.")
     return 0
