@@ -240,7 +240,8 @@ def run_check():
         "checked": datetime.date.today().isoformat(),
         "topics": dict(sorted(new_topics.items())),
     }
-    STATE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
+    if old is None or old_topics != state["topics"]:  # no weekly commit when nothing changed
+        STATE.write_text(json.dumps(state, indent=2) + "\n", encoding="utf-8")
 
     lines = [f"# Maximo Manage changes found on {state['checked']}", ""]
     if old is None:
