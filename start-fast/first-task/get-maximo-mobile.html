@@ -1379,11 +1379,15 @@
     
       <cds-select-item value="#what-you-need-before-you-start">What you need before you start</cds-select-item>
     
+      <cds-select-item value="#check-your-device">Check your device</cds-select-item>
+    
       <cds-select-item value="#download-the-app">Download the app</cds-select-item>
     
       <cds-select-item value="#sign-in">Sign in</cds-select-item>
     
       <cds-select-item value="#sync-your-work">Sync your work</cds-select-item>
+    
+      <cds-select-item value="#clear-your-logs">Clear your logs</cds-select-item>
     
       <cds-select-item value="#what-to-do-next">What to do next</cds-select-item>
     
@@ -1412,10 +1416,47 @@
 </ul>
 <h2 id="what-you-need-before-you-start">What you need before you start<a class="headerlink" href="#what-you-need-before-you-start" title="Permanent link">¤</a></h2>
 <ul>
-<li>A mobile device or tablet running iOS, Android, or Windows.</li>
+<li>A mobile device or tablet running iOS, Android, or Windows that meets the <a href="#check-your-device">device requirements</a>.</li>
 <li>Your Maximo Application Suite Select login credentials.</li>
 <li>Your administrator must have configured IBM Maximo Mobile for your team. If the app is not yet available, contact your administrator.</li>
 </ul>
+<h2 id="check-your-device">Check your device<a class="headerlink" href="#check-your-device" title="Permanent link">¤</a></h2>
+<p>Make sure your device meets the requirements in Table 1 before you download the app. Keep your device updated to the latest operating system so you can continue to access the app store.</p>
+<h3 id="table-1-device-requirements-for-ibm-maximo-mobile">Table 1: Device requirements for IBM Maximo Mobile<a class="headerlink" href="#table-1-device-requirements-for-ibm-maximo-mobile" title="Permanent link">¤</a></h3>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Android</td>
+<td>Version 11 or later</td>
+</tr>
+<tr>
+<td>iOS</td>
+<td>Version 14.3 or later</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td>Windows 10 version 10.0.17763.0 or later, or Windows 11. The device must include the WebView2 Runtime.</td>
+</tr>
+<tr>
+<td>Memory</td>
+<td>At least 3 GB. Long inspection forms and maps that show many records may need more memory and processing power.</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>Varies with the amount of data the app downloads from the server.</td>
+</tr>
+<tr>
+<td>Shared devices</td>
+<td>Each user needs their own workspace and user profile. On iOS, the device must have a mobile device management solution installed, and PIN and biometric authentication must be available.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="download-the-app">Download the app<a class="headerlink" href="#download-the-app" title="Permanent link">¤</a></h2>
 <ol>
 <li>On your device, open the <strong>App Store</strong> on iOS, <strong>Google Play</strong> on Android, or the <strong>Microsoft Store</strong> on Windows.</li>
@@ -1431,7 +1472,53 @@
 <li>Tap <strong>Sign in</strong>.</li>
 </ol>
 <h2 id="sync-your-work">Sync your work<a class="headerlink" href="#sync-your-work" title="Permanent link">¤</a></h2>
-<p>When you are online, the app updates your work automatically. You can also tap the sync icon at any time. When you work offline, your changes are saved on your device and sent automatically the next time you connect.</p>
+<p>When you are online, the app updates your work automatically. You can also refresh the data yourself at any time. When you work offline, your changes are saved on your device and sent automatically the next time you connect.</p>
+<h3 id="refresh-your-data">Refresh your data<a class="headerlink" href="#refresh-your-data" title="Permanent link">¤</a></h3>
+<ol>
+<li>In the app, tap the <strong>Cloud</strong> icon, then tap the <strong>Filter</strong> icon.</li>
+<li>Choose the data to refresh. Choose <strong>List data</strong> for your work list, or <strong>Supporting data</strong> for records such as <abbr title="Work time and effort assigned to a work order.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; technician time, work hours, or crew time">labor</abbr> and materials.</li>
+<li>Choose how much to download, as described in Table 2.</li>
+<li>Go back to the <strong>Data update</strong> screen and tap the <strong>Refresh data</strong> icon.</li>
+</ol>
+<h3 id="table-2-refresh-options">Table 2: Refresh options<a class="headerlink" href="#table-2-refresh-options" title="Permanent link">¤</a></h3>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+<th>When to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Update recent changes</strong></td>
+<td>Downloads new and changed <abbr title="Inventory master data for materials and spare parts.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; materials, spare parts, or stock keeping units (SKUs)">items</abbr> on your work list. It does not update child data for existing work, such as new attachments, <abbr title="Any piece of equipment, machinery, or infrastructure that your organization maintains.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; equipment, machine, or unit">asset</abbr> description changes, or work logs.</td>
+<td>You want the fastest refresh.</td>
+</tr>
+<tr>
+<td><strong>Reload all data</strong></td>
+<td>Replaces all record data on your device.</td>
+<td>Something still looks out of date after you update recent changes.</td>
+</tr>
+<tr>
+<td><strong>Do not download</strong></td>
+<td>Downloads no data.</td>
+<td>You want to skip a type of data.</td>
+</tr>
+</tbody>
+</table>
+<p>To refresh map data, choose <strong>Map data</strong> on the same screen. While the download runs, the app functions wait and you can't open them until it finishes.</p>
+<p><code>[SME confirmation required: Confirm the labels on the Data update screen in the app. The administrator settings in Mobile Configuration say Worklist data, Supporting data, and Map data, and Map data is a single Download map data checkbox. The Maximo Manage documentation says List data.]</code></p>
+<h2 id="clear-your-logs">Clear your logs<a class="headerlink" href="#clear-your-logs" title="Permanent link">¤</a></h2>
+<p>The app keeps a log of its activity, and the log grows over time. A large log can slow the app and complicate a support request, because old entries travel with the current ones. Clear your log on a regular schedule.</p>
+<ol>
+<li>Open <strong>IBM Maximo Mobile</strong> and sign in.</li>
+<li>After the data download finishes, open the Navigator.</li>
+<li>Open the <strong>Help and Support</strong> tab, then the <strong>Log Data</strong> tab.</li>
+<li>Tap the <strong>Clear Log</strong> icon, then tap <strong>OK</strong> to confirm.</li>
+</ol>
+<p>If your administrator asks you for a log, save it before you clear it. On Android, open the overflow menu on the <strong>Log Data</strong> tab and choose <strong>Save to folder</strong>. Then choose where to save the file.</p>
+<p><code>[SME confirmation required: Confirm the Clear Log and Save to folder options are available in Select.]</code></p>
 <h2 id="what-to-do-next">What to do next<a class="headerlink" href="#what-to-do-next" title="Permanent link">¤</a></h2>
 <ul>
 <li><a href="technician-first-task.html">Technician: Complete a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr></a>: Complete your first <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> using the app or desktop.</li>
@@ -1500,6 +1587,18 @@
                 </a>
               </li>
               <li class="md-toc__item">
+                <a href="#check-your-device" class="md-toc__link" data-md-level="1">
+                  Check your device
+                </a>
+                  <ul class="md-toc__list">
+                      <li class="md-toc__item">
+                        <a href="#table-1-device-requirements-for-ibm-maximo-mobile" class="md-toc__link" data-md-level="2">
+                          Table 1: Device requirements for IBM Maximo Mobile
+                        </a>
+                      </li>
+                  </ul>
+              </li>
+              <li class="md-toc__item">
                 <a href="#download-the-app" class="md-toc__link" data-md-level="1">
                   Download the app
                 </a>
@@ -1512,6 +1611,23 @@
               <li class="md-toc__item">
                 <a href="#sync-your-work" class="md-toc__link" data-md-level="1">
                   Sync your work
+                </a>
+                  <ul class="md-toc__list">
+                      <li class="md-toc__item">
+                        <a href="#refresh-your-data" class="md-toc__link" data-md-level="2">
+                          Refresh your data
+                        </a>
+                      </li>
+                      <li class="md-toc__item">
+                        <a href="#table-2-refresh-options" class="md-toc__link" data-md-level="2">
+                          Table 2: Refresh options
+                        </a>
+                      </li>
+                  </ul>
+              </li>
+              <li class="md-toc__item">
+                <a href="#clear-your-logs" class="md-toc__link" data-md-level="1">
+                  Clear your logs
                 </a>
               </li>
               <li class="md-toc__item">
