@@ -73,5 +73,5 @@ If you opened an application from a Start Center chart or card, or if your user 
 
 If you still cannot see expected records:
 
-- **Check permissions:** Confirm with your administrator that your security group has access to the site or organization where the records exist.
+- **Check permissions:** Confirm with your administrator that your security group has access to the organization where the records exist.
 - **In the product:** Click the help icon (?) in the top right.

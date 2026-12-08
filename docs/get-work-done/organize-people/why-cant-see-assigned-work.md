@@ -16,17 +16,16 @@ When permissions change, active sessions might not pick up the new access rights
 
 Logging out of all sessions, including mobile devices and any open browser tabs, often resolves visibility issues immediately.
 
-### Missing site or data access
+### Missing data access
 
-The technician might not have access to the site where the work order exists, or their data restrictions might prevent them from seeing certain work orders.
+The technician's data restrictions might prevent them from seeing certain work orders.
 
 **What to check**:
 
-- Verify the technician has access to the correct site
 - Check if data restrictions are limiting what they can see
 - Confirm their security group includes the necessary permissions
 
-**What to do**: Contact your system administrator to review and update site access or data restrictions.
+**What to do**: Contact your system administrator to review and update data restrictions.
 
 ### Cached sessions not picking up new permissions
 
@@ -124,7 +123,7 @@ Use this checklist to diagnose and resolve missing work order assignments:
 | [ ] | Shift calendar active | Calendar and shift assigned to the labor record cover the scheduled work date |
 | [ ] | Assignment dates valid | Labor assignment has an effective start date and no expired end date |
 | [ ] | Work order status | Work order is in APPR, WSCHED, or INPRG status, not WAPPR or CLOSE |
-| [ ] | Site security access | User security group grants permission to view records for the specific site |
+| [ ] | Security access | User security group grants permission to view the work order records |
 | [ ] | Session refreshed | Technician has signed out and signed back in after recent permission updates |
 
 ---

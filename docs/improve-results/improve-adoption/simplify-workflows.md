@@ -11,7 +11,7 @@ Simplifying workflows involves matching user roles to purpose-built apps, config
 To streamline maintenance operations across your plant, focus on four key areas:
 
 1. **Role-based routing:** Direct field technicians and inventory clerks to streamlined role-based apps while reserving comprehensive desktop applications for planners and system administrators.
-2. **Default profile values:** Configure user defaults for site and storeroom so staff do not manually populate repetitive fields on every transaction.
+2. **Default profile values:** Configure a default storeroom for each user so staff do not manually populate repetitive fields on every transaction.
 3. **Automated notifications:** Use Communication Templates to alert stakeholders automatically when work orders change status.
 4. **Fast-track approvals:** Allow routine preventive maintenance and minor repairs below set financial thresholds to approve automatically upon creation.
 
@@ -52,19 +52,18 @@ As shown in Figure 1, a simplified routing model processes maintenance work acro
 
 ## Configuring user profile defaults
 
-When technicians, supervisors, or storeroom clerks create records, having the system auto-populate their home Site and default Storeroom eliminates repetitive keystrokes.
+When technicians, supervisors, or storeroom clerks create records, having the system auto-populate their default storeroom eliminates repetitive keystrokes.
 
-### Setting default Insert Site in the desktop application
+### Setting the default storeroom in the desktop application
 
 1. In the navigation bar, click the **Profile** icon in the upper right header and select **Default Information**.
-2. In the **Insert Site** field, select your active plant site, such as `PLANT01`.
-3. In the **Default Storeroom** field, select your primary physical warehouse, such as `CENTRAL`.
-4. Click **OK** to save your profile preferences.
+2. In the **Default Storeroom** field, select your primary physical warehouse, such as `CENTRAL`.
+3. Click **OK** to save your profile preferences.
 
-Future transactions, including work orders and inventory issues, will automatically default to these locations.
+Future transactions, including work orders and inventory issues, will automatically default to this storeroom.
 
 ### 💡 Tip: Standardize defaults across security groups
-Rather than asking every technician to configure profile defaults individually, system administrators can apply default site and storeroom settings at the security group level during initial user onboarding.
+Rather than asking every technician to configure profile defaults individually, system administrators can apply the default storeroom setting at the security group level during initial user onboarding.
 
 ## Automating status notifications
 
@@ -91,7 +90,7 @@ Use this checklist to audit and streamline your maintenance handoffs.
 | Check | Item | What to verify |
 |---|---|---|
 | [ ] | Role-based app adoption | Field workers and storeroom staff use role-based apps for their primary daily interactions |
-| [ ] | Default profile attributes | Users have active default Site and Storeroom values configured |
+| [ ] | Default profile attributes | Users have an active default storeroom configured |
 | [ ] | Streamlined approval paths | Low-risk PM work orders bypass manual supervisor approval queues |
 | [ ] | Communication templates | Critical status transitions trigger automated alerts to equipment owners |
 | [ ] | Fast parts checkout | Storeroom counter transactions utilize barcode scanning with Issues and Transfers |

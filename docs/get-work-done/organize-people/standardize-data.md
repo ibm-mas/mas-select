@@ -46,7 +46,7 @@ You can add synonym values, but you cannot add new internal values. The system's
 5. Leave the **Internal Value** field set to the existing system status you want to map to.
 6. Enter your custom label in the **Value** field.
 7. Add a description to explain the value.
-8. If this value applies to a specific organization only, set the **Organization** field. An organization-level synonym is visible across all sites in that organization. A value with no organization set applies system-wide. Choosing the wrong scope can expose values to users who should not see them, or hide them from users who need them.
+8. If this value applies to a specific organization only, set the **Organization** field. An organization-level synonym is visible across that organization. A value with no organization set applies system-wide. Choosing the wrong scope can expose values to users who should not see them, or hide them from users who need them.
 9. To make this the default value for the field, select **Default**.
 10. Click **OK**.
 11. Save the domain record.

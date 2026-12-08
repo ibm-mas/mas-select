@@ -15,7 +15,7 @@ Inaccurate data undermines trust in your maintenance system and distorts perform
 ### 💡 Tips for success
 
 - Check for duplicate asset records before modifying maintenance history. Duplicates frequently occur when identical machines are imported twice with slightly different naming conventions.
-- Verify parent location links when assets do not appear in hierarchy drill-downs. An operating location without a parent is treated as an isolated top-level site record.
+- Verify parent location links when assets do not appear in hierarchy drill-downs. An operating location without a parent is treated as an isolated top-level location.
 - Reconcile physical inventory with Count Books when stock balances show negative numbers. Issuing parts before recording the stock you received creates temporary negative balance discrepancies.
 - Establish standardized classification attributes so that all assets in the same category display consistent technical specifications.
 
@@ -90,7 +90,7 @@ Consider how the system administrator corrected data anomalies affecting the col
 ### Scenario: Broken reporting metrics
 
 - **Symptom 1:** The supervisor reported that the cold storage room did not appear on the plant hierarchy navigation card.
-  - *Fix:* The administrator opened the Location application, found `Cold storage room`, and added `Ice cream main plant` into the **Parent** field. The room immediately appeared in the site drilldown.
+  - *Fix:* The administrator opened the Location application, found `Cold storage room`, and added `Ice cream main plant` into the **Parent** field. The room immediately appeared in the hierarchy drilldown.
 - **Symptom 2:** The motor for filler FL-02 showed zero historical maintenance costs despite multiple recent repairs.
   - *Fix:* The administrator opened the Labor application and found that the mechanical technician labor record lacked an hourly rate on craft `MECH-01`. Adding the standard rate immediately corrected labor cost calculations on all future work orders.
 
@@ -104,7 +104,7 @@ Use this checklist to maintain high data accuracy across assets, locations, and 
 
 | Check | Item | What to verify |
 | :--- | :--- | :--- |
-| [ ] | Hierarchy completeness | Every operating room and zone has a valid parent location linking to the main site |
+| [ ] | Hierarchy completeness | Every operating room and zone has a valid parent location linking to the main plant location |
 | [ ] | No duplicate serials | Asset serial numbers are unique across operating equipment records |
 | [ ] | Positive inventory | Storeroom balances show zero or positive quantities across all active bins |
 | [ ] | Labor rates defined | Every active Labor record has an associated craft hourly rate configured |

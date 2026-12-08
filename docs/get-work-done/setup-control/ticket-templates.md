@@ -32,7 +32,6 @@ Each ticket template has a class that sets the type of ticket it applies to. The
 | **Ticket template** | A saved set of values that fills in fields on a service request |
 | **Class** | The type of record that the template can be applied to. The template class must match the class of the record |
 | **Status** | Controls whether other people can apply the template. Only ACTIVE templates can be applied |
-| **Site** | Optional. Limits which organizations see the template in their list |
 | **Activity** | A step of work that the system creates when the template is applied |
 | **Job plan** | An existing set of steps that you can add to a template instead of listing activities one by one |
 
@@ -64,7 +63,7 @@ Someone can apply a template to a service request when:
 
 - The template status is ACTIVE.
 - The template class matches the class of the service request.
-- The template is in the list for the organization of the request. A template with a site is listed for the organizations of that site. A template with no organization is listed for all organizations.
+- The template is in the list for the organization of the request. A template with no organization is listed for all organizations.
 
 A new or duplicated template starts in draft status. Change the status to ACTIVE before other people can use the template. A closed template can no longer have its classification changed.
 
@@ -105,7 +104,7 @@ When someone applies the template to a service request, the system creates one a
 |-------|------|----------------|
 | [ ] | Template status | The status is ACTIVE |
 | [ ] | Template class | The class matches the class of the service request |
-| [ ] | Site | The template appears in the list for the organization of the request |
+| [ ] | Organization | The template appears in the list for the organization of the request |
 | [ ] | Activities | The activities are in the order the work happens |
 | [ ] | Job plan | Any job plan that you added has the status ACTIVE |
 

@@ -26,7 +26,7 @@ Enterprise single sign-on is configured at the suite administration level with s
 
 ### What security features are available?
 
-Security capabilities include role-based permissions, site-level data segregation, audit tracking, electronic signatures, secure session timeouts, and encrypted local data storage on mobile devices.
+Security capabilities include role-based permissions, audit tracking, electronic signatures, secure session timeouts, and encrypted local data storage on mobile devices.
 
 ## Common troubleshooting
 

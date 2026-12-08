@@ -90,7 +90,7 @@ Differences are usually caused by security groups or roles.
 ### What to check
 
 - **Security permissions**: Different users might have different rights to change status, complete work, or initiate tasks
-- **Site or application-level access**: Some users might have access to certain sites or applications that others don't
+- **Application-level access**: Some users might have access to certain applications that others don't
 
 **What to do**: If you need different permissions, contact your system administrator.
 

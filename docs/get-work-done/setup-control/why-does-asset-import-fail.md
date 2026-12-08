@@ -77,7 +77,7 @@ Location imports fail when they reference supporting records that don't exist in
 - Service address is defined
 - Calendar and shift are configured
 - Failure class is set up
-- Bill-to or ship-to address for the site is correct
+- Bill-to or ship-to address is correct
 - Classification or specification is available
 
 **What to do**:
@@ -121,7 +121,7 @@ If using parent-child asset relationships, hierarchy errors can cause import fai
 
 - Parent asset exists before importing child assets
 - Parent asset ID is correct in the import file
-- Parent asset exists at the expected site and location
+- Parent asset exists at the expected location
 
 **What to do**:
 
@@ -181,7 +181,6 @@ Assets have required fields that must be populated.
 
 - Asset ID
 - Description
-- Site
 - Status
 
 **What to do**: Review the import file to ensure all mandatory fields have values.
@@ -193,7 +192,6 @@ Problems with the data itself cause import failures.
 **Common data errors**:
 
 - Invalid status codes
-- Non-existent site references
 - Incorrect data types, such as text in number fields
 - Invalid dates
 
@@ -204,7 +202,6 @@ Problems with the data itself cause import failures.
 | Error message or symptom | Cause | Corrective action |
 | :--- | :--- | :--- |
 | `Parent record not found` | Child location or asset is listed before its parent record | Sort spreadsheet rows top-down so parent records load before child records |
-| `Invalid site identifier` | `SITEID` column is blank or contains a site code that does not exist | Verify the exact `SITEID` code in the Organizations application |
 | `Leading zero truncated` | Spreadsheet software converted numerical ID columns to numbers | Format ID columns as Text before populating data or editing CSV files |
 | `Invalid status code` | Status column uses unapproved status values or non-standard synonyms | Use valid initial statuses such as `NOT READY`, `OPERATING`, or `DRAFT` |
 | `Referenced record does not exist` | Supporting failure class, craft, or GL account is missing | Create the supporting record in its respective application first |

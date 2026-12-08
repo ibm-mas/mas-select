@@ -57,7 +57,7 @@ Follow these steps in the desktop **Data Management** application to download te
 ### Step 3: Populate your template
 
 1. Open the downloaded template in a spreadsheet application such as Microsoft Excel.
-2. Enter your records according to the column headings. Ensure required fields (such as ID, description, and site) are populated.
+2. Enter your records according to the column headings. Ensure required fields (such as ID and description) are populated.
 3. Save the file in CSV or Excel (.xlsx) format.
 
 ### Step 4: Upload your file

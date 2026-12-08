@@ -39,7 +39,6 @@ Use this reference to find the correct data object for each data type.
 | Field | Description | Required |
 |-------|-------------|---------|
 | `ASSETNUM` | Unique identifier for the asset | Yes |
-| `SITEID` | The site the asset belongs to | Yes |
 | `DESCRIPTION` | Short description of the asset | Recommended |
 | `LOCATION` | The operating location of the asset | No |
 | `ASSETTYPE` | The asset type classification | No |
@@ -56,7 +55,6 @@ Use this reference to find the correct data object for each data type.
 | Field | Description | Required |
 |-------|-------------|---------|
 | `LOCATION` | Unique identifier for the location | Yes |
-| `SITEID` | The site the location belongs to | Yes |
 | `DESCRIPTION` | Short description of the location | Recommended |
 | `TYPE` | Location type, such as OPERATING | Yes |
 | `PARENT` | Parent location identifier for hierarchy | No |

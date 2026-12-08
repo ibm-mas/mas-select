@@ -76,7 +76,7 @@ In the **Preloaded Database** section, under **Mobile foundation**, set:
 - **Generation start time**: The time that generation starts.
 - **Time zone**: The time zone for the start time.
 
-To check progress, go back to the Mobile Configuration page and select the **Preloaded databases** card. The page lists each preloaded database with details such as site, language, person group, start time, end time, and duration.
+To check progress, go back to the Mobile Configuration page and select the **Preloaded databases** card. The page lists each preloaded database with details such as language, person group, start time, end time, and duration.
 
 ## Choose the map app
 

@@ -7,7 +7,7 @@ Data Management is the primary application used to import records into IBM Maxim
 ### 💡 Tips: Best practices for data preparation
 
 - **Start with a template**: Download official templates or export existing records directly from Data Management to see the required column names and structure.
-- **Validate data first**: Check all values against system data such as site IDs and failure classes before uploading.
+- **Validate data first**: Check all values against system data such as status codes and failure classes before uploading.
 - **Use text format**: Prevent spreadsheet software from corrupting leading zeros or converting numbers to scientific notation.
 - **Test with small batches**: Verify format with a small batch of 5 to 10 records before importing thousands.
 - **Keep error logs**: Document preview errors to correct source files efficiently.
@@ -48,7 +48,7 @@ Excel can corrupt data in several ways:
 
 - Remove extra spaces from all fields
 - Ensure consistent formatting
-- Validate data against system values, such as status codes and site IDs
+- Validate data against system values, such as status codes and failure classes
 - Check for duplicate IDs
 
 ## Check referenced data before importing
@@ -165,7 +165,6 @@ Before uploading your file into Data Management, verify each data preparation st
 | [ ] | Text column formatting | ID, code, and date columns are formatted as Text in spreadsheet software |
 | [ ] | Leading zeros preserved | Asset numbers, location codes, and part identifiers retain leading zeros |
 | [ ] | Header row alignment | Column names match system attribute names and case sensitivity |
-| [ ] | Mandatory site and org keys | Every row contains valid SITEID and ORGID values |
 | [ ] | Top-down hierarchical sort | Parent locations and parent assets appear in rows before their child records |
 | [ ] | Hierarchy plan agreed | Your location and asset hierarchies are planned and agreed with your planners and supervisors before you load |
 | [ ] | Referenced data verified | Status codes, failure classes, crafts, and vendors exist in the system |
