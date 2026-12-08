@@ -1,0 +1,39 @@
+{
+  "_comment": "Each root is a Maximo Manage topic slug (the value after topic= in the IBM Docs URL). Set children to true to watch every topic under it in the contents. select_pages lists the Select pages that are based on the root and its children.",
+  "roots": [
+    {
+      "slug": "started-getting-maximo-mobile-technicians",
+      "children": true,
+      "select_pages": [
+        "docs/start-fast/first-task/get-maximo-mobile.md",
+        "docs/get-work-done/complete-work/why-cant-see-new-work-on-phone.md",
+        "docs/get-work-done/setup-control/set-up-maps.md"
+      ]
+    },
+    {
+      "slug": "started-getting-maximo-mobile-quality-inspectors",
+      "children": true,
+      "select_pages": []
+    },
+    {
+      "slug": "overview-maximo-mobile",
+      "children": false,
+      "select_pages": [
+        "docs/start-fast/basics/other-mobile-apps.md",
+        "docs/start-fast/what-can-i-do/overview.md"
+      ]
+    },
+    {
+      "slug": "configuring-maximo-mobile",
+      "children": true,
+      "select_pages": [
+        "docs/get-work-done/setup-control/configure-maximo-mobile.md"
+      ]
+    },
+    {
+      "slug": "securing-defining-security-privileges-maximo-role-based-applications",
+      "children": false,
+      "select_pages": []
+    }
+  ]
+}

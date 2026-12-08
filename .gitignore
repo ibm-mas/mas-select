@@ -23,3 +23,6 @@ Locations.xlsx
 # Internal deployment guide
 GITHUB_PAGES_DEPLOYMENT_GUIDE.md
 .venv/
+
+# Output of scripts/manage_watch.py check (the Action reads it and does not commit it)
+manage-watch-report.md

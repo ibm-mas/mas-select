@@ -86,6 +86,7 @@ The three Mediacenter embeds, captions, and transcripts were removed from the En
 | M8 | What labels and options does the Data update screen in IBM Maximo Mobile show in Select? Mobile Configuration says Worklist data, Supporting data, and Map data (a single Download map data checkbox). The refresh steps use the Maximo Manage wording, List data and Supporting data, and say to choose Map data. The icons and the Data update screen name also come from Manage. | get-maximo-mobile.md, why-cant-see-new-work-on-phone.md |
 | M9 | Is the Visual Inspection application, where quality inspectors use AI models on iOS devices, available in Select, and is it an add-on? IBM does not say whether it is included by default. It is not on the Select application list. Not documented until answered. | none yet |
 | M10 | Do the error message in the Navigator and Perform diagnostics for failed data downloads appear in Select? What does the diagnostics report cover? | why-cant-see-new-work-on-phone.md |
+| M11 | Manage says the Shared device option and biometric authentication are not available on SaaS Select. Does the Shared devices row in Table 1 of the device requirements still apply to Select users? Left as is until answered. | get-maximo-mobile.md |
 
 ## B. Open points for the content owner
 

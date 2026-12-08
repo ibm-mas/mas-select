@@ -96,7 +96,12 @@ A user receives push notifications only when all of the following are true:
 - The user has not signed out of the app.
 - The app has not been reset.
 
-If a user's session expires, notifications stop until the user signs in again. The network on the device must also allow connections to the Apple and Google push notification services.
+If a user's session expires, notifications stop until the user signs in again.
+
+The network on the device must also allow connections to the Apple and Google push notification services. If your network blocks outbound traffic by default, ask your network administrator to allow these domains on port 443:
+
+- For Android devices: `oauth2.googleapis.com`, `fcm.googleapis.com`, and `firebaseinstallations.googleapis.com`
+- For iOS devices: `api.push.apple.com`
 
 ---
 

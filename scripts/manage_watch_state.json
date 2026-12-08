@@ -1,0 +1,250 @@
+{
+  "checked": "2026-12-08",
+  "topics": {
+    "cmm-configuring-maximo-mobile-application-settings-windows-from-command-line": {
+      "title": "Configuring Maximo Mobile application settings on Windows from a command line",
+      "last_updated": "2026-10-29",
+      "hash": "3c0edf1b8432b9ce89bb6127129f03431f23755910f1b2432e577b7e076f61d8"
+    },
+    "cmm-configuring-maximo-mobile-application-settings-windows-mobile-device-manager": {
+      "title": "Configuring Maximo Mobile application settings on Windows with a mobile device manager",
+      "last_updated": "2026-10-29",
+      "hash": "e53bc46ba88c45dc62ee893f4080ae84716d69e7f23cc9edd9e6e38cf8fd0442"
+    },
+    "configuring-maximo-mobile": {
+      "title": "Configuring  Maximo Mobile",
+      "last_updated": "2026-10-29",
+      "hash": "e68d8cc8fd341d506193e032897fff5cf50ad0a63c5e53ee11968585b6b616d6"
+    },
+    "gsmmt-changing-your-default-insert-site-in-maximo-mobile": {
+      "title": "Changing your default insert site in  Maximo Mobile",
+      "last_updated": "2026-10-29",
+      "hash": "79bd21685e84a2fa1f53fa217aaea80cb8c0aadb11ebf27e278ca34fed6af67d"
+    },
+    "inspectors-connecting-mas-server": {
+      "title": "Connecting to the  Maximo Application Suite server",
+      "last_updated": "2026-10-29",
+      "hash": "0e2fb1200cafbbcf3bf7e7a717cf364e4b247bc5c4f09c7826604dad74681b5c"
+    },
+    "inspectors-connecting-mqtt-broker": {
+      "title": "Connecting to the MQTT broker",
+      "last_updated": "2026-10-29",
+      "hash": "609f27084ddaefb172863419d46de4dc4dea0e344d6bf50f2d1dc27353656d2b"
+    },
+    "inspectors-creating-inspection": {
+      "title": "Creating an inspection",
+      "last_updated": "2026-10-29",
+      "hash": "eea7e661cb6304cd1311a15d062a5cf171909e6ae462c33c0281efa1d497c3ab"
+    },
+    "inspectors-device-requirements": {
+      "title": "Device requirements for the Visual Inspection application",
+      "last_updated": "2026-10-29",
+      "hash": "8f8205e21cd8677abd0426cffbe7bdc26aa88a23162c3a192382897b2755649f"
+    },
+    "inspectors-inspection-timing-thermal-limits": {
+      "title": "Inspection timing and thermal limits",
+      "last_updated": "2026-10-29",
+      "hash": "ecf07e21c876ecad6d568fada3391c825f1a822408e40bfe360ef94760aa0411"
+    },
+    "inspectors-inspection-triggers": {
+      "title": "Inspection triggers",
+      "last_updated": "",
+      "hash": "e0fb30f4a627712715b60f5378ce75e33029fbbdf7c768e2328b35b508291250"
+    },
+    "inspectors-viewing-inspection-results": {
+      "title": "Viewing inspection results",
+      "last_updated": "2026-10-29",
+      "hash": "042ea2d288b9bd6b77e09052f83317a69f6ec00e19119f09780ba561a9f44640"
+    },
+    "mobile-changing-time-zone-from-device": {
+      "title": "Changing the time zone from a mobile device",
+      "last_updated": "2026-10-29",
+      "hash": "e395c4e5300f8cfd29c94d4de3735a9120f84e81d11595bbe1cc4077c7efc4c9"
+    },
+    "mobile-conducting-inspections": {
+      "title": "Conducting inspections",
+      "last_updated": "2026-10-29",
+      "hash": "92291b696c2443fd09d573b740c148e5184b623c4b32a64dd0ef444afc15afa7"
+    },
+    "mobile-configuring-background-fetch": {
+      "title": "Configuring background fetch",
+      "last_updated": "",
+      "hash": "59fbb6918086cfa65dc0ff8f8cbaaa4d00609f6c02f4ba2d0697ec505af7167e"
+    },
+    "mobile-configuring-collaborate-app-settings": {
+      "title": "Configuring Collaborate app settings",
+      "last_updated": "2026-10-29",
+      "hash": "2030bfa253d32ffde8ada991fb11215475de81b9e2a6ac524fa05fd6ad298ac0"
+    },
+    "mobile-configuring-default-data-sync-settings": {
+      "title": "Configuring default data sync settings",
+      "last_updated": "2026-10-29",
+      "hash": "1d388d4cdf5d242bbcb8d6dc047890b690f80b8eb044c529a0e0beb662670d25"
+    },
+    "mobile-configuring-esignature-keys": {
+      "title": "Configuring eSignature keys",
+      "last_updated": "",
+      "hash": "48349ab4849ea8e89017158f358af60a6d12d6b19d4f359639d5880f7131d2e9"
+    },
+    "mobile-configuring-maximo-properties": {
+      "title": "Configuring Maximo Mobile properties",
+      "last_updated": "2026-10-29",
+      "hash": "2b3c2f239ed20c653a6904211193c9db6e5e694db75da0efb462ad82efde5e96"
+    },
+    "mobile-configuring-preloaded-databases": {
+      "title": "Configuring preloaded databases",
+      "last_updated": "2026-10-29",
+      "hash": "04b6870cccd83c70944aca1e3d4a0ae0191f1f86d5e57f3941a46b7b9862d915"
+    },
+    "mobile-configuring-push-notifications": {
+      "title": "Configuring push notifications",
+      "last_updated": "2026-10-29",
+      "hash": "885bfbea48f8f0b76310a2b7008f002ec6e79c81b46b94adc9bd815d48f85216"
+    },
+    "mobile-configuring-self-signed-certificates-maximo": {
+      "title": "Configuring self-signed certificates for  Maximo Mobile",
+      "last_updated": "2026-10-29",
+      "hash": "9203bb96ffb851df6ebcbe86b423d42bb45edd0e7de4032d7ebd064f7fedf97f"
+    },
+    "mobile-configuring-server-side-search": {
+      "title": "Configuring server-side search",
+      "last_updated": "2026-10-29",
+      "hash": "6908ac9770dbf77840947f8b702319949ada9d7214951db64c2a9bd7b0b3820c"
+    },
+    "mobile-configuring-service-request-sections": {
+      "title": "Configuring service request sections",
+      "last_updated": "",
+      "hash": "b61960e6f60bfc344b4ec1060f48828da538aee6ff3e35d2d68d3b3eecc8e657"
+    },
+    "mobile-configuring-shared-device": {
+      "title": "Configuring a shared mobile device",
+      "last_updated": "2026-10-29",
+      "hash": "334fc76295da8c41451c436323425a46f9483049d220286e948b86813b2fed39"
+    },
+    "mobile-configuring-time-zone-menu-devices": {
+      "title": "Configuring the time zone menu for mobile devices",
+      "last_updated": "2026-10-29",
+      "hash": "58ba8c5fe08e69194bb783bafc2189504424b2cf0bdeadfba64c584a2cb27603"
+    },
+    "mobile-configuring-user-location-sharing": {
+      "title": "Configuring user location sharing",
+      "last_updated": "2026-10-29",
+      "hash": "1ef32ed7f2a6368905685fe59d5541776214c495b4e424e6c379e862c5cad346"
+    },
+    "mobile-creating-deep-links-maximo": {
+      "title": "Creating deep links for Maximo Mobile",
+      "last_updated": "",
+      "hash": "1504d54cf933d358017c45524b63e3021c4475765eee1378fb9d7c95118d163f"
+    },
+    "mobile-downloading-images-imglib": {
+      "title": "Downloading images with ImgLib",
+      "last_updated": "2026-10-29",
+      "hash": "e81a1d3fb0f47215d0af7ea93f215b806dca9d0307431b1a1739a3bfee1cabba"
+    },
+    "mobile-enabling-enhanced-delta-refresh-transactional-data": {
+      "title": "Enabling enhanced delta refresh of transactional data",
+      "last_updated": "2026-10-29",
+      "hash": "e0f917627a522bd174b0c2ab24101ddbf351a74b6d16b61ec642fc9931706603"
+    },
+    "mobile-enabling-photo-analysis-by-maximo-visual-inspection": {
+      "title": "Enabling photo analysis by  IBM Maximo Visual Inspection",
+      "last_updated": "2026-10-29",
+      "hash": "38fd46887590e73564ce73cb7e7611f9c45df53ff0b4741ecf851aa75bba96b4"
+    },
+    "mobile-maximo-application-object-structures-query-information": {
+      "title": "Maximo Mobile application object structures and query information",
+      "last_updated": "",
+      "hash": "2d6fb8ed5378fade816be117e56515ac6df5262d9d0bd37c4b37ec70e14f49e4"
+    },
+    "mobile-maximo-authentication-data-flow": {
+      "title": "Maximo Mobile authentication and data flow",
+      "last_updated": "",
+      "hash": "da67a368a86f7a391e09c1a0bea8289fea5b2ba0272adac521af0d78f3e0bc31"
+    },
+    "mobile-optimizing-data-downloads-faster-login": {
+      "title": "Optimizing data downloads for faster login",
+      "last_updated": "2026-10-29",
+      "hash": "1288106551b86f1b71346472841c431e66194f6ec6621b9891b0e866e064ea2e"
+    },
+    "mobile-preloaded-data-devices": {
+      "title": "Preloaded data on mobile devices",
+      "last_updated": "2026-10-29",
+      "hash": "a4b9fcf1b7f5101a36122adce7aa4419fbbcff69ca5bd1b5fb94855fa31cc202"
+    },
+    "mobile-preventing-gps-spoofing-in-maximo": {
+      "title": "Preventing GPS spoofing in Maximo Mobile",
+      "last_updated": "2026-10-29",
+      "hash": "273cae01d606a531aeb09ad91e12c40601cd9ae4f32c2437c70ceb79f107542f"
+    },
+    "mobile-recording-physical-signatures": {
+      "title": "Recording physical signatures",
+      "last_updated": "2026-10-29",
+      "hash": "926be99f417d438caed16b5c805e5cc0a4ea4779864b8456a7e63cd352397533"
+    },
+    "mobile-server-side-search": {
+      "title": "Server-side search",
+      "last_updated": "2026-10-29",
+      "hash": "79f295aca0d40507a46fea9a685176623fc8082c02aae719a3b69fb4c30a5911"
+    },
+    "overview-maximo-mobile": {
+      "title": "Maximo Mobile overview",
+      "last_updated": "",
+      "hash": "a40eb38b0719d7de74280ae4958fe159eddf737300ccad03c2960b86e4f60032"
+    },
+    "securing-defining-security-privileges-maximo-role-based-applications": {
+      "title": "Defining security privileges for  Maximo role-based applications",
+      "last_updated": "2026-10-29",
+      "hash": "e14a9f79f9589ce17fc1d75bf2a452fce29cd82307781419ede577034f1b5dfb"
+    },
+    "started-getting-maximo-mobile-quality-inspectors": {
+      "title": "Getting started for  Maximo Mobile quality inspectors",
+      "last_updated": "2026-10-29",
+      "hash": "efc5e0a10c0e0414b6f757a4971c714c274491b15156f5164f8ec595eac39ea2"
+    },
+    "started-getting-maximo-mobile-technicians": {
+      "title": "Getting started for  Maximo Mobile technicians",
+      "last_updated": "2026-10-29",
+      "hash": "bc2b3d54aacca1023f0698371ba4c0818c6f7ea0934121d945b7a82bc953b54f"
+    },
+    "technicians-changing-time-zone-from-mobile-device": {
+      "title": "Changing the time zone from a mobile device",
+      "last_updated": "2026-10-29",
+      "hash": "e395c4e5300f8cfd29c94d4de3735a9120f84e81d11595bbe1cc4077c7efc4c9"
+    },
+    "technicians-device-requirements-maximo-mobile": {
+      "title": "Device requirements for  Maximo Mobile",
+      "last_updated": "2026-10-29",
+      "hash": "65af2e496e3936e727599366e6fcfd42be31fc50662d1f348a89a9438d023b75"
+    },
+    "technicians-map-features": {
+      "title": "Map features",
+      "last_updated": "2026-10-29",
+      "hash": "1fcc48c0a4d734ab5939d5b86930642f41efdeac0ca55bed66e6edafed873e61"
+    },
+    "technicians-maximo-mobile-logs": {
+      "title": "Maximo Mobile logs",
+      "last_updated": "2026-10-29",
+      "hash": "3f3540b4ded1ba07b8b98dc3796299086432402e3db314477a43c534f8cc0279"
+    },
+    "technicians-recording-esignature-key-confirm-attribute-changes": {
+      "title": "Recording an eSignature key to confirm attribute changes",
+      "last_updated": "2026-10-29",
+      "hash": "fdf3a95a2af2be2771e9441494d26e4c1a24fb8d3d19b26372306b52bce4a5e8"
+    },
+    "technicians-recording-esignature-key-confirm-status-changes": {
+      "title": "Recording an eSignature key to confirm status changes",
+      "last_updated": "2026-10-29",
+      "hash": "d58bb4478907c3ecdf353a6feff64bede9972891a629857a0522cb919877b5d0"
+    },
+    "technicians-recording-esignature-key-during-onboarding": {
+      "title": "Recording an eSignature key during onboarding",
+      "last_updated": "2026-10-29",
+      "hash": "cc025bf135f582323ede5037eacf482c16e8dadb8c9e404a0d93390a587f00ad"
+    },
+    "technicians-refreshing-data": {
+      "title": "Refreshing data",
+      "last_updated": "2026-10-29",
+      "hash": "252c8768cb527d05904510e5e54fecc987bd0ec740d95861a895068277182fdb"
+    }
+  }
+}

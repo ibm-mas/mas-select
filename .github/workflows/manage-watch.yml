@@ -1,0 +1,54 @@
+name: Watch Maximo Manage docs
+
+on:
+  schedule:
+    - cron: '0 7 * * 1' # every Monday at 07:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+
+      - name: Check watched Manage topics
+        run: python3 scripts/manage_watch.py check
+
+      - name: Save new state
+        id: save
+        run: |
+          if git diff --quiet -- scripts/manage_watch_state.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add scripts/manage_watch_state.json
+            git commit -m "chore: update Maximo Manage watch state"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open an issue when topics changed
+        if: steps.save.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -qE '^## (Changed|New|Removed)' manage-watch-report.md; then
+            gh label create manage-watch --color 0f62fe \
+              --description "Maximo Manage docs changes to review" 2>/dev/null || true
+            gh issue create \
+              --title "Maximo Manage docs changed: $(date -u +%Y-%m-%d)" \
+              --label "manage-watch" \
+              --body-file manage-watch-report.md
+          fi
