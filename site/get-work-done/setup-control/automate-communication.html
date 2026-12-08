@@ -1487,7 +1487,12 @@
 <li>The user has not signed out of the app.</li>
 <li>The app has not been reset.</li>
 </ul>
-<p>If a user's session expires, notifications stop until the user signs in again. The network on the device must also allow connections to the Apple and Google push notification services.</p>
+<p>If a user's session expires, notifications stop until the user signs in again.</p>
+<p>The network on the device must also allow connections to the Apple and Google push notification services. If your network blocks outbound traffic by default, ask your network administrator to allow these <abbr title="Lists of valid values attached to fields that control what users can select in dropdowns.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; value lists, lookup lists, or picklists">domains</abbr> on port 443:</p>
+<ul>
+<li>For Android devices: <code>oauth2.googleapis.com</code>, <code>fcm.googleapis.com</code>, and <code>firebaseinstallations.googleapis.com</code></li>
+<li>For iOS devices: <code>api.push.apple.com</code></li>
+</ul>
 <hr>
 <h2 id="continue-building-your-skills">Continue building your skills<a class="headerlink" href="#continue-building-your-skills" title="Permanent link">¤</a></h2>
 <h3 id="configure-maximo-mobile-for-field-teams">Configure Maximo Mobile for field teams<a class="headerlink" href="#configure-maximo-mobile-for-field-teams" title="Permanent link">¤</a></h3>
