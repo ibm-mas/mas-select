@@ -2,7 +2,7 @@
 
 # What can I do in my role?
 
-Maximo Application Suite Select helps you manage maintenance work from start to finish.
+With Maximo Application Suite Select, you can manage maintenance work from start to finish.
 
 Whether you're fixing equipment, tracking parts, or planning preventive maintenance, everything you need is in one place.
 

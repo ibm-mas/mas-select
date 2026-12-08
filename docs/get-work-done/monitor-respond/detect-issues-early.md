@@ -8,7 +8,7 @@ search:
 
 Equipment rarely breaks down without warning. Before a motor bearing seizes or a refrigeration compressor fails, assets show physical symptoms, such as elevated vibration, rising operating temperature, pressure drops, or degraded lubricant color.
 
-Condition monitoring allows you to track these physical indicators systematically. By defining acceptable limits for meter readings, Maximo Application Suite Select helps you identify developing defects and generate corrective maintenance before an unexpected breakdown halts operations.
+With condition monitoring, you can track these physical indicators systematically. By defining acceptable limits for meter readings, you can identify developing defects and generate corrective maintenance before an unexpected breakdown halts operations.
 
 *Looking to verify your condition monitoring setup right away? [Skip to condition monitoring checklist ↓](#condition-monitoring-checklist)*
 
@@ -181,7 +181,7 @@ Use this checklist to confirm that your condition monitoring point is properly c
 
 ### Respond to system alerts and work queues
 
-Once condition monitoring points detect abnormal readings, alerts appear on operational dashboards. Learn how supervisors review and process incoming alerts.
+When condition monitoring points detect abnormal readings, alerts appear on operational dashboards. Learn how supervisors review and process incoming alerts.
 
 [How do I act on alerts?](act-on-alerts.md)
 

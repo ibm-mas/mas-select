@@ -12,7 +12,7 @@ Technicians complete work orders and record work, supervisors assign and track m
 
 ### What is an asset?
 
-An asset is any piece of equipment, machinery, or infrastructure that your organization maintains. Assets are tracked in the system with details such as location, maintenance history, and current condition to help you manage their lifecycle.
+An asset is any piece of equipment, machinery, or infrastructure that your organization maintains. Assets are tracked in the system with details such as location, maintenance history, and current condition, so you can manage their lifecycle.
 
 [I want to know more about assets](../start-fast/basics/what-is-asset.md)
 
@@ -24,7 +24,7 @@ A work order is a request or instruction to perform maintenance work. It tracks 
 
 ### What is a location?
 
-A location is a functional area or operating space where assets are installed or work is performed. Locations help you organize assets by where they're physically placed and track maintenance by area.
+A location is a functional area or operating space where assets are installed or work is performed. Use locations to organize assets by where they're physically placed and track maintenance by area.
 
 [I want to know more about locations](../start-fast/basics/what-is-location.md)
 
@@ -42,7 +42,7 @@ Classifications are used to structure and standardize how assets, items, and rel
 
 ### What are systems in the context of locations?
 
-Systems provide a functional grouping of locations based on how assets work together. While locations describe physical placement, systems describe operational or functional relationships. This allows organizations to manage assets from both a physical and functional perspective.
+Systems provide a functional grouping of locations based on how assets work together. While locations describe physical placement, systems describe operational or functional relationships. With systems, organizations can manage assets from both a physical and functional perspective.
 
 ### Why can I manage work orders in more than one place?
 
@@ -64,7 +64,7 @@ IBM Maximo Mobile keeps working when your device loses its connection. The app s
 
 ### How do I get IBM Maximo Mobile?
 
-IBM Maximo Mobile lets technicians, supervisors, and inventory clerks view assigned work, complete work orders, and update records from a phone or tablet.
+With IBM Maximo Mobile, technicians, supervisors, and inventory clerks can view assigned work, complete work orders, and update records from a phone or tablet.
 
 [I want to know more about getting IBM Maximo Mobile](../start-fast/first-task/get-maximo-mobile.md)
 
@@ -76,7 +76,7 @@ A location tells you where work happens. An asset tells you what equipment is ma
 
 ### What keyboard shortcuts can I use?
 
-Keyboard shortcuts let you save, move between records, change status, and navigate without switching between your keyboard and mouse.
+With keyboard shortcuts, you can save, move between records, change status, and navigate without switching between your keyboard and mouse.
 
 [I want to know more about keyboard shortcuts](../start-fast/basics/keyboard-shortcuts.md)
 

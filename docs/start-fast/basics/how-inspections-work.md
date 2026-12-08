@@ -30,7 +30,7 @@ Inspections is also in IBM Maximo Mobile, so you can inspect an asset or locatio
 
 - Filter your inspections by pending, in progress, and completed.
 - Conduct several inspections at the same time, as a batch.
-- Create an unscheduled inspection when you find something that is not on your schedule, including for several assets or locations at once.
+- Create an unscheduled inspection when you find something that is not on your schedule, including for several assets or locations at the same time.
 - Show only the required questions, or only the questions that you have not answered.
 - Review your answers in a summary before you complete the inspection.
 - View the results of completed inspections.

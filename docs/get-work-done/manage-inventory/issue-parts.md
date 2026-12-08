@@ -173,7 +173,7 @@ Figure 2 outlines the sequential resolution workflows for three common parts iss
 
 - **Scenario 1 (Part not in stock)**: First check other storerooms for available stock, then initiate a storeroom transfer, and finally update the work order status to Waiting on Material.
 - **Scenario 2 (Quantity mismatch)**: For an under-issue where additional parts are needed, create an extra issue line for the difference. For an over-issue where too many parts were taken, use the Return action on the actuals tab to return extra parts to the storeroom. The system automatically adjusts storeroom balance and work order cost.
-- **Scenario 3 (Emergency repair)**: For urgent breakdowns, issue parts immediately to perform the repair, record the material actuals on the work order once the equipment is safe, and add explanatory documentation notes to the work log.
+- **Scenario 3 (Emergency repair)**: For urgent breakdowns, issue parts immediately to perform the repair, record the material actuals on the work order when the equipment is safe, and add explanatory documentation notes to the work log.
 
 <img src="../../images/sample_parts_issue_scenarios_decision_tree.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
 <p class="figure-caption">Figure 2: Decision tree for handling common parts issue scenarios</p>
@@ -219,7 +219,7 @@ Issuing parts accurately keeps inventory reliable for everyone and makes it easi
 
 ### When an issue fails
 
-Learn what to check when the system won't let you issue a part to a work order.
+Learn what to check when you can't issue a part to a work order.
 
 [Why can't I issue materials to a work order?](why-cant-issue-materials.md)
 

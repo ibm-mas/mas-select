@@ -73,11 +73,11 @@ The Technician app is built around the work that you do every day. It is the sam
 
 ## Get IBM Maximo Mobile
 
-Take your work with you. IBM Maximo Mobile lets you view assigned work, complete work orders, and update records from your phone or tablet.
+Take your work with you. With IBM Maximo Mobile, you can view assigned work, complete work orders, and update records from your phone or tablet.
 
 [How do I get IBM Maximo Mobile?](get-maximo-mobile.md)
 
-Your first completed work order is the start of a reliable record. Every one you complete after this adds to a history that helps the whole team work smarter.
+Your first completed work order is the start of a reliable record. Every one you complete after this adds to a history that the whole team can use to work smarter.
 
 ## Continue building your skills
 

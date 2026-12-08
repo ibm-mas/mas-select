@@ -6,7 +6,7 @@ search:
 
 # How do I configure IBM Maximo Mobile for my team?
 
-IBM Maximo Mobile lets technicians, supervisors, and inventory clerks view and complete work, manage inventory, and update records from their mobile device. In the **Mobile Configuration** application, you set the defaults that control how mobile devices sync data, which map app your team uses for navigation, how push notifications and preloaded databases work, and how the Service Request and Technician apps behave.
+With IBM Maximo Mobile, technicians, supervisors, and inventory clerks can view and complete work, manage inventory, and update records from their mobile device. In the **Mobile Configuration** application, you set the defaults that control how mobile devices sync data, which map app your team uses for navigation, how push notifications and preloaded databases work, and how the Service Request and Technician apps behave.
 
 ## 💡 Tips for success
 
@@ -92,7 +92,7 @@ Each platform offers **Apple Maps**, **Google Maps**, and **Waze**. Select the m
 
 The **Push Notification settings** section, under **Common app settings**, connects Maximo to the push notification service for IBM Maximo Mobile. It has two settings:
 
-- **API Key**: Select **Generate API Key** to open the push notification service and generate a key. The key lets Maximo connect securely to the service. The key cannot be retrieved after it is saved.
+- **API Key**: Select **Generate API Key** to open the push notification service and generate a key. Maximo uses the key to connect securely to the service. The key cannot be retrieved after it is saved.
 - **Token life extension**: The number of days a push notification token stays active after the user's last sign in on a mobile device.
 
 For the full setup, see [How do I automate communication?](automate-communication.md#push-notifications).
@@ -121,9 +121,9 @@ Turn this setting on if your team reports problems at locations outside their ow
 
 ### Default priority and high priority
 
-The **SR mobile settings** section also has two number fields. **Default priority** sets the default priority value for service requests. **High priority** sets the high priority value for service requests. The **Default priority** field shows 3.
+The **SR mobile settings** section also has two number fields. Use **Default priority** to set the default priority value for service requests, and **High priority** to set the high priority value. The default for **Default priority** is 3, and the default for **High priority** is 2.
 
-`[SME confirmation required: Confirm the valid values for Default priority and High priority, and how the high priority value is used on a service request. The screen shows 3 for Default priority, and the High priority value is cut off.]`
+`[SME confirmation required: Confirm the valid range for Default priority and High priority, and how the high priority value is used on a service request.]`
 
 ## Configure Technician app settings
 
@@ -137,7 +137,7 @@ The **Technician app** group has three sections: **Work order status**, **Timer 
 
 **Timer settings** controls how timers behave in the Technician app:
 
-- **Allow multiple timers**: Lets a technician start more than one timer at the same time.
+- **Allow multiple timers**: Controls whether a technician can start more than one timer at the same time.
 - **Use timer on Start Work**: Controls whether the timer starts automatically when a technician taps **Start Work**. The checkbox is labeled **Enable user timer**. Turn it off to change the status without starting the timer.
 
 If you turn off **Allow multiple timers**, the limit applies only within the same list view. A technician can still start a timer from a different list view.

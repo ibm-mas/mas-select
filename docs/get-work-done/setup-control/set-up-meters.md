@@ -72,7 +72,7 @@ Use the Sequence field in Meter Groups to arrange meters in the order a technici
 
 ## Step 3: Attach meters to assets
 
-Once meters and meter groups exist, attach them to equipment records on the Meters tab in the Assets application.
+After meters and meter groups exist, attach them to equipment records on the Meters tab in the Assets application.
 
 ### Configuring an asset meter in the desktop application
 

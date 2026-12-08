@@ -1,6 +1,6 @@
 # How can AI improve maintenance?
 
-Artificial intelligence features in maintenance management accelerate work order processing, assist with failure classification, and generate executive summaries of historical equipment performance. By extracting patterns from historical maintenance records, AI reduces manual administrative tasks and helps teams identify recurring failure modes.
+Artificial intelligence features in maintenance management accelerate work order processing, assist with failure classification, and generate executive summaries of historical equipment performance. By extracting patterns from historical maintenance records, AI reduces manual administrative tasks, so teams can identify recurring failure modes.
 
 In Maximo Application Suite Select, AI capabilities focus on data enrichment, intelligent classification, and automated work summaries configured through the AI Configuration application.
 

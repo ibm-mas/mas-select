@@ -56,7 +56,7 @@ When a KPI card changes to yellow or red, investigate the underlying cause befor
 
 ## Processing work items from a work queue card
 
-The Work queues card on the supervisor dashboard allows you to triage and process work without opening multiple menu screens. The actions that you can take depend on the queue. For example, the Pending service requests queue offers Create work order, Cancel, and View SR.
+On the Work queues card on the supervisor dashboard, you can triage and process work without opening multiple menu screens. The actions that you can take depend on the queue. For example, the Pending service requests queue offers Create work order, Cancel, and View SR.
 
 ### Table 3: Actions available within the work queue card
 
@@ -87,7 +87,7 @@ Consider how a supervisor at the ice cream main plant responds to morning dashbo
 
 Some work queues are available when you first sign in. For example, Overdue work orders lists the approved or in progress work orders that are past their target completion date, so supervisors can see late work without searching for it. Administrators can use the work queues as they are, or create and manage their own for the operational dashboards.
 
-Create your own work queues when the ones that are available do not cover the work your team needs to watch. A work queue lets you:
+Create your own work queues when the ones that are available do not cover the work your team needs to watch. With a work queue, you can:
 
 - See the records that need attention in one view, so supervisors do not have to search for them.
 - Limit a queue to a person group, so each team sees the queues that apply to them.

@@ -45,7 +45,7 @@ If you ran a previous search, those filter terms remain active until you clear t
 
 **What to do**:
 1. Check if search boxes are visible above the table columns. If not, press **Ctrl+Z** or click the **Filter** button on the table header to show them.
-2. Click the **Clear Filter** icon (funnel with an **X**) on the table toolbar to clear all search fields across every column at once.
+2. Click the **Clear Filter** icon (funnel with an **X**) on the table toolbar to clear all search fields across every column at the same time.
 3. Press **Enter** to refresh the list with all records.
 
 ---

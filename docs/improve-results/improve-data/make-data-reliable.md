@@ -1,6 +1,6 @@
 # How do I make data reliable?
 
-Reliable data enables accurate maintenance forecasting, automated work order generation, and dependable inventory planning. When data entries contain typos, inconsistent naming conventions, or missing attributes, reports produce misleading results and scheduled maintenance fails to trigger.
+With reliable data, you get accurate maintenance forecasting, automated work order generation, and dependable inventory planning. When data entries contain typos, inconsistent naming conventions, or missing attributes, reports produce misleading results and scheduled maintenance fails to trigger.
 
 To make operational data reliable across your organization, replace free text entry with controlled vocabularies, enforce mandatory fields, structure asset classifications, and conduct routine data health audits.
 
@@ -47,7 +47,7 @@ ALN alphanumeric domains present users with a controlled drop-down list. By atta
 
 ### Synonym domains for status workflows
 
-Synonym domains allow organizations to define business-specific terms that map directly to core system statuses. The internal system logic operates on the base status, while users interact with the familiar synonym value.
+With synonym domains, organizations can define business-specific terms that map directly to core system statuses. The internal system logic operates on the base status, while users interact with the familiar synonym value.
 
 For example, if the Ice Cream plant requires a specific sub-state for work orders awaiting food safety sign-off before work starts, add a synonym value `WFOODSAFE` mapped to the system base status Waiting on Approval, `WAPPR`.
 
@@ -79,7 +79,7 @@ As shown in Figure 2, asset classifications organize specifications down a four-
 3. **Level 3 (`MOTORS`)**: Defines electric drive units.
 4. **Level 4 (Attributes)**: Captures standardized technical specifications, including Horsepower or Kilowatts, Voltage or Phase, NEMA Frame, Rated RPM, and Bearing Type.
 
-When you classify the drive motor for Filler FL-02 under `MOTORS`, Maximo Application Suite Select prompts for each defined attribute. This structured capture enables engineers to search for all 50 HP motors across the Ice Cream Main Plant when planning standardized spares.
+When you classify the drive motor for Filler FL-02 under `MOTORS`, Maximo Application Suite Select prompts for each defined attribute. With this structured capture, engineers can search for all 50 HP motors across the Ice Cream Main Plant when planning standardized spares.
 
 ## Establishing a data governance cadence
 

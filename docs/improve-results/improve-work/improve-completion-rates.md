@@ -65,7 +65,7 @@ The single largest cause of stalled work orders in manufacturing operations is t
 3. Open the **Materials** subtab and verify that required parts and quantities are listed.
 4. Review the **Direct Issue** and **Line Status** indicators.
 5. If items show insufficient stock, update the status to `WMATL` and notify the inventory clerk.
-6. Once the inventory clerk confirms stock availability in the storeroom, update the status to `APPR` for assignment.
+6. After the inventory clerk confirms stock availability in the storeroom, update the status to `APPR` for assignment.
 
 ---
 

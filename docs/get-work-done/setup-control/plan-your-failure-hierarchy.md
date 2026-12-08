@@ -16,7 +16,7 @@ Failure classes are reference data, so they must exist before you load assets or
 
 A well defined failure hierarchy is important, and it is easier to set up now than to correct later.
 
-A well defined hierarchy lets you:
+With a well defined hierarchy, you can:
 
 - See whether the same problem keeps happening.
 - Find the cause behind repeat failures.

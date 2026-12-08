@@ -24,13 +24,13 @@ To see your assigned work, open the Technician app and select **Assigned work**.
 
 ## When to use work queues
 
-Work queues help you:
+With work queues, you can:
 
 - See all work assigned to you
 - Find urgent or overdue work fast
 - Focus on specific work types, such as inspections or repairs
 - Track work for your team or location
-- Act on multiple items at once
+- Act on multiple items at the same time
 
 ## How work queues work
 
@@ -122,7 +122,7 @@ If work is missing:
 
 ---
 
-Once you know where to look, finding your work takes seconds, and you'll never miss an assignment again.
+When you know where to look, finding your work takes seconds, and you'll never miss an assignment again.
 
 ## Continue building your skills
 

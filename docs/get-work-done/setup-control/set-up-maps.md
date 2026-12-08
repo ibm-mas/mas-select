@@ -6,9 +6,9 @@ search:
 
 # How do I set up maps?
 
-Map Manager lets you configure a map so that users can see the location of assets, work orders, and service addresses on a visual map inside the application.
+In Map Manager, you configure a map so that users can see the location of assets, work orders, and service addresses on a visual map inside the application.
 
-Once a map is configured and enabled, it appears in spatially enabled applications for all users.
+When a map is configured and enabled, it appears in spatially enabled applications for all users.
 
 ## 💡 Tips for success
 
@@ -61,6 +61,26 @@ If the map does not appear, check that:
 
 !!! note "If your map does not load"
     In some environments, the application's security policy may block external map tile servers. If the map panel appears but the map does not load, contact IBM support. In Maximo Application Suite Select, system-level security settings are managed by IBM.
+
+## What mobile users can do with the map
+
+Mobile users see the map you configured. Table 2 gives what they can do with it in IBM Maximo Mobile.
+
+### Table 2: Map features in IBM Maximo Mobile
+
+| Feature | What users can do |
+|---|---|
+| Layers | Add or remove layers to see different information. |
+| Save location | Save their GPS location. |
+| Identify | Identify visible and hidden features. |
+| Offline map | Download the map for use without a connection. |
+| Floor plans | Select a building and view its floor plans. |
+| Search | Search the map. |
+| Related records | View records related to a map feature. |
+
+`[SME confirmation required: Confirm which of these features are available in Select. The Maximo Manage documentation says the map function requires IBM Maximo Spatial.]`
+
+`[TO DO: Add a screenshot of the map in IBM Maximo Mobile.]`
 
 ---
 

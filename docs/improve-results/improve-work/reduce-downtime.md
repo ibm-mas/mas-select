@@ -16,7 +16,7 @@ Reducing downtime requires shifting your maintenance operation from reactive eme
 
 - Maintain a preventive maintenance compliance rate of 85% or higher. When PMs are deferred, equipment failure rates increase dramatically within 30 to 60 days.
 - Implement structured failure codes with Problem, Cause, and Remedy levels. Without standardized failure data, reliability teams cannot identify repeat root causes.
-- Report actual downtime hours on every corrective work order. Recording when the breakdown started and ended allows the system to calculate accurate Mean Time to Repair and Mean Time Between Failures.
+- Report actual downtime hours on every corrective work order. When you record when the breakdown started and ended, the system calculates accurate Mean Time to Repair and Mean Time Between Failures.
 - Ensure critical spare parts are linked directly to asset records on the Spare Parts tab. Technicians should never lose hours searching storerooms for routine wear components.
 
 ---

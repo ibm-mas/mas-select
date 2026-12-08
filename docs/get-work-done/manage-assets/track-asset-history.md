@@ -49,7 +49,7 @@ View all work orders, meter readings, and maintenance activities for any asset i
 
 Asset history shows you the complete story of your equipment. You can see what maintenance was done, when it happened, and what it cost.
 
-This helps you:
+With this history, you can:
 
 - Spot problems that keep happening
 - Plan better maintenance schedules

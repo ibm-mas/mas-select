@@ -61,7 +61,7 @@ Yes, integration can exchange purchasing information with an existing procuremen
 
 ### What financial features are available with an upgrade?
 
-Track maintenance costs using financial accounts to classify transactions, use budgets to help you monitor spending, and keep cost information connected to work orders, assets, or projects. For example, you can track the total maintenance spend on **Spiral freezer SF-01** against your annual facility budget. Support for financial periods, currencies, and exchange rates helps align maintenance activity with your organization’s financial structure.
+Track maintenance costs using financial accounts to classify transactions, use budgets to monitor spending, and keep cost information connected to work orders, assets, or projects. For example, you can track the total maintenance spend on **Spiral freezer SF-01** against your annual facility budget. Support for financial periods, currencies, and exchange rates helps align maintenance activity with your organization’s financial structure.
 
 ### How are maintenance costs recorded against work orders?
 
@@ -96,7 +96,7 @@ Integration connects maintenance activity with financial processes managed in yo
 
 ### What scheduling features are included with an upgrade?
 
-Graphical schedules and dashboards help planners organize upcoming work and balance workloads against available resources, while assignment and dispatching tools help match technicians and crews with the work based on skills, availability, and work requirements.
+Planners use graphical schedules and dashboards to organize upcoming work and balance workloads against available resources. They use assignment and dispatching tools to match technicians and crews with the work based on skills, availability, and work requirements.
 
 ### How do Graphical Scheduling and Graphical Assignment differ?
 
@@ -166,7 +166,7 @@ Integration can exchange incident information with an existing system without re
 
 ### What asset health features are available with an upgrade?
 
-Bring asset condition, criticality, and risk together to identify assets that need attention. Health scores and work queues help teams prioritize reviews, while advanced analysis can reveal failure patterns and support maintenance and asset decisions.
+Bring asset condition, criticality, and risk together to identify assets that need attention. Teams use health scores and work queues to prioritize reviews. They use advanced analysis to find failure patterns that inform maintenance and asset decisions.
 
 ### How can predictive insights support maintenance work?
 

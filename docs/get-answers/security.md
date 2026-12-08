@@ -22,7 +22,7 @@ Maximo Application Suite Select protects data through role-based access control,
 
 ### How do I set up single sign-on?
 
-Enterprise single sign-on is configured at the suite administration level with standard identity providers, such as SAML 2.0 or OpenID Connect. Once single sign-on is enabled, users authenticate with their corporate credentials across both web browser sessions and IBM Maximo Mobile.
+Enterprise single sign-on is configured at the suite administration level with standard identity providers, such as SAML 2.0 or OpenID Connect. When single sign-on is enabled, users authenticate with their corporate credentials across both web browser sessions and IBM Maximo Mobile.
 
 ### What security features are available?
 

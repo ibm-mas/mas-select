@@ -6,7 +6,7 @@ search:
 
 # What is a location?
 
-A location is a physical place where work is performed or assets are installed. Locations help you organize and find equipment.
+A location is a physical place where work is performed or assets are installed. Use locations to organize and find equipment.
 
 ## Types of locations
 - **Operating locations**: Where assets are installed and running
@@ -88,8 +88,8 @@ Locations and service addresses work together but serve different purposes. A lo
 
 | Aspect | Location | Service address |
 |--------|----------|-----------------|
-| **Primary purpose** | Represents a place where assets are operated, stored, or repaired | Provides detailed physical or geographic information that helps people find an asset or location |
-| **Role in the data model** | Supports asset tracking, work management, and the history of asset movements and performance at particular sites | Provides another way to search for assets and locations and helps direct field crews to where work must be performed |
+| **Primary purpose** | Represents a place where assets are operated, stored, or repaired | Provides detailed physical or geographic information so people can find an asset or location |
+| **Role in the data model** | Supports asset tracking, work management, and the history of asset movements and performance at particular sites | Provides another way to search for assets and locations, so field crews know where work must be performed |
 | **Structure** | Can belong to one or more location systems, which organize locations into logical parent-child hierarchies. See [Can I organize the same locations more than one way?](../../get-work-done/setup-control/plan-your-location-hierarchy.md#can-i-organize-the-same-locations-more-than-one-way) | Can participate in an address system that establishes address ancestry and determines how addresses apply to child records |
 | **Information stored** | Can include location type, status, associated assets, parent and child locations, and an associated service address | Can include an address code, street information, coordinates, directions, landmarks, and other detailed location information |
 | **Relationship to assets** | Assets can be installed at or associated with the location | One service address can represent the position of one or more assets or physical locations |

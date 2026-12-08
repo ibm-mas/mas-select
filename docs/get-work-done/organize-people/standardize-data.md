@@ -25,7 +25,7 @@ Domains control the values users can pick from in dropdown lists and status fiel
 
 ## Why add synonym values?
 
-Synonym values let you use your organization's terminology without affecting how the system works underneath. For example, your team might call a work order status "Needs sign-off" rather than "Waiting for Approval." You can add "Needs sign-off" as a synonym that maps to the built-in WAPPR status. Users see your label. The system still processes work orders using the standard internal status.
+With synonym values, you can use your organization's terminology without affecting how the system works underneath. For example, your team might call a work order status "Needs sign-off" rather than "Waiting for Approval." You can add "Needs sign-off" as a synonym that maps to the built-in WAPPR status. Users see your label. The system still processes work orders using the standard internal status.
 
 Common uses:
 
@@ -74,7 +74,7 @@ To identify which domain controls a specific field:
 
 ### Set up maps for your field teams
 
-Visual maps let technicians and supervisors see where assets and work orders are located. Set up a map after your dropdown values are in place.
+With visual maps, technicians and supervisors can see where assets and work orders are located. Set up a map after your dropdown values are in place.
 
 [How do I set up maps?](../setup-control/set-up-maps.md)
 

@@ -10,7 +10,7 @@ When onboarding data into Maximo Application Suite Select, planning your asset h
 
 Start with one question: **Are you maintaining these assets yourselves?** The number of assets or users does not decide whether you need a hierarchy. What matters is whether you maintain the equipment and want to track work at the machine or component level.
 
-An asset hierarchy organizes equipment into parent machines and their components. For example, a car has an engine, and the engine has a water pump and a radiator. A hierarchy lets you:
+An asset hierarchy organizes equipment into parent machines and their components. For example, a car has an engine, and the engine has a water pump and a radiator. With a hierarchy, you can:
 
 - Track the lifecycle of serialized equipment.
 - Schedule overhauls at the machine or component level.

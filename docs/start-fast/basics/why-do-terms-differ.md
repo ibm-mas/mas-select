@@ -33,7 +33,7 @@ A request or instruction to perform maintenance work. It records what needs to b
 **Want to know more?** [What is a work order?](what-is-work-order.md) · [How do I complete a work order?](../../get-work-done/complete-work/complete-job.md)
 
 ### Plan tab
-The Plan section of a work order is where you record what is expected before work starts: the tasks to perform, materials to request, and labor needed. When actual work happens, those details are recorded separately in the Actuals section. Comparing plan to actuals lets you see whether jobs came in on time and on budget.
+The Plan section of a work order is where you record what is expected before work starts: the tasks to perform, materials to request, and labor needed. When actual work happens, those details are recorded separately in the Actuals section. When you compare plan to actuals, you can see whether jobs came in on time and on budget.
 *You might know this as:* planned work, work plan, or expected materials
 
 ### Work log
@@ -228,7 +228,7 @@ The application that opens when a user logs in. Users can set their own default 
 *You might know this as:* home screen, landing page, or startup application
 
 ### Start Workflow
-A workflow is an automated sequence of steps that routes a record through an approval or review process. "Start Workflow" is the action that begins this process for a specific record. Once started, the record follows a defined path, such as routing a work order to a supervisor for approval, and the system handles the routing automatically.
+A workflow is an automated sequence of steps that routes a record through an approval or review process. "Start Workflow" is the action that begins this process for a specific record. After the workflow starts, the record follows a defined path, such as routing a work order to a supervisor for approval, and the system handles the routing automatically.
 *You might know this as:* submit for approval, begin approval process, or route for review
 
 ### Share with admin

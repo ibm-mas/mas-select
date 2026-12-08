@@ -128,7 +128,7 @@ The crew must have at least one labor member assigned with a valid Effective Dat
 
 ## What to do next
 
-Once labor, crafts, and crews are set up:
+After labor, crafts, and crews are set up:
 
 - [How do I assign the correct people?](../organize-people/assign-right-people.md): Assign labor or crews to work orders.
 - [How do I plan recurring maintenance?](../plan-work/plan-recurring-maintenance.md): Add labor requirements to job plans.
@@ -147,7 +147,7 @@ Add your organization's terminology to status fields and dropdowns so the system
 
 ### Set up maps
 
-Once your workforce is configured, set up a map so field teams can see asset and work order locations visually.
+After your workforce is configured, set up a map so field teams can see asset and work order locations visually.
 
 [How do I set up maps?](set-up-maps.md)
 

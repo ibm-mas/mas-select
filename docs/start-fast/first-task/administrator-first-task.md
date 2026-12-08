@@ -36,13 +36,13 @@ You've successfully added your first user when:
 
 **You'll know you're ready to move on when** you can create users efficiently, assign appropriate permissions, and troubleshoot access issues independently.
 
-Once you've added your first user, setting up the rest of your team follows the same steps, just repeated at scale.
+After you've added your first user, setting up the rest of your team follows the same steps, just repeated at scale.
 
 ## Continue building your skills
 
 ### Set up your workforce
 
-After adding users, create the craft and labor records that let you assign work to the correct people.
+After adding users, create the craft and labor records so you can assign work to the correct people.
 
 [How do I set up labor, crafts, and crews?](../../get-work-done/setup-control/set-up-labor-crafts-crews.md)
 

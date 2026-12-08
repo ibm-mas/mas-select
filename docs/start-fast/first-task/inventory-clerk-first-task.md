@@ -64,7 +64,7 @@ Your **Inventory overview** dashboard consolidates inventory work queues into a 
 
 ## Get IBM Maximo Mobile
 
-Take your work with you. IBM Maximo Mobile lets you issue parts and transfer items between storerooms from your phone or tablet.
+Take your work with you. With IBM Maximo Mobile, you can issue parts and transfer items between storerooms from your phone or tablet.
 
 [How do I get IBM Maximo Mobile?](get-maximo-mobile.md)
 
@@ -74,7 +74,7 @@ Every part you issue accurately means one less discrepancy to chase down later. 
 
 ### When an issue fails
 
-The most common early blocker. Learn what to check when the system won't let you issue a part to a work order.
+The most common early blocker. Learn what to check when you can't issue a part to a work order.
 
 [Why can't I issue materials to a work order?](../../get-work-done/manage-inventory/why-cant-issue-materials.md)
 

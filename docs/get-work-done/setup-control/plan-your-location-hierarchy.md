@@ -8,7 +8,7 @@ When loading data into Maximo Application Suite Select, locations must be establ
 
 ## Do I need a location hierarchy?
 
-Start with what you want to get from it, not with how big your operation is. The number of locations or users does not decide whether a hierarchy helps you. A location hierarchy lets you:
+Start with what you want to get from it, not with how big your operation is. The number of locations or users does not decide whether you need a hierarchy. With a location hierarchy, you can:
 
 - See all work for a building or floor, not only for a single room.
 - Drill down from a building to a floor to a room.
@@ -17,10 +17,10 @@ Start with what you want to get from it, not with how big your operation is. The
 Ask yourself these questions:
 
 - Do you raise work orders against rooms, but want to see all the work orders for floor three? If yes, you need a hierarchy.
-- Do you have more than one plant, or floors or sections that run different processes? If yes, a hierarchy helps people find the right place.
+- Do you have more than one plant, or floors or sections that run different processes? If yes, people can use a hierarchy to find the right place.
 - Do you work in one large room or one small building, and have no need to group or drill down? If yes, you may not need to break it down.
 
-If you do not need to see grouped work or drill down, you do not need a hierarchy. Start with a flat list of locations and add structure only when it helps people find or group their work.
+If you do not need to see grouped work or drill down, you do not need a hierarchy. Start with a flat list of locations and add structure only when people need it to find or group their work.
 
 The figure shows how to decide. Start with whether you want to see work grouped by building or floor.
 
@@ -58,7 +58,7 @@ When you search for work in a building, the results include the locations under 
 
 ### Can I organize the same locations more than one way?
 
-Yes. Maximo Application Suite Select lets you organize locations into more than one system. A system is a hierarchy of locations. The same location can belong to more than one system.
+Yes. In Maximo Application Suite Select, you can organize locations into more than one system. A system is a hierarchy of locations. The same location can belong to more than one system.
 
 - **Primary system**: The physical layout of your operation, such as plant, building, and room. You can have only one primary system.
 - **Secondary systems**: Other groupings of the same locations, based on how equipment works together, such as refrigeration, heating and cooling, or electrical.
@@ -115,7 +115,7 @@ For example, if maintenance is scheduled for `Cold storage` as an entire room, d
 
 ### Do I need a deep hierarchy?
 
-Not always. A hierarchy helps most when you can use it to find things, such as picking a building and drilling down to a floor or room. If your locations do not nest, a flat list is fine. For example, a series of telephone poles does not need levels above or below them. Add structure only where it helps people find or group their work.
+Not always. A hierarchy is most useful when you can use it to find things, such as picking a building and drilling down to a floor or room. If your locations do not nest, a flat list is fine. For example, a series of telephone poles does not need levels above or below them. Add structure only where people need it to find or group their work.
 
 ### 4. Connect every child location to a valid parent
 

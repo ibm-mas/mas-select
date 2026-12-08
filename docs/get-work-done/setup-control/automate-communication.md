@@ -6,7 +6,7 @@ search:
 
 # How do I automate communication?
 
-Communication templates let you send automatic emails when things happen in the system, such as when a work order changes status or a task is assigned. Push notifications send real-time alerts to mobile devices so field technicians know about new or updated work without having to check the app.
+With communication templates, you can send automatic emails when things happen in the system, such as when a work order changes status or a task is assigned. Push notifications send real-time alerts to mobile devices so field technicians know about new or updated work without having to check the app.
 
 ## 💡 Tips for success
 
@@ -73,7 +73,7 @@ You set up push notifications in the **Mobile Configuration** application. The *
 
 1. Open the **Mobile Configuration** application and select **Mobile properties**.
 2. Under **Common app settings**, select **Push Notification settings**.
-3. Next to **API Key**, select **Generate API Key**. This opens the push notification service and generates a key. The key lets Maximo connect securely to the service.
+3. Next to **API Key**, select **Generate API Key**. This opens the push notification service and generates a key. Maximo uses the key to connect securely to the service.
 4. Save your changes. The API key cannot be retrieved after it is saved, so store a copy securely.
 
 `[SME confirmation required: Confirm what the user does in the push notification service after selecting Generate API Key, and how the generated key gets into the API Key field. Confirm how to save the page.]`

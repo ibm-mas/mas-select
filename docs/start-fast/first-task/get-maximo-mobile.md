@@ -21,9 +21,24 @@ Technicians, supervisors, and inventory clerks all use IBM Maximo Mobile in the 
 
 ## What you need before you start
 
-- A mobile device or tablet running iOS, Android, or Windows.
+- A mobile device or tablet running iOS, Android, or Windows that meets the [device requirements](#check-your-device).
 - Your Maximo Application Suite Select login credentials.
 - Your administrator must have configured IBM Maximo Mobile for your team. If the app is not yet available, contact your administrator.
+
+## Check your device
+
+Make sure your device meets the requirements in Table 1 before you download the app. Keep your device updated to the latest operating system so you can continue to access the app store.
+
+### Table 1: Device requirements for IBM Maximo Mobile
+
+| Requirement | Details |
+|---|---|
+| Android | Version 11 or later |
+| iOS | Version 14.3 or later |
+| Windows | Windows 10 version 10.0.17763.0 or later, or Windows 11. The device must include the WebView2 Runtime. |
+| Memory | At least 3 GB. Long inspection forms and maps that show many records may need more memory and processing power. |
+| Storage | Varies with the amount of data the app downloads from the server. |
+| Shared devices | Each user needs their own workspace and user profile. On iOS, the device must have a mobile device management solution installed, and PIN and biometric authentication must be available. |
 
 ## Download the app
 
@@ -42,7 +57,39 @@ You must be online the first time you sign in so the app can download your data 
 
 ## Sync your work
 
-When you are online, the app updates your work automatically. You can also tap the sync icon at any time. When you work offline, your changes are saved on your device and sent automatically the next time you connect.
+When you are online, the app updates your work automatically. You can also refresh the data yourself at any time. When you work offline, your changes are saved on your device and sent automatically the next time you connect.
+
+### Refresh your data
+
+1. In the app, tap the **Cloud** icon, then tap the **Filter** icon.
+2. Choose the data to refresh. Choose **List data** for your work list, or **Supporting data** for records such as labor and materials.
+3. Choose how much to download, as described in Table 2.
+4. Go back to the **Data update** screen and tap the **Refresh data** icon.
+
+### Table 2: Refresh options
+
+| Option | What it does | When to use it |
+|---|---|---|
+| **Update recent changes** | Downloads new and changed items on your work list. It does not update child data for existing work, such as new attachments, asset description changes, or work logs. | You want the fastest refresh. |
+| **Reload all data** | Replaces all record data on your device. | Something still looks out of date after you update recent changes. |
+| **Do not download** | Downloads no data. | You want to skip a type of data. |
+
+To refresh map data, choose **Map data** on the same screen. While the download runs, the app functions wait and you can't open them until it finishes.
+
+`[SME confirmation required: Confirm the labels on the Data update screen in the app. The administrator settings in Mobile Configuration say Worklist data, Supporting data, and Map data, and Map data is a single Download map data checkbox. The Maximo Manage documentation says List data.]`
+
+## Clear your logs
+
+The app keeps a log of its activity, and the log grows over time. A large log can slow the app and complicate a support request, because old entries travel with the current ones. Clear your log on a regular schedule.
+
+1. Open **IBM Maximo Mobile** and sign in.
+2. After the data download finishes, open the Navigator.
+3. Open the **Help and Support** tab, then the **Log Data** tab.
+4. Tap the **Clear Log** icon, then tap **OK** to confirm.
+
+If your administrator asks you for a log, save it before you clear it. On Android, open the overflow menu on the **Log Data** tab and choose **Save to folder**. Then choose where to save the file.
+
+`[SME confirmation required: Confirm the Clear Log and Save to folder options are available in Select.]`
 
 ## What to do next
 

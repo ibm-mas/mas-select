@@ -162,7 +162,7 @@ After you mark complete:
 
 ---
 
-Once this feels routine, you'll move through your work queue with confidence and spend less time wondering what to do next.
+When this feels routine, you'll move through your work queue with confidence and spend less time wondering what to do next.
 
 ## Continue building your skills
 

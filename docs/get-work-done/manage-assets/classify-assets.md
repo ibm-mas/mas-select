@@ -42,7 +42,7 @@ Use classifications to group similar assets together and add detailed specificat
 
 ## Why classify assets?
 
-Classifications help you organize equipment and track information consistently.
+Use classifications to organize equipment and track information consistently.
 
 When you classify an asset, you can:
 
@@ -56,7 +56,7 @@ For example, if you classify all your fillers the same way, you can easily find 
 
 #### Attribute search depends on consistent classification
 
-Maximo's attribute search lets you find all assets meeting a specification, for example, all rotary fillers with a fill capacity above 100 units per minute, or all spiral freezers from a specific manufacturer. This only works when assets of the same type share the same classification and attribute structure. Inconsistent classification breaks this capability silently: the search runs, but returns incomplete results with no indication that records are missing.
+With attribute search, you can find all assets meeting a specification, for example, all rotary fillers with a fill capacity above 100 units per minute, or all spiral freezers from a specific manufacturer. This only works when assets of the same type share the same classification and attribute structure. Inconsistent classification breaks this capability silently: the search runs, but returns incomplete results with no indication that records are missing.
 
 ---
 
@@ -91,7 +91,7 @@ Each classification can have attributes that define specific details:
 - **Voltage**: Electrical requirements
 - **Serial number**: Unique identifier
 
-Once you add these details, they become searchable. You can find all fillers from a specific manufacturer or all mixers with a certain capacity.
+After you add these details, they become searchable. You can find all fillers from a specific manufacturer or all mixers with a certain capacity.
 
 ### Table 2: Classification attribute data types
 
@@ -145,7 +145,7 @@ Typical classifications you might use:
 
 ## How do I search by classification?
 
-Once assets are classified, you can:
+After assets are classified, you can:
 
 - Find all assets of a specific type
 - Filter work orders by equipment classification

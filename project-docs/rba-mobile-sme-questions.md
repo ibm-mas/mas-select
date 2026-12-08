@@ -28,7 +28,7 @@ Collected from the `[SME confirmation required]` and `[TO DO]` tags on the Engli
 | # | Question | Pages |
 |---|----------|-------|
 | C1 | What are the exact sign-in screens, including single sign-on prompts? Does the app ask for a server URL, or does the administrator set it? | get-maximo-mobile.md |
-| C2 | What is the name and location of the manual sync control? | get-maximo-mobile.md, [why-cant-see-new-work-on-phone.md](../docs/get-work-done/complete-work/why-cant-see-new-work-on-phone.md) |
+| C2 | [PARTLY RESOLVED - Documented from Maximo Manage] The refresh steps (Cloud icon, Filter icon, Update recent changes, Reload all data) now come from the Maximo Manage page "Refreshing data". Confirm they match Select. | get-maximo-mobile.md, [why-cant-see-new-work-on-phone.md](../docs/get-work-done/complete-work/why-cant-see-new-work-on-phone.md) |
 | C3 | [CONFIRMED - Documented] Is there a cloud icon to sign in again? Are the session lengths 30 minutes (access) and 12 hours (renewal)? (Standard Maximo Mobile authentication data flow defaults confirmed). | [what-happens-offline.md](../docs/start-fast/basics/what-happens-offline.md), why-cant-see-new-work-on-phone.md |
 | C4 | [RESOLVED - Removed from docs] Are Assist and Parts Identifier available in Select? (Confirmed not in Select; removed from offline guide and table). | what-happens-offline.md |
 | C5 | [CONFIRMED - Documented] Do the offline and sign-in conditions in "What happens when I'm offline" apply to Select? (Confirmed from standard OOTB Maximo Mobile behavior). | what-happens-offline.md |
@@ -72,6 +72,21 @@ The three Mediacenter embeds, captions, and transcripts were removed from the En
 | F2 | Does Select have the Maximo Mobile Setup option (QR code and download link) that the "Setting up" video starts with? If yes, add it to "Download the app" and "Sign in". | [get-maximo-mobile.md](../docs/start-fast/first-task/get-maximo-mobile.md) |
 | F3 | Does Select include the Approvals app? The "Approving work orders" video shows it. If not, remove the video and transcript. Same question as the Receiving and Approvals TO DO. | [supervisor-first-task.md](../docs/start-fast/first-task/supervisor-first-task.md) |
 
+### Maximo Manage "Getting started for Maximo Mobile technicians" gap check
+
+| # | Question | Pages |
+|---|----------|-------|
+| M1 | [RESOLVED - Documented] Do the device requirements apply to Select? Yes. IBM Maximo Mobile is the same app in Manage and Select. Decided 8 Dec. | get-maximo-mobile.md |
+| M2 | Which map features are available in Select? Manage says the map function requires IBM Maximo Spatial. | set-up-maps.md |
+| M3 | Are Clear Log and Save to folder available in Select? | get-maximo-mobile.md |
+| M4 | [ANSWERED BY SCREENSHOTS, 8 Dec - Not documented] Does Select expose eSignature for mobile? The Mobile Configuration screens show no eSignature section or setting. Nothing in the topic needs to change. Confirm with an SME only if eSignature is managed somewhere else in Select. | none |
+| M5 | [ANSWERED BY SCREENSHOTS, 8 Dec - Not documented] Does Select show Show time zone settings in Mobile Configuration? No. The only Time zone field is under Preloaded Database. | none |
+| M6 | Should changing the default insert site be documented for mobile, given Site is hidden from Select users? Not documented until answered. | none yet |
+| M7 | [RESOLVED - Documented] Should the pages name product versions such as 9.1 and 9.2? No. The versions relate to Manage only. | get-maximo-mobile.md |
+| M8 | What labels and options does the Data update screen in IBM Maximo Mobile show in Select? Mobile Configuration says Worklist data, Supporting data, and Map data (a single Download map data checkbox). The refresh steps use the Maximo Manage wording, List data and Supporting data, and say to choose Map data. The icons and the Data update screen name also come from Manage. | get-maximo-mobile.md, why-cant-see-new-work-on-phone.md |
+| M9 | Is the Visual Inspection application, where quality inspectors use AI models on iOS devices, available in Select, and is it an add-on? IBM does not say whether it is included by default. It is not on the Select application list. Not documented until answered. | none yet |
+| M10 | Do the error message in the Navigator and Perform diagnostics for failed data downloads appear in Select? What does the diagnostics report cover? | why-cant-see-new-work-on-phone.md |
+
 ## B. Open points for the content owner
 
 - Method 3 on [issue-parts.md](../docs/get-work-done/manage-inventory/issue-parts.md) ("Use mobile app") may describe a mix of apps. Left as-is. Decide which app it describes.
@@ -97,4 +112,4 @@ New English pages with no French version yet (the nav uses the English file unti
 
 Videos were removed from the English pages. If `technician-first-task.fr.md` has a video block, check it. When the videos return, these pages carry them: `technician-first-task.fr.md` (needs the video block, or a line saying the video is in English), plus `get-maximo-mobile.md` and `supervisor-first-task.md` (no French version yet). The videos and their captions are in English only. The French video line should say so until a decision is made.
 
-English pages edited that have no French version yet: `get-maximo-mobile.md`, `overview.md`, `inventory-clerk-first-task.md`, `supervisor-first-task.md`, `find-work.md`, `complete-job.md`, `issue-parts.md`, `stock-incorrect.md`, `configure-maximo-mobile.md`, `automate-communication.md`, `what-are-basic-concepts.md`, `why-cant-see-assigned-work.md`.
+English pages edited that have no French version yet: `get-maximo-mobile.md`, `set-up-maps.md`, `overview.md`, `inventory-clerk-first-task.md`, `supervisor-first-task.md`, `find-work.md`, `complete-job.md`, `issue-parts.md`, `stock-incorrect.md`, `configure-maximo-mobile.md`, `automate-communication.md`, `what-are-basic-concepts.md`, `why-cant-see-assigned-work.md`.

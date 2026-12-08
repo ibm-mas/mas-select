@@ -36,7 +36,7 @@ As shown in Figure 1, operational maintenance data moves through a four-stage de
 
 ## Monitoring metrics with KPI Manager and KPI Viewer
 
-KPI Manager allows reliability managers to configure mathematical metrics, set performance targets, and define Green, Yellow, and Red alert thresholds.
+In KPI Manager, reliability managers can configure mathematical metrics, set performance targets, and define Green, Yellow, and Red alert thresholds.
 
 ### Key performance indicator benchmarks
 

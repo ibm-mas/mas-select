@@ -54,7 +54,7 @@ Take your work with you. With IBM Maximo Mobile, you can assign and approve work
 
 [How do I get IBM Maximo Mobile?](get-maximo-mobile.md)
 
-Once you've created, assigned, and tracked your first piece of work, you have the foundation for managing your whole team's workload the same way.
+After you've created, assigned, and tracked your first piece of work, you have the foundation for managing your whole team's workload the same way.
 
 ## Continue building your skills
 

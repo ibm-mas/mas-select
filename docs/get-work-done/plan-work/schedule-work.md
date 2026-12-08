@@ -1,8 +1,8 @@
 # How do I schedule work?
 
-Use calendars to set working hours. Use routes to group inspection points. This helps you plan when work happens and organize inspections efficiently.
+Use calendars to set working hours. Use routes to group inspection points. You can then plan when work happens and organize inspections efficiently.
 
-Calendars track when your team works. Routes let you create inspection work orders for multiple items at once.
+Calendars track when your team works. Use routes to create inspection work orders for multiple items at the same time.
 
 *Looking to verify your work schedule right away? [Skip to work scheduling and calendar readiness checklist ↓](#work-scheduling-and-calendar-readiness-checklist)*
 
@@ -84,7 +84,7 @@ Maximo Application Suite Select includes some calendars, such as a day shift and
 
 ## Routes: Group inspection points
 
-Routes are lists of items that need regular inspection. Create one route. Generate work orders for all items at once.
+Routes are lists of items that need regular inspection. Create one route. Generate work orders for all items at the same time.
 
 Figure 2 illustrates how a multi-stop route generates work across inspection points:
 

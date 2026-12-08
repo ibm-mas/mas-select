@@ -108,7 +108,7 @@ Not every import goes smoothly. Learn how to diagnose preview errors, correct so
 - [What is the correct load order?](correct-load-order.md): Review the recommended five-step onboarding sequence.
 - [How do I plan my location hierarchy?](plan-your-location-hierarchy.md): Plan your location structure and parent-child relationships before importing.
 - [How do I plan my asset hierarchy?](plan-your-asset-hierarchy.md): Structure equipment systems, subassemblies, and maintainable components.
-- [What metrics matter?](../../get-work-done/monitor-respond/what-metrics-matter.md): Once your data is loaded, monitor asset and work performance on operational dashboards.
+- [What metrics matter?](../../get-work-done/monitor-respond/what-metrics-matter.md): After your data is loaded, monitor asset and work performance on operational dashboards.
 
 ---
 

@@ -24,13 +24,13 @@ Prioritize work based on asset criticality, safety requirements, and operational
 
 ### How do I schedule work?
 
-Assign work orders to specific dates and technicians based on availability, skills, and workload. Scheduling helps balance resources and ensures work happens when needed.
+Assign work orders to specific dates and technicians based on availability, skills, and workload. Schedule work to balance resources and make sure it happens when needed.
 
 [I want to know more about scheduling work](../get-work-done/plan-work/schedule-work.md)
 
 ### What is the difference between items, service items, and tools?
 
-Items represent physical materials or spare parts that are stored and consumed. Service items represent work or services that are delivered but not held in inventory. Tools represent reusable resources used to perform work rather than being consumed. These categories allow Maximo Application Suite Select to track usage, availability, and cost in different ways.
+Items represent physical materials or spare parts that are stored and consumed. Service items represent work or services that are delivered but not held in inventory. Tools represent reusable resources used to perform work rather than being consumed. Maximo Application Suite Select uses these categories to track usage, availability, and cost in different ways.
 
 ### How should inventory concepts such as ABC types and balances be understood?
 
@@ -66,7 +66,7 @@ Open the work order, perform the tasks, record time and materials used, add note
 
 ### What if I can't complete a task?
 
-Document why the work can't be completed, update the work order status, and notify your supervisor. This keeps everyone informed and helps resolve blockers quickly.
+Document why the work can't be completed, update the work order status, and notify your supervisor. Everyone stays informed, and blockers are resolved quickly.
 
 [I want to know more about handling incomplete tasks](../get-work-done/complete-work/cant-complete-task.md)
 
@@ -84,7 +84,7 @@ Job plans define the standard approach to completing a task. They capture steps,
 
 ### How do I track asset history?
 
-View all work orders, meter readings, and maintenance activities performed on an asset. This history helps you understand patterns, predict issues, and make informed maintenance decisions.
+View all work orders, meter readings, and maintenance activities performed on an asset. With this history, you can understand patterns, predict issues, and make informed maintenance decisions.
 
 [I want to know more about tracking asset history](../get-work-done/manage-assets/track-asset-history.md)
 
@@ -108,7 +108,7 @@ Classifications are used to structure and standardize how assets, items, and rel
 
 ### What are systems in the context of locations?
 
-Systems provide a functional grouping of locations based on how assets work together. While locations describe physical placement, systems describe operational or functional relationships. This allows organizations to manage assets from both a physical and functional perspective.
+Systems provide a functional grouping of locations based on how assets work together. While locations describe physical placement, systems describe operational or functional relationships. With systems, organizations can manage assets from both a physical and functional perspective.
 
 ### What are meters, meter groups, and condition monitoring?
 
@@ -242,7 +242,7 @@ Proper data preparation prevents import failures and ensures data quality.
 
 ### How do I fix import errors?
 
-Import errors can occur with locations or assets. A troubleshooting guide helps you fix common import problems.
+Import errors can occur with locations or assets. Use the troubleshooting guide to fix common import problems.
 
 [I want to know more about fixing import errors](../get-work-done/setup-control/why-does-asset-import-fail.md)
 
@@ -274,7 +274,7 @@ A preventive maintenance strategy prevents equipment breakdowns, stabilizes labo
 
 ### How do I set up maps?
 
-Map Manager lets you configure a map so that users can see the location of assets, work orders, and service addresses on a visual map inside the application.
+In Map Manager, you configure a map so that users can see the location of assets, work orders, and service addresses on a visual map inside the application.
 
 [I want to know more about setting up maps](../get-work-done/setup-control/set-up-maps.md)
 

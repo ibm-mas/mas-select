@@ -49,7 +49,7 @@ To make onboarding easier to follow, the examples in this help center use one co
 
 ## What problems does it solve?
 
-Maximo Application Suite Select helps you move from reactive "run-to-fail" maintenance to organized, preventive maintenance:
+With Maximo Application Suite Select, you can move from reactive "run-to-fail" maintenance to organized, preventive maintenance:
 
 - **Stop losing track of work:** all work orders in one system, not scattered across spreadsheets or paper
 - **Prevent equipment failures:** schedule maintenance before problems happen
@@ -59,7 +59,7 @@ Maximo Application Suite Select helps you move from reactive "run-to-fail" maint
 
 ## Take your work mobile
 
-IBM Maximo Mobile lets technicians view assets, manage work orders, and update work from their phone or tablet, wherever work happens. To install the app and sign in, go to [Get IBM Maximo Mobile](first-task/get-maximo-mobile.md).
+With IBM Maximo Mobile, technicians can view assets, manage work orders, and update work from their phone or tablet, wherever work happens. To install the app and sign in, go to [Get IBM Maximo Mobile](first-task/get-maximo-mobile.md).
 
 ## What to do next
 

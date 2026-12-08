@@ -8,7 +8,7 @@ search:
 
 When dashboard reports display unexpected figures, asset counts look inflated, inventory balances show negative numbers, or assets seem disconnected from their physical rooms, data anomalies are almost always the cause.
 
-Inaccurate data undermines trust in your maintenance system and distorts performance metrics. In Maximo Application Suite Select, identifying the symptom and tracing it to the underlying configuration allows administrators to correct existing records and prevent recurring errors.
+Inaccurate data undermines trust in your maintenance system and distorts performance metrics. In Maximo Application Suite Select, administrators correct existing records and prevent recurring errors by identifying the symptom and tracing it to the underlying configuration.
 
 *Looking to verify data integrity right away? [Skip to data quality verification checklist ↓](#data-quality-verification-checklist)*
 

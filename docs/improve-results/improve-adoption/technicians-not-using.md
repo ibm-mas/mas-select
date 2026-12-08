@@ -45,7 +45,7 @@ Audit the mandatory fields required to complete a work order. Every additional m
 
 In facilities like the Ice Cream Main Plant, technicians frequently work in heavily insulated areas such as the Cold Storage Room where cellular and WiFi signals cannot penetrate. If the mobile app requires constant connectivity, technicians abandon the device.
 
-Technicians can view job instructions, complete inspection checklists, and record used parts without an active network connection. The device stores all transactions locally and synchronizes with the server once the technician re-enters network coverage.
+Technicians can view job instructions, complete inspection checklists, and record used parts without an active network connection. The device stores all transactions locally and synchronizes with the server when the technician re-enters network coverage.
 
 ### Choosing what data devices download
 

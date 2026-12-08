@@ -1,7 +1,7 @@
 ---
 search:
   boost: 2
-  keywords: cant see new work phone mobile not syncing offline session expired assigned work missing sync maximo mobile troubleshoot
+  keywords: cant see new work phone mobile not syncing offline session expired assigned work missing sync maximo mobile troubleshoot download error diagnostics
 ---
 
 # Why can't I see new work in IBM Maximo Mobile?
@@ -45,9 +45,7 @@ After your session expires, the app asks you to sign in again. Until you do, you
 
 While your device is online, the app syncs automatically. If you were assigned work a moment ago, it might not have arrived yet.
 
-**What to do**: Sync the app manually, then check your assigned work again.
-
-`[SME confirmation required: Confirm the name and location of the manual sync control in Select.]`
+**What to do**: Tap the **Cloud** icon, tap the **Filter** icon, choose **Update recent changes**, and refresh the data. Then check your assigned work again. If the work is still missing, choose **Reload all data**. For the full steps, see [Refresh your data](../../start-fast/first-task/get-maximo-mobile.md#refresh-your-data).
 
 ### The work order is not assigned to you
 
@@ -60,6 +58,14 @@ The work order might be assigned to another person, or it might not be in a stat
 Administrators set which data IBM Maximo Mobile downloads to devices. If **Worklist data** is set to **Do not download**, new work does not appear after a sync.
 
 **What to do**: Ask your administrator to check the data sync settings. For administrators, see [How do I configure IBM Maximo Mobile for my team?](../setup-control/configure-maximo-mobile.md)
+
+## If a data download shows an error
+
+When a data download fails, IBM Maximo Mobile shows an error message in the Navigator. The message has details about what failed.
+
+**What to do**: Tap the error message to read the details, then tap **Perform diagnostics**. Send the diagnostics report to your administrator. If the error appears after a large download, ask your administrator to reduce what your device downloads. For the settings, see [Choosing what data devices download](../../improve-results/improve-adoption/technicians-not-using.md#choosing-what-data-devices-download).
+
+`[SME confirmation required: Confirm that the error message in the Navigator and Perform diagnostics are available in Maximo Application Suite Select, and what the diagnostics report covers.]`
 
 ## Notifications about new work
 

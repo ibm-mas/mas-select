@@ -48,7 +48,7 @@ An asset represents a specific piece of serialized equipment or subassembly that
 
 A spare part represents a stocked or non-stocked replacement material cataloged in the Item Master:
 
-- **Primary purpose**: Manages inventory balances in storerooms and allows parts to be issued and charged directly to work orders.
+- **Primary purpose**: Tracks inventory balances in storerooms. Parts can be issued and charged directly to work orders.
 - **Key characteristic**: Spare parts are consumed or discarded during maintenance. They do not track individual serial numbers, separate runtime meters, or independent work histories.
 - **Examples**: Flange gaskets, o-rings, mechanical seals, replacement filters, fuses, drive belts.
 - **Applications**: Item Master, Storerooms, and the **Spare Parts** tab on asset records.

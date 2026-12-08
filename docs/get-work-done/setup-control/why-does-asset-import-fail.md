@@ -1,6 +1,6 @@
 # How do I fix import errors?
 
-Import errors can occur with locations or assets. This guide helps you troubleshoot and fix common import problems.
+Import errors can occur with locations or assets. Use this guide to troubleshoot and fix common import problems.
 
 ## Quick navigation
 
@@ -311,7 +311,7 @@ To resolve import failures:
 
 ### Recommended next step: Verify the system is working
 
-Once your data is successfully loaded, track work orders, costs, and equipment health across your facility.
+After your data is successfully loaded, track work orders, costs, and equipment health across your facility.
 
 [What metrics matter?](../../get-work-done/monitor-respond/what-metrics-matter.md)
 

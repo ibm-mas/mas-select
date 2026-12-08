@@ -8,11 +8,11 @@ search:
 
 Create a schedule that automatically generates work orders. The system creates work orders for you based on time, such as every 30 days, or equipment use, such as every 500 hours.
 
-This helps you maintain equipment before it breaks. You set up the schedule once. The system does the rest.
+With a schedule, you maintain equipment before it breaks. You set up the schedule once. The system does the rest.
 
 ## 💡 Tips for success
 
-- Start with a small number of critical assets, such as 5 to 10, then expand once the process works reliably
+- Start with a small number of critical assets, such as 5 to 10, then expand when the process works reliably
 - Always create job plans before setting up schedules. They ensure consistent work.
 - Set lead times based on how long it takes to have parts available, plus a buffer, typically 7 to 14 days
 - Review completed work orders monthly and adjust schedules based on actual equipment performance
@@ -126,7 +126,7 @@ The cycle repeats until you stop it.
 
 ## Common mistakes
 
-- Creating too many schedules at once instead of starting with critical equipment
+- Creating too many schedules at the same time instead of starting with critical equipment
 - Setting unrealistic frequencies, either too often or not often enough
 - Not linking job plans, so technicians don't know what to do
 - Forgetting to activate schedules after creating them
@@ -137,7 +137,7 @@ The cycle repeats until you stop it.
 ## What good looks like
 
 **Poor setup**  
-Create 50 Preventive Maintenance (PM) schedules for all equipment at once. No job plans. Activate all immediately.
+Create 50 Preventive Maintenance (PM) schedules for all equipment at the same time. No job plans. Activate all immediately.
 
 **Good setup**  
 Start with 5-10 critical assets. Create detailed job plans first. Test one schedule. Adjust based on results. Gradually add more equipment.
@@ -177,7 +177,7 @@ Start with 5-10 critical assets. Create detailed job plans first. Test one sched
 
 ---
 
-Once your PMs are running, the system takes care of the scheduling. You focus on the work, not the calendar.
+When your PMs are running, the system takes care of the scheduling. You focus on the work, not the calendar.
 
 ## Continue building your skills
 

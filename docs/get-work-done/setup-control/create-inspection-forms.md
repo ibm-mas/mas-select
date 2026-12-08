@@ -67,7 +67,7 @@ When updates are needed later, create a revision of the active form. The existin
 
 ## Step 4: Link inspection forms to maintenance workflows
 
-Once a form is active, you can attach it to automate field checklists:
+When a form is active, you can attach it to automate field checklists:
 
 - **PM schedules:** Attach the form to a PM so that every generated work order includes the digital checklist.
 - **Route stops:** Attach specific forms to individual route stops to guide technicians through multi-room plant rounds.

@@ -28,7 +28,7 @@ Users update their preferences in their profile. They open the profile menu from
 
 ### Set up your workforce
 
-After adding users, create the craft and labor records that let you assign work to the correct people.
+After adding users, create the craft and labor records so you can assign work to the correct people.
 
 [How do I set up labor, crafts, and crews?](set-up-labor-crafts-crews.md)
 

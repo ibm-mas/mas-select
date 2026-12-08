@@ -135,7 +135,7 @@ Figure 3 maps the four related records to check when a stock discrepancy is iden
 
 ### Make adjustments
 
-Once you've verified the error:
+After you've verified the error:
 
 **What to do:**
 
