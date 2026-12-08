@@ -1412,7 +1412,7 @@
 <h3 id="tips-best-practices-for-data-preparation">💡 Tips: Best practices for data preparation<a class="headerlink" href="#tips-best-practices-for-data-preparation" title="Permanent link">¤</a></h3>
 <ul>
 <li><strong>Start with a template</strong>: Download official templates or export existing records directly from Data Management to see the required column names and structure.</li>
-<li><strong>Validate data first</strong>: Check all values against system data such as <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">site</abbr> IDs and failure classes before uploading.</li>
+<li><strong>Validate data first</strong>: Check all values against system data such as <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> codes and failure classes before uploading.</li>
 <li><strong>Use text format</strong>: Prevent spreadsheet software from corrupting leading zeros or converting numbers to scientific notation.</li>
 <li><strong>Test with small batches</strong>: Verify format with a small batch of 5 to 10 records before importing thousands.</li>
 <li><strong>Keep error logs</strong>: Document preview errors to correct source files efficiently.</li>
@@ -1446,7 +1446,7 @@
 <ul>
 <li>Remove extra spaces from all fields</li>
 <li>Ensure consistent formatting</li>
-<li>Validate data against system values, such as <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> codes and <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">site</abbr> IDs</li>
+<li>Validate data against system values, such as <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> codes and failure classes</li>
 <li>Check for duplicate IDs</li>
 </ul>
 <h2 id="check-referenced-data-before-importing">Check referenced data before importing<a class="headerlink" href="#check-referenced-data-before-importing" title="Permanent link">¤</a></h2>
@@ -1611,11 +1611,6 @@
 <td style="text-align: left;">[ ]</td>
 <td style="text-align: left;">Header row alignment</td>
 <td style="text-align: left;">Column names match system attribute names and case sensitivity</td>
-</tr>
-<tr>
-<td style="text-align: left;">[ ]</td>
-<td style="text-align: left;">Mandatory <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">site</abbr> and org keys</td>
-<td style="text-align: left;">Every row contains valid SITEID and ORGID values</td>
 </tr>
 <tr>
 <td style="text-align: left;">[ ]</td>
