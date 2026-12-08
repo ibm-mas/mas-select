@@ -215,3 +215,5 @@ Develop and test changes outside production, then package supported configuratio
 ## Want to learn more?
 
 For more details on the upgrade path, pricing, and timing, go to the [Maximo Application Suite upgrade center](https://example.com/upgrade).
+
+`[TO DO: Replace the placeholder link with the URL of the Maximo Application Suite upgrade center.]`
