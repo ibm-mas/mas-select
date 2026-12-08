@@ -1403,7 +1403,7 @@
 <p>To streamline maintenance operations across your plant, focus on four key areas:</p>
 <ol>
 <li><strong>Role-based routing:</strong> Direct field technicians and <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> clerks to streamlined role-based apps while reserving comprehensive desktop applications for planners and system administrators.</li>
-<li><strong>Default profile values:</strong> Configure user defaults for <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">site</abbr> and storeroom so staff do not manually populate repetitive fields on every transaction.</li>
+<li><strong>Default profile values:</strong> Configure a default storeroom for each user so staff do not manually populate repetitive fields on every transaction.</li>
 <li><strong>Automated notifications:</strong> Use Communication Templates to alert stakeholders automatically when <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> change <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr>.</li>
 <li><strong>Fast-track approvals:</strong> Allow routine <abbr title="Scheduled routine maintenance performed to prevent equipment failures.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance plan, planned maintenance, or PM">preventive maintenance</abbr> and minor repairs below set financial thresholds to approve automatically upon creation.</li>
 </ol>
@@ -1497,17 +1497,16 @@
 <li><strong>Completion</strong>: Technicians log <abbr title="Work time and effort assigned to a work order.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; technician time, work hours, or crew time">labor</abbr> hours, parts, and notes in the mobile interface, automatically triggering completion notifications to stakeholders.</li>
 </ol>
 <h2 id="configuring-user-profile-defaults">Configuring user profile defaults<a class="headerlink" href="#configuring-user-profile-defaults" title="Permanent link">¤</a></h2>
-<p>When technicians, supervisors, or storeroom clerks create records, having the system auto-populate their home <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">Site</abbr> and default Storeroom eliminates repetitive keystrokes.</p>
-<h3 id="setting-default-insert-site-in-the-desktop-application">Setting default Insert <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">Site</abbr> in the desktop application<a class="headerlink" href="#setting-default-insert-site-in-the-desktop-application" title="Permanent link">¤</a></h3>
+<p>When technicians, supervisors, or storeroom clerks create records, having the system auto-populate their default storeroom eliminates repetitive keystrokes.</p>
+<h3 id="setting-the-default-storeroom-in-the-desktop-application">Setting the default storeroom in the desktop application<a class="headerlink" href="#setting-the-default-storeroom-in-the-desktop-application" title="Permanent link">¤</a></h3>
 <ol>
 <li>In the navigation bar, click the <strong>Profile</strong> icon in the upper right header and select <strong>Default Information</strong>.</li>
-<li>In the <strong>Insert <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">Site</abbr></strong> field, select your active plant <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">site</abbr>, such as <code>PLANT01</code>.</li>
 <li>In the <strong>Default Storeroom</strong> field, select your primary physical warehouse, such as <code>CENTRAL</code>.</li>
 <li>Click <strong>OK</strong> to save your profile preferences.</li>
 </ol>
-<p>Future transactions, including <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> and <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> issues, will automatically default to these <abbr title="Functional locations or operating areas where assets are installed or work is performed.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; functional locations, areas, or site areas">locations</abbr>.</p>
+<p>Future transactions, including <abbr title="Requests or instructions to perform maintenance work that track everything about maintenance jobs.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance orders, jobs, or tickets">work orders</abbr> and <abbr title="Materials and spare parts stored for maintenance work.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; stock, stores, or warehouse">inventory</abbr> issues, will automatically default to this storeroom.</p>
 <h3 id="tip-standardize-defaults-across-security-groups">💡 Tip: Standardize defaults across <abbr title="Collections of users who share the same application access and permissions.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; permission groups, access groups, user groups, or roles">security groups</abbr><a class="headerlink" href="#tip-standardize-defaults-across-security-groups" title="Permanent link">¤</a></h3>
-<p>Rather than asking every technician to configure profile defaults individually, system administrators can apply default <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">site</abbr> and storeroom settings at the <abbr title="A collection of users who share the same application access and permissions.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; permission group, access group, user group, or role">security group</abbr> level during initial user onboarding.</p>
+<p>Rather than asking every technician to configure profile defaults individually, system administrators can apply the default storeroom setting at the <abbr title="A collection of users who share the same application access and permissions.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; permission group, access group, user group, or role">security group</abbr> level during initial user onboarding.</p>
 <h2 id="automating-status-notifications">Automating <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> notifications<a class="headerlink" href="#automating-status-notifications" title="Permanent link">¤</a></h2>
 <p>Instead of requiring maintenance planners to send manual emails to production managers when equipment repairs finish, set up automated email notifications using Communication Templates.</p>
 <h3 id="creating-an-automated-notification-template">Creating an automated notification template<a class="headerlink" href="#creating-an-automated-notification-template" title="Permanent link">¤</a></h3>
@@ -1542,7 +1541,7 @@
 <tr>
 <td>[ ]</td>
 <td>Default profile attributes</td>
-<td>Users have active default <abbr title="A data partitioning concept that represents a plant, facility, or business unit.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; plant, facility, or business unit">Site</abbr> and Storeroom values configured</td>
+<td>Users have an active default storeroom configured</td>
 </tr>
 <tr>
 <td>[ ]</td>
@@ -1643,8 +1642,8 @@
                 </a>
                   <ul class="md-toc__list">
                       <li class="md-toc__item">
-                        <a href="#setting-default-insert-site-in-the-desktop-application" class="md-toc__link" data-md-level="2">
-                          Setting default Insert Site in the desktop application
+                        <a href="#setting-the-default-storeroom-in-the-desktop-application" class="md-toc__link" data-md-level="2">
+                          Setting the default storeroom in the desktop application
                         </a>
                       </li>
                       <li class="md-toc__item">
