@@ -12,8 +12,12 @@ Create a work order, assign it to a technician, and track its progress, for exam
 
 When work needs your approval, you can also approve it from IBM Maximo Mobile.
 
+[How do I get IBM Maximo Mobile?](get-maximo-mobile.md)
+
 ![Guided steps icon](../../images/guided_steps_final.png){ width="16" .no-lightbox } **Guided steps available:**
 Prefer to learn in the application? Log in and open your Operational dashboard to follow guided steps for creating and assigning a work order.
+
+The guided steps differ from the steps on this page. In the guided steps, you assign the work order to yourself and act as a technician, so that you can see the whole workflow. To create a work order as a supervisor normally does, follow the steps on this page and assign a technician on your team.
 
 ## Before you begin
 
@@ -32,20 +36,23 @@ Before you can create and assign a work order, the locations and assets that the
 
 ## What to do
 
+You create, assign, and approve work orders in the Work orders application. Technicians then perform and record the work in the Technician app, which works the same on a desktop and in IBM Maximo Mobile.
+
 1. Log into Maximo Application Suite Select.
 2. In the **Find navigation item** field, search for **Work Orders** and open it.
-3. Select **Create work order**, enter the description and the asset or location, such as Spiral freezer SF-01, and review the priority and the target start and target finish dates.
-4. In the **Owned by** field, select the technician who is responsible for the work.
-5. Add any special instructions or safety notes in the long description, then select **Create**.
-6. Open the new work order, which starts in the Waiting on approval status. Select **Actions** > **Change status**, choose **APPR (Approved)**, and select **OK**.
-7. Monitor progress on your Operational dashboard as the technician advances the status to In progress and Completed.
-8. Review reported labor hours, parts usage, and technician notes, then change the status to **Closed** to finalize the work order.
+3. Select **Create work order**, enter the description and the asset or location, such as Spiral freezer SF-01, and specify the priority and the target start and target finish dates.
+4. Add any special instructions or safety notes in the long description, then select **Create**.
+5. Open the new work order, which starts in the Waiting on approval status. Go to **Plans** and select **Edit resources**.
+6. Select **Add labor or crew**, choose the technician who will do the work, and select **OK**. The technician must have a labor record to appear in the list.
+7. Select **Actions** > **Change status**, choose the Approved status, and select **OK**. The work order is now ready for the technician.
+8. Monitor progress on your Operational dashboard as the technician advances the status to In progress and Completed.
+9. Review reported labor hours, parts usage, and technician notes, then change the status to **Closed** to finalize the work order.
 
 ## What success looks like
 
 You've successfully created, assigned, and tracked your first work order when:
 
-- Work order is created with clear details and the assigned technician in the **Owned by** field
+- Work order is created with clear details and the technician is assigned under **Plans**
 - Technician can see the work order in their queue. If missing, see [Why don't technicians see their assigned work?](../../get-work-done/organize-people/why-cant-see-assigned-work.md)
 - Start date and expectations are clear
 - Work order progresses through statuses such as Approved, In progress, Completed, and Closed. If stuck, see [Why can't I update assignment status?](../../get-work-done/organize-people/why-cant-see-assigned-work.md#why-cant-i-update-assignment-status)
