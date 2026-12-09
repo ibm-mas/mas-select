@@ -34,24 +34,24 @@ Before you can create and assign a work order, the locations and assets that the
 
 1. Log into Maximo Application Suite Select.
 2. In the **Find navigation item** field, search for **Work Orders** and open it.
-3. Select **New Work Order**, enter the description and asset or location (for example, Spiral freezer SF-01), and review the priority and target completion date.
-4. Review required crafts or skills and check technician availability and current workload.
-5. In the labor section, assign the technician and set the scheduled start date.
-6. Add any special instructions or safety notes, then save and approve the work order so it appears in the technician's queue.
-7. Monitor progress on your Operational dashboard as the technician advances the status to In Progress and Completed.
-8. Review reported labor hours, parts usage, and technician notes, then approve the completed work and set the status to **Closed** to finalize the work order.
+3. Select **Create work order**, enter the description and the asset or location, such as Spiral freezer SF-01, and review the priority and the target start and target finish dates.
+4. In the **Owned by** field, select the technician who is responsible for the work.
+5. Add any special instructions or safety notes in the long description, then select **Create**.
+6. Open the new work order, which starts in the Waiting on approval status. Select **Actions** > **Change status**, choose **APPR (Approved)**, and select **OK**.
+7. Monitor progress on your Operational dashboard as the technician advances the status to In progress and Completed.
+8. Review reported labor hours, parts usage, and technician notes, then change the status to **Closed** to finalize the work order.
 
 ## What success looks like
 
 You've successfully created, assigned, and tracked your first work order when:
 
-- Work order is created with clear details and assigned technician in the labor section
+- Work order is created with clear details and the assigned technician in the **Owned by** field
 - Technician can see the work order in their queue. If missing, see [Why don't technicians see their assigned work?](../../get-work-done/organize-people/why-cant-see-assigned-work.md)
 - Start date and expectations are clear
-- Work order progresses through statuses: Assigned, In Progress, Completed, and Closed. If stuck, see [Why can't I update assignment status?](../../get-work-done/organize-people/why-cant-see-assigned-work.md#why-cant-i-update-assignment-status)
+- Work order progresses through statuses such as Approved, In progress, Completed, and Closed. If stuck, see [Why can't I update assignment status?](../../get-work-done/organize-people/why-cant-see-assigned-work.md#why-cant-i-update-assignment-status)
 - You can monitor progress in real-time on your [Operational dashboard](../../get-work-done/monitor-respond/what-metrics-matter.md)
 - Work is completed on time with good documentation
-- You can review and approve the completed work, and change the status to **Closed**
+- You can review the completed work and change the status to **Closed**
 
 **You'll know you're ready to move on when** you can create and assign work efficiently, balance workload across your team, and track multiple work orders simultaneously.
 
