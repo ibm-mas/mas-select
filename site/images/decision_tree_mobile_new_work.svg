@@ -22,7 +22,7 @@
   <path d="M 552 144 Q 544 144 544 152 V 200 Q 544 208 552 208 Z" fill="#007d79"/>
   <g transform="translate(568 164) scale(0.75)" fill="#161616"><path d="M14 20.18 10.41 16.59 9 18 14 23 23 14 21.59 12.58 14 20.18z"/><path d="M25,5H22V4a2,2,0,0,0-2-2H12a2,2,0,0,0-2,2V5H7A2,2,0,0,0,5,7V28a2,2,0,0,0,2,2H25a2,2,0,0,0,2-2V7A2,2,0,0,0,25,5ZM12,4h8V8H12ZM25,28H7V7h3v3H22V7h3Z"/></g>
   <text x="608" y="172" font-size="14" font-weight="600" fill="#161616">Restore your connection</text>
-  <text x="608" y="192" font-size="14" fill="#161616">The app syncs by itself when you are back online</text>
+  <text x="608" y="192" font-size="14" fill="#161616">Then refresh your data to download new work</text>
   <path class="connector" id="n1" data-from="s1" data-to="f1" fill="none" stroke="#161616" stroke-width="1" marker-end="url(#arrow)" d="M 480 176 H 544"/>
   <rect x="496" y="168" width="32" height="16" rx="2" ry="2" fill="#fff"/>
   <text class="conn-label" x="512" y="180" text-anchor="middle" font-size="12" fill="#161616">No</text>

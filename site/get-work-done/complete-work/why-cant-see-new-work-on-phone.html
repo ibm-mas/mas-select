@@ -1400,7 +1400,7 @@
           <div class="rst-content">
             
             <h1 id="why-cant-i-see-new-work-in-ibm-maximo-mobile">Why can't I see new work in IBM Maximo Mobile?<a class="headerlink" href="#why-cant-i-see-new-work-in-ibm-maximo-mobile" title="Permanent link">¤</a></h1>
-<p>You were assigned a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr>, but it does not appear in IBM Maximo Mobile. In most cases, the app is offline, your session has expired, or the app has not synced yet.</p>
+<p>You were assigned a <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr>, but it does not appear in IBM Maximo Mobile. In most cases, the app is offline, your session has expired, or you have not refreshed your data.</p>
 <h2 id="find-the-cause-step-by-step">Find the cause step by step<a class="headerlink" href="#find-the-cause-step-by-step" title="Permanent link">¤</a></h2>
 <p>Work through the checks in the figure from top to bottom. The first three checks are on your device, and you can fix them yourself. The last two need your supervisor or your administrator.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../../images/decision_tree_mobile_new_work.svg" data-title="Explained in body text" data-desc-position="bottom"><img src="../../images/decision_tree_mobile_new_work.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;"></a></p>
@@ -1418,15 +1418,15 @@
 <tbody>
 <tr>
 <td>The device is offline</td>
-<td>Check your connection, then wait for the app to sync.</td>
+<td>Check your connection, then refresh your data.</td>
 </tr>
 <tr>
 <td>Your session has expired</td>
 <td>Select the cloud icon to sign in again.</td>
 </tr>
 <tr>
-<td>The app has not synced yet</td>
-<td>Sync the app manually.</td>
+<td>You have not refreshed your data</td>
+<td>Refresh your data.</td>
 </tr>
 <tr>
 <td>The <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> is not assigned to you</td>
@@ -1441,12 +1441,12 @@
 <h2 id="likely-causes">Likely causes<a class="headerlink" href="#likely-causes" title="Permanent link">¤</a></h2>
 <h3 id="the-device-is-offline">The device is offline<a class="headerlink" href="#the-device-is-offline" title="Permanent link">¤</a></h3>
 <p>IBM Maximo Mobile treats your device as offline when it is in airplane mode, the network adapter is turned off, the network bandwidth is low, the server cannot be reached, or your sign-in session has expired. While the device is offline, the app shows the data that is stored on the device and cannot receive new work.</p>
-<p><strong>What to do</strong>: Move to a place with a better connection, or turn off airplane mode. When the connection returns, the app syncs automatically. For more information, see <a href="../../start-fast/basics/what-happens-offline.html">What happens when I'm offline in IBM Maximo Mobile?</a></p>
+<p><strong>What to do</strong>: Move to a place with a better connection, or turn off airplane mode. When the connection returns, refresh your data to download new work. For more information, see <a href="../../start-fast/basics/what-happens-offline.html">What happens when I'm offline in IBM Maximo Mobile?</a></p>
 <h3 id="your-session-has-expired">Your session has expired<a class="headerlink" href="#your-session-has-expired" title="Permanent link">¤</a></h3>
 <p>After your session expires, the app asks you to sign in again. Until you do, you work offline and new work does not arrive.</p>
 <p><strong>What to do</strong>: Select the cloud icon on the app screen and sign in again.</p>
-<h3 id="the-app-has-not-synced-yet">The app has not synced yet<a class="headerlink" href="#the-app-has-not-synced-yet" title="Permanent link">¤</a></h3>
-<p>While your device is online, the app syncs automatically. If you were assigned work a moment ago, it might not have arrived yet.</p>
+<h3 id="you-have-not-refreshed-your-data">You have not refreshed your data<a class="headerlink" href="#you-have-not-refreshed-your-data" title="Permanent link">¤</a></h3>
+<p>The app does not always update your work on its own. If you were assigned work a moment ago, it might not have arrived yet.</p>
 <p><strong>What to do</strong>: Tap the <strong>Cloud</strong> icon, tap the <strong>Filter</strong> icon, choose <strong>Update recent changes</strong>, and refresh the data. Then check your assigned work again. If the work is still missing, choose <strong>Reload all data</strong>. For the full steps, see <a href="../../start-fast/first-task/get-maximo-mobile.html#refresh-your-data">Refresh your data</a>.</p>
 <h3 id="the-work-order-is-not-assigned-to-you">The <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> is not assigned to you<a class="headerlink" href="#the-work-order-is-not-assigned-to-you" title="Permanent link">¤</a></h3>
 <p>The <abbr title="A request or instruction to perform maintenance work that tracks everything about a maintenance job.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; maintenance order, job, or ticket">work order</abbr> might be assigned to another person, or it might not be in a <abbr title="The lifecycle state of a work order or record.&lt;br&gt;&lt;br&gt;&lt;strong&gt;You might know this as:&lt;/strong&gt; lifecycle state, order state, or workflow stage">status</abbr> that appears in your assigned work.</p>
@@ -1553,8 +1553,8 @@
                         </a>
                       </li>
                       <li class="md-toc__item">
-                        <a href="#the-app-has-not-synced-yet" class="md-toc__link" data-md-level="2">
-                          The app has not synced yet
+                        <a href="#you-have-not-refreshed-your-data" class="md-toc__link" data-md-level="2">
+                          You have not refreshed your data
                         </a>
                       </li>
                       <li class="md-toc__item">
