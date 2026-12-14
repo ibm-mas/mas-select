@@ -122,7 +122,6 @@ On mobile devices:
 - Open your work order
 - Add materials as you use them
 - Scan barcodes if available
-- Changes sync automatically
 
 !!! warning "TODO: Add visual content"
      A screenshot showing the mobile parts issue screen would be useful here.

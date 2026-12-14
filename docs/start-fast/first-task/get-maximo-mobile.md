@@ -57,7 +57,7 @@ You must be online the first time you sign in so the app can download your data 
 
 ## Sync your work
 
-When you are online, the app updates your work automatically. You can also refresh the data yourself at any time. When you work offline, your changes are saved on your device and sent automatically the next time you connect.
+After you sign in for the first time, refresh your data to download your work. After that, refresh your data whenever you need new or changed work, because the app does not always update it for you. When you work offline, your changes are saved on your device and sent automatically the next time you connect.
 
 ### Refresh your data
 

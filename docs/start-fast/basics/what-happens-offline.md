@@ -10,7 +10,7 @@ IBM Maximo Mobile keeps working when your device loses its connection. The app s
 
 ## How online and offline work
 
-- **Online:** The app is connected to the server. It saves the data it retrieves to your device and keeps that data in sync with the server. You can also sync manually.
+- **Online:** The app is connected to the server. It saves the data it retrieves to your device. The app does not always update your data on its own, so refresh your data when you need new or changed work.
 - **Offline:** The app is not connected to the server. It uses the data that is stored on your device. When the connection returns, the app syncs your changes automatically.
 
 ## When is my device offline?
@@ -37,7 +37,7 @@ IBM Maximo Mobile treats your device as offline when any of these conditions app
 | | Online | Offline |
 |---|--------|---------|
 | **Data source** | The server and the data stored on your device | The data stored on your device |
-| **Syncing** | Automatic. You can also sync manually. | Automatic when the connection returns |
+| **Syncing** | You refresh your data when you need new or changed work. | Your changes are sent automatically when the connection returns. |
 
 ## What to do next
 

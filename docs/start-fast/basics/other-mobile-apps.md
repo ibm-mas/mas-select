@@ -16,7 +16,7 @@ The apps you see on your home screen depend on your role and the security groups
 ### 💡 Tip: Open role-based apps from the Navigator
 
 - Tap any app tile on your Navigator home screen to open it.
-- Work offline when you lose connectivity. Your updates save on your device and sync automatically when you reconnect.
+- Work offline when you lose connectivity. Your updates save on your device and are sent when you reconnect. Refresh your data when you need new or changed work.
 - If an app is missing from your home screen, ask your administrator to verify your security group permissions.
 
 ## Work execution and supervisor apps

@@ -74,7 +74,6 @@ On your phone or tablet:
 
 - Open the IBM Maximo Mobile app
 - Open the Technician app and select **Assigned work**
-- Work orders sync automatically
 - Work offline if needed
 - Changes sync when you're back online
 

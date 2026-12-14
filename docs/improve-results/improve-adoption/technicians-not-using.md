@@ -27,7 +27,7 @@ As shown in Figure 1, the streamlined mobile pathway overcomes adoption barriers
 
 1. **Step 1: Start shift**: The technician begins their workday and opens the mobile interface.
 2. **Step 2: Mobile card views**: Concise card views replace complex desktop forms with touch-friendly assignment cards.
-3. **Offline data caching**: When technicians work in shielded environments like the Cold Storage Room, the mobile app queues all transactions locally and syncs automatically upon returning to wireless network coverage.
+3. **Offline data caching**: When technicians work in shielded environments like the Cold Storage Room, the mobile app queues all transactions locally so technicians can keep working until they return to wireless network coverage.
 4. **Pre-loaded job steps**: Structured task execution provides single-tap step check-offs and straightforward failure code selection directly on the device.
 
 ## Streamlining the user experience
