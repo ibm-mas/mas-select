@@ -42,7 +42,7 @@ In a new environment, no work order might exist yet. For this reason, the guided
 6. Record the time spent as labor hours (ensure your administrator has set up your labor record), and log any parts or materials used.
 7. Add notes or photos about what you found and fixed, and update meter readings if applicable.
 8. Change the status to **Completed** and submit for review.
-   <span class="see-also"><img src="../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text"><strong>Note:</strong> Technicians change status to <strong>Completed</strong> when the physical work is finished. Technicians cannot set a work order to <strong>Closed</strong>—only a supervisor can review and close it.</span></span>
+   <span class="see-also"><img src="../../images/info_light_mode.png" class="no-lightbox info-icon" alt=""> <span class="see-also-text"><strong>Note:</strong> Technicians change status to <strong>Completed</strong> when the physical work is finished. A supervisor or planner usually reviews the work and sets it to <strong>Closed</strong>. Your administrator can configure <strong>Complete work</strong> in IBM Maximo Mobile to set the status to <strong>Closed</strong> instead. If your company does this, completing the work order also closes it.</span></span>
 
 ## What success looks like
 

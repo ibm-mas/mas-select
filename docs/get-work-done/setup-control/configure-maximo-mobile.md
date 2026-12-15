@@ -131,7 +131,9 @@ The **Technician app** group has three sections: **Work order status**, **Timer 
 
 ### Work order status
 
-**Work order status** has one setting, **Complete status**. It sets the status that a work order gets when a technician taps **Complete work** in IBM Maximo Mobile. The field shows COMP.
+**Work order status** has one setting, **Complete status**. It sets the status that a work order gets when a technician taps **Complete work** in IBM Maximo Mobile. The field shows COMP, so the work order is completed and a supervisor or planner closes it later.
+
+To have the work order closed when a technician taps **Complete work**, set **Complete status** to the Closed status, CLOSE. Technicians then close their own work orders, so decide who reviews the labor hours and parts before closing.
 
 ### Timer settings
 

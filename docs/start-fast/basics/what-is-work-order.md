@@ -32,7 +32,7 @@ A work order progresses through six sequential stages from initial creation to f
 3. **Assigned**: A supervisor or planner assigns the work to a technician. Before work starts, the planner checks that the assigned person has the schedule, instructions, parts, and tools needed.
 4. **In Progress**: The technician starts the job and records updates. Labor, materials, services, and tools are recorded as physical work happens so the record stays accurate.
 5. **Completed**: The technician documents labor, parts, and notes upon finishing the physical work. The record can still undergo final review or closeout.
-6. **Closed**: A supervisor or planner reviews completion and closes the work order. Closing finalizes the record, removes unused item reservations, and archives the job into maintenance history.
+6. **Closed**: A supervisor or planner usually reviews completion and closes the work order. If your administrator configures **Complete work** in IBM Maximo Mobile to set the status to **Closed**, the technician closes the work order by completing it. Closing finalizes the record, removes unused item reservations, and archives the job into maintenance history.
 
 <img src="../../images/sample_work_order_lifecycle.svg" alt="Explained in body text" style="width: 100%; max-width: 680px; display: block; margin: 16px auto;">
 <p class="figure-caption">Figure 1: The lifecycle of a work order in Maximo Application Suite Select</p>
@@ -108,7 +108,7 @@ A technician finishes replacing a conveyor belt, logs 2 hours of labor and the r
 <details markdown="1">
 <summary>Show the answer</summary>
 
-**Completed status** (not closed). The technician marks the work order **Completed**. Only a supervisor or planner reviews the logged hours and parts and sets the status to **Closed** to finalize costs.
+**Completed status** (not closed). The technician marks the work order **Completed**. A supervisor or planner then reviews the logged hours and parts and sets the status to **Closed** to finalize costs. If your administrator configures **Complete work** in IBM Maximo Mobile to set the status to **Closed**, completing the work order also closes it.
 
 </details>
 
