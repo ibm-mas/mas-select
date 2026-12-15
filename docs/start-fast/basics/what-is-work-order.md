@@ -28,7 +28,7 @@ A work order is a request or instruction to perform maintenance work. It's the c
 A work order progresses through six sequential stages from initial creation to final historical closeout:
 
 1. **Created**: The requester or the system creates the work order. It captures what needs to be done, where the work happens, how urgent it is, and any instructions the technician needs later.
-2. **Approved**: A supervisor reviews and approves the work. Approval confirms that the job can move ahead, reserves planned items, and records planned cost and rate information.
+2. **Approved**: The work is reviewed and approved, usually by a supervisor. Approval confirms that the job can move ahead, reserves planned items, and records planned cost and rate information.
 3. **Assigned**: A supervisor or planner assigns the work to a technician. Before work starts, the planner checks that the assigned person has the schedule, instructions, parts, and tools needed.
 4. **In Progress**: The technician starts the job and records updates. Labor, materials, services, and tools are recorded as physical work happens so the record stays accurate.
 5. **Completed**: The technician documents labor, parts, and notes upon finishing the physical work. The record can still undergo final review or closeout.

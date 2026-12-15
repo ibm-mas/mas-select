@@ -35,7 +35,7 @@ To learn more about how inspection forms and checklists operate, see [How do ins
 
 ### Approvals
 
-Use Approvals to review, approve, and monitor work orders awaiting supervisor authorization. When notifications are enabled, you receive alerts on your device when a work order requires approval.
+Use Approvals to review, approve, and monitor work orders that are waiting for approval. When notifications are enabled, you receive alerts on your device when a work order requires your approval.
 
 To learn more about supervisor workflows, see [Supervisor: Assign and track work](../first-task/supervisor-first-task.md).
 
@@ -95,7 +95,7 @@ To learn more about asset structures, see [How do I plan my asset hierarchy?](..
 |-----|-------------|
 | **Technician** | View and complete assigned work orders, report labor, materials, tools, and record meter readings. |
 | **Inspections** | Conduct scheduled and unscheduled inspections, complete checklists, and log results. |
-| **Approvals** | Review and approve work orders requiring supervisor sign-off. |
+| **Approvals** | Review and approve work orders that are waiting for approval. |
 | **Service Requests** | Create service requests to report issues and track request status. |
 | **Issues and Transfers** | Issue reserved or non-reserved parts to work orders and transfer items between storerooms. |
 | **Inventory Counting** | Perform physical stock counts and cycle counts. |

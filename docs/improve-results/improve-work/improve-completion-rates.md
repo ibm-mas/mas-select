@@ -42,15 +42,15 @@ Maintaining disciplined status progression prevents work orders from getting los
 
 ### Table 2: Standard work order status lifecycle
 
-| Status | Code | Meaning | Who manages it |
+| Status | Code | Meaning | Who usually manages it |
 | :--- | :--- | :--- | :--- |
-| **Waiting on Approval** | `WAPPR` | Work order created; pending review and resource verification | Supervisor |
-| **Approved** | `APPR` | Work order approved; ready for scheduling and resource allocation | Supervisor |
+| **Waiting on Approval** | `WAPPR` | Work order created; pending review and resource verification | Supervisor or other approver |
+| **Approved** | `APPR` | Work order approved; ready for scheduling and resource allocation | Supervisor or other approver |
 | **Waiting on Material** | `WMATL` | Work approved but waiting for required inventory parts | Inventory Clerk |
 | **Waiting on Plant Condition** | `WPCOND` | Work approved but requires equipment shutdown or line clearance | Supervisor |
 | **In Progress** | `INPRG` | Technician is actively performing the physical work | Technician |
 | **Completed** | `COMP` | Physical work finished; actual hours, materials, and notes recorded | Technician |
-| **Closed** | `CLOSE` | Financial and operational review completed; record locked | Administrator |
+| **Closed** | `CLOSE` | Financial and operational review completed; record locked | Supervisor or planner |
 
 ---
 
