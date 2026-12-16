@@ -74,9 +74,6 @@ When you search for work orders by location hierarchy in Work Order Tracking, fo
 Using more than one system can get confusing. Add a secondary system only when you have a clear reason to group the same locations another way.
 
 !!! warning "TODO: Confirm with a subject matter expert"
-     [SME confirmation required: confirm whether a location in Maximo Application Suite Select must belong to a system to be part of a hierarchy, whether one default primary system is created automatically, and whether the location hierarchy search in Work Order Tracking covers only the primary system.]
-
-!!! warning "TODO: Confirm with a subject matter expert"
      [SME confirmation required: confirm whether Maximo Application Suite Select also supports network systems, and how an administrator creates a secondary system. The previous version of this page mentioned network systems.]
 
 ### 💡 Tip: Grouping by function
