@@ -1107,77 +1107,76 @@ body[data-carbon-theme="g100"] .quick-ref-icon {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-/* Dark mode support */
-@media (prefers-color-scheme: dark) {
-    .role-selector-container {
-        background: #262626 !important;
-        border-color: #525252 !important;
-    }
-    
-    .role-selector-title {
-        color: #f4f4f4 !important;
-    }
-    
-    .role-selector-subtitle {
-        color: #c6c6c6;
-    }
-    
-    .role-button {
-        background: #262626 !important;
-        border-color: #525252 !important;
-    }
-    
-    .role-button:hover {
-        border-color: #78a9ff !important;
-    }
-    
-    .role-name {
-        color: #f4f4f4 !important;
-    }
-    
-    .role-unified-card {
-        background: #262626;
-        border-color: #525252;
-    }
-    
-    .role-card-header {
-        background: #393939 !important;
-        border-bottom-color: #525252 !important;
-    }
-    
-    .role-card-header h2 {
-        color: #f4f4f4 !important;
-    }
-    
-    .role-card-body {
-        background: #262626 !important;
-    }
-    
-    .role-change-button {
-        border-color: #78a9ff !important;
-        color: #78a9ff !important;
-    }
-    
-    .role-change-button:hover {
-        background: #78a9ff !important;
-        color: #161616 !important;
-    }
-    
-    .role-first-task-section h3,
-    .role-quick-links-section h3 {
-        color: #f4f4f4 !important;
-    }
-    
-    .role-quick-link {
-        background: #393939 !important;
-        border-color: #525252 !important;
-        color: #f4f4f4 !important;
-    }
-    
-    .role-quick-link:hover {
-        background: #474747 !important;
-        border-color: #78a9ff !important;
-    }
+/* Dark theme: follows the help center theme (g90/g100), not the OS/browser setting,
+   so it also works when the page is embedded in an iframe. */
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-selector-container {
+    background: #262626 !important;
+    border-color: #525252 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-selector-title {
+    color: #f4f4f4 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-selector-subtitle {
+    color: #c6c6c6;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-button {
+    background: #262626 !important;
+    border-color: #525252 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-button:hover {
+    border-color: #78a9ff !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-name {
+    color: #f4f4f4 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-unified-card {
+    background: #262626;
+    border-color: #525252;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-card-header {
+    background: #393939 !important;
+    border-bottom-color: #525252 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-card-header h2 {
+    color: #f4f4f4 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-card-body {
+    background: #262626 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-change-button {
+    border-color: #78a9ff !important;
+    color: #78a9ff !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-change-button:hover {
+    background: #78a9ff !important;
+    color: #161616 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-first-task-section h3,
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-quick-links-section h3 {
+    color: #f4f4f4 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-quick-link {
+    background: #393939 !important;
+    border-color: #525252 !important;
+    color: #f4f4f4 !important;
+}
+
+body:is([data-carbon-theme="g90"], [data-carbon-theme="g100"]) .role-quick-link:hover {
+    background: #474747 !important;
+    border-color: #78a9ff !important;
 }
 
 /* ─── Was this page helpful? feedback widget ─────────────────────────────── */
